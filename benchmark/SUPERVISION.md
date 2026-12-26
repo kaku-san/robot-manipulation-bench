@@ -1,5 +1,7 @@
 # Can Astra help Versal put the bowl on the plate?
 
+This page covers the first test with recorded arm movements. The [follow-up with live Versal and Astra](LIVE.md) also allowed the arm to respond to new camera views.
+
 **The gripper improved with a simple rule. Moving and lowering the bowl still needs work.** We gave GPT-6.3 Astra five chances to change how the fingers behaved. On these three starts its choices produced exactly the same 660 commands as a rule that keeps the fingers closed after the first close request. Neither approach placed the bowl.
 
 ## What Astra could change
@@ -10,7 +12,7 @@
 2. We relayed Astra’s JSON decisions through the [console](supervise.py). It could follow Versal, hold once Versal requested a grasp, close now or open now. Its phase description was logged. The simulator applied each decision until the next review or timeout. The simulation waited for the reviewer, so these are offline results.
 3. LIBERO alone scored each attempt. An independent local replay of the saved decisions reproduced the exact camera images, commands, distances and outcomes. A separate run of the simple rule produced identical commands. No new rented GPU or OpenAI API call was used.
 
-This tests visual supervision of the gripper during a replay. A live Versal policy could respond to the new views and change where the arm goes. We have yet to measure that system.
+This tests visual supervision of the gripper during a replay. The [live test](LIVE.md) measured a system that could change its arm movements, too.
 
 ## Results on the same three starts
 
@@ -35,7 +37,7 @@ The three rows correspond to trials 0, 1 and 2. The left pair shows the earlier 
 
 Earlier reviews at [step 48](../results/supervision/review-48.png), [88](../results/supervision/review-88.png), [128](../results/supervision/review-128.png) and [168](../results/supervision/review-168.png).
 
-## The next training experiment
+## Training ideas from this replay
 
 ### 1. Show Versal more moments from the same demonstrations
 
@@ -45,7 +47,7 @@ The new [rotating schedule](finetune_data.py) shifts the starting view by one fr
 
 ### 2. Separate finger errors from the rest of the movement
 
-Our [training loss](flow.py) normally averages 19 active numbers per time step. One controls the fingers. An optional training weight of three gives mistakes on that number three times the weight of each other number. It penalizes both opening and closing errors. It never tells the hand to stay closed. Use it as a separate comparison after testing rotation alone. Both settings passed CPU checks on a tiny network. Neither has been evaluated on the full 9B model yet.
+Our [training loss](flow.py) normally averages 19 active numbers per time step. One controls the fingers. An optional training weight of three gives mistakes on that number three times the weight of each other number. It penalizes both opening and closing errors. It never tells the hand to stay closed. The [live test](LIVE.md) used this weighting and rotating starts together. Their separate effects remain unknown.
 
 ### 3. Teach recovery with real corrections
 

@@ -1,0 +1,24 @@
+You supervise a simulated Panda arm. Goal: pick up the black bowl between the plate and the ramekin and place it on the plate.
+For each active row, look at the two earlier camera views on the left and the
+two current views on the right. Each pair is scene then wrist. From only this
+evidence, independently select a phase and a gripper directive per row.
+Phases: TASK (original instruction), REACH, GRASP, CARRY, PLACE, RECOVER.
+FOLLOW leaves commands unchanged. LATCH follows the policy until it commands
+close, then maintains close through this review interval. If the previous
+executed command was close, LATCH maintains it immediately. CLOSE forces close
+now. OPEN forces open now. All choices expire at the next review, within 40
+simulator steps. Avoid dropping the bowl. Never infer success from a command.
+
+Here the selected phase determines the next live Versal language instruction.
+On a change of phase the current scene also becomes the new subtask start image.
+A phase persists until the next review. TASK keeps or restores the full goal.
+No arm trajectory can be supplied. Use the views to choose the most useful next
+instruction. An opening percentage describes the finger sensor, not grasp success.
+Review steps are 48, 88, 128, 168 and 208. The limit is 220 simulator steps.
+These are the exact phase instructions.
+TASK    pick up the black bowl between the plate and the ramekin and place it on the plate
+REACH    Approach the rim of the black bowl between the plate and the ramekin.
+GRASP    Grasp the rim of the black bowl between the plate and the ramekin.
+CARRY    Carry the grasped black bowl above the center of the plate.
+PLACE    Lower the held black bowl onto the plate.
+RECOVER    Open the fingers, withdraw and approach the target black bowl again.

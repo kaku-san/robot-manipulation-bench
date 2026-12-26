@@ -82,10 +82,10 @@ def font(size, bold=False):
     return ImageFont.load_default(size)
 
 
-def frame(trial, pair, t):
+def frame(trial, pair, t, *, reviews=None):
     triplet = len(pair) == 3
     width = W + 536 if triplet else W
-    im = Image.new("RGB", (width, H), PAPER)
+    im = Image.new("RGB", (width, H if reviews is None else H+72), PAPER)
     draw = ImageDraw.Draw(im)
     def label(x, y, text, size, color=INK, bold=False, anchor="lm"):
         draw.text((x, y), text, font=font(size, bold), fill=color, anchor=anchor)
@@ -97,6 +97,8 @@ def frame(trial, pair, t):
         n = data["metrics"]["steps"]
         k = min(t, n)
         title = ("Inkling-MuJoCo", "Versal-9B  /  Original", "Versal-9B  /  Fine-tuned")[i]
+        if reviews is not None:
+            title = ("Inkling  /  Reference", "Versal-9B  /  Solo", "Versal-9B  +  Astra")[i]
         label(x, 121, title if triplet else ("Inkling-MuJoCo", "Versal-9B")[i], 26, COLORS[i], True)
         label(x+512, 121, f"Step {k} / 220", 19, MUTED, False, "rm")
         im.paste(data["frames"][k], (x, 146))
@@ -119,6 +121,21 @@ def frame(trial, pair, t):
         label(width//2, 66, "20 simulated steps per second. Completed runs hold their final frame.", 18, MUTED)
     else:
         label(36, 735, "Recorded movements at 20 simulated steps per second. Each side freezes when its trial ends.", 17, MUTED)
+    if reviews is not None:
+        active = [d for d in reviews if d["after_step"] <= t]
+        draw.rounded_rectangle((36, 757, width-36, 814), radius=9, fill="#EAE3F2")
+        label(55, 786, "ASTRA", 17, COLORS[2], True)
+        message = "Both runs start with the same instruction. First visual check after step 48."
+        if active:
+            d = active[-1]
+            phase = {"TASK":"Original task", "REACH":"Approach the rim", "GRASP":"Grasp the bowl",
+                     "CARRY":"Carry over the plate", "PLACE":"Lower onto the plate",
+                     "RECOVER":"Withdraw and retry"}[d["phase"]]
+            grip = {"FOLLOW":"Follow Versal", "LATCH":"Hold once closed",
+                    "CLOSE":"Keep closed", "OPEN":"Keep open"}[d["grip"]]
+            message = f"After step {d['after_step']}     /     {phase}     /     Gripper · {grip}"
+        label(154, 786, message, 20, INK)
+        label(width-57, 786, f"{len(active)} visual reviews", 17, COLORS[2], True, "rm")
     return im.tobytes()
 
 

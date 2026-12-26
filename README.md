@@ -1,6 +1,8 @@
 # Versal simulation lab
 
-[Can Astra help Versal place the bowl?](benchmark/SUPERVISION.md) See the camera views, decisions and comparison against a simple gripper rule.
+**[Live test with GPT-6.3 Astra](benchmark/LIVE.md)** · [Watch the 39-second comparison](results/paired/comparison.mp4). We trained a new Versal-9B adapter and ran each starting scene twice. With supervision, the bowl ended closer to the plate in all three scenes. Both versions scored 0/3.
+
+[Earlier gripper-only test](benchmark/SUPERVISION.md) · See what a simple rule could reproduce when the arm commands stayed fixed.
 
 **[Did fine-tuning Versal-9B help?](benchmark/TUNING.md)** We trained a small adapter on 41 bowl demonstrations. The bowl came closer to the plate in all three trials. Both the [original](benchmark/README.md) and fine-tuned Versal scored 0/3 for placement. Kratik’s published Inkling commands scored 3/3 on the same starts. [Watch all three methods side by side](results/tuned-comparison.mp4).
 

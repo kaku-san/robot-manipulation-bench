@@ -34,7 +34,7 @@ Start with one scene, one camera arrangement, one controller, one action convent
 | Does a world model improve a decision? | Save one simulated state. Predict what happens for a straight push and a detour, then reset and execute both. | Predicted vs observed contact and final position. Compare against a simple straight-line collision check. |
 | Does a world-action model help? | Run a model that learns future observations and actions. Compare it with a matched action-only version when available. | Whole-task outcomes and prediction errors separately. If training data, size or compute change too, the test cannot isolate the effect of future prediction. |
 
-The [Versal-9B pilot](benchmark/README.md) tested the VLA question on three official starts. These experiments have no Astra, Claude or learned world-model scores. The simulator computes the physical outcome and LIBERO checks the goal.
+The [Versal-9B pilot](benchmark/README.md) tested the VLA question on three official starts. The [live supervision test](benchmark/LIVE.md) used GPT-6.3 Astra on those same starts. The simulator computes the physical outcome and LIBERO checks the goal. Claude and a learned world model remain untested here.
 
 ### Reading the first Versal trial
 
@@ -50,6 +50,10 @@ Pause the [paired replay](results/versal-vs-inkling.mp4) at 8.5 seconds. The rob
 Watch the [three-way replay](results/tuned-comparison.mp4) around 11 seconds. The trained version on the right brought the bowl within 4.74 cm of the plate center horizontally, compared with 10.57 cm in the middle. The bowl was still above the table. At timeout the simulator still recorded both fingers touching it, even though the model had told the gripper to open.
 
 That sequence connects three layers. Layer 7 chose a movement. Layer 10 determined what the objects actually did. Layer 11 checked the final placement. The [fine-tuning experiment](benchmark/TUNING.md) reduced prediction error by 37.6% on four separate demonstrations, but the robot still completed zero of three placements. When judging a robot, ask which of those outcomes a reported score measures.
+
+### What did a live supervisor change?
+
+[Pause the replay around 12 seconds](results/paired/comparison.mp4). On the right, Astra has asked the robot to carry the bowl over the plate and keep its fingers closed. Versal chooses the hand movements. The controller moves the joints. The bowl rises 11.29 cm, yet its center remains 11.52 cm away from the plate center horizontally. The instruction makes sense and the grasp holds, but the placement still fails. [Read all five decisions and the matched results](benchmark/LIVE.md).
 
 ## Existing simulation tasks worth trying
 
