@@ -36,3 +36,17 @@ class BenchmarkTests(unittest.TestCase):
                 self.assertFalse(name.startswith(("/", "runs/", "results/", ".vendor/", ".")))
                 self.assertNotIn("..", Path(name).parts)
             self.assertIn(b"--trials 0 1 2", z.read("benchmark/cloud.sh"))
+
+    def test_separate_bounded_training_job(self):
+        cmd = pilot.command(False, finetune=True)
+        self.assertIn("--dry-run", cmd)
+        self.assertNotIn("--detach", cmd)
+        self.assertEqual(cmd[cmd.index("--timeout")+1], "105m")
+        self.assertEqual(cmd[cmd.index("--flavor")+1], "rtx-pro-6000")
+        self.assertEqual(cmd[-1], "finetune")
+        with ZipFile(io.BytesIO(b64decode(cmd[-2]))) as z:
+            self.assertEqual(sorted(z.namelist()), sorted(pilot.FILES + pilot.TRAINING))
+            self.assertTrue(all(n.endswith((".py", ".sh", "assets.json", "requirements.txt"))
+                                for n in z.namelist()))
+            self.assertIn(b"--trials 0 1 2 --label tuned", z.read("benchmark/cloud.sh"))
+            self.assertNotIn(b"inkling.replay", z.read("benchmark/fit.py"))
