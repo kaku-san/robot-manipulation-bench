@@ -101,6 +101,12 @@ def trial(env, start, idx, query, chunk, folder, snapshot=False):
         row["same_outcome_and_step"] = bool(done) == reference["success"] and len(actual) == reference["steps"]
     else:
         row["policy_seconds"] = history
+        if os.getenv("PILOT_TRACE") == "1":
+            # Keep the simulated controls replayable after the job exits.
+            # Small numbered blocks fit into individual log records.
+            for offset in range(0, len(actual), 8):
+                print("PILOT_ACTIONS", idx, offset, json.dumps(actual[offset:offset + 8],
+                      separators=(",", ":")), flush=True)
     return row
 
 
@@ -139,7 +145,7 @@ def main():
                   requested=ids, rows=[])
     if args.mode == "versal9b":
         from .worker import REV
-        report.update(device=args.device, checkpoint_revision=REV, chunk=args.chunk, cfg=4, denoising_steps=10, seed=42, speed="standard")
+        report.update(device=args.device, checkpoint_revision=REV, chunk=args.chunk, cfg=4, denoising_steps=10, seed=42, speed="baseline")
     with worker as query:
         env, starts = make_env()
         try:

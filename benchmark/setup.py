@@ -31,7 +31,7 @@ def main():
     # Simulator and worker use isolated interpreters so GPU package upgrades
     # won't silently change the simulator. Pin the three benchmark dependencies.
     if args.cuda:
-        install(P, "--index-url", "https://download.pytorch.org/whl/cpu", "torch==2.10.0")
+        install(P, "--index", "https://download.pytorch.org/whl/cpu", "torch==2.10.0+cpu")
     else:
         install(P, "torch==2.10.0")
     install(P, "huggingface-hub==1.33.0", "h5py>=3.11", "tqdm", "pydantic", "requests")
@@ -43,8 +43,8 @@ def main():
     run(P, "libero_sim/assets.py")
     run(P, "-m", "benchmark.inkling")
     if args.cuda:
-        install(M, "--index-url", "https://download.pytorch.org/whl/cu130",
-                "torch==2.11.0", "torchvision==0.26.0")
+        install(M, "--index", "https://download.pytorch.org/whl/cu130",
+                "torch==2.11.0+cu130", "torchvision==0.26.0+cu130")
     else:
         install(M, "torch==2.10.0", "torchvision==0.25.0")
     install(M, "transformers==4.57.1", "huggingface-hub==0.36.0", "accelerate==1.13.0",

@@ -47,23 +47,24 @@ def load(path, device):
     if device == "mps":
         if not torch.backends.mps.is_available() or torch.mps.recommended_max_memory() < 22e9:
             raise RuntimeError("Insufficient recommended Metal working set for this experimental port.")
-        from .portable import import_engine
-        Engine = import_engine()
     else:
         if not torch.cuda.is_available() or not torch.cuda.is_bf16_supported():
             raise RuntimeError("Use an NVIDIA GPU with BF16 support.")
-        import importlib.util
-        if importlib.util.find_spec("flash_attn") is None:
-            # Keep upstream Qwen vision on its PyTorch attention path. The
-            # separate legacy SigLIP implementation isn't used by 9B.
-            os.environ["UAM_QWEN35_FULLGRAPH_KERNELS"] = "0"
-            from .portable import import_engine
-            Engine = import_engine()
-        else:
-            sys.path.insert(0, str(ROOT / ".vendor/Versal"))
-            from inference import VersalEngine as Engine
+    from .portable import import_engine
+    Engine = import_engine()
+    from inference.speed import configure
+    from unittest.mock import patch
+    # The public constructor forces CUDA graphs on GPUs. Non-FlashAttention
+    # vision requires host reads. Use the upstream eager mode during init so
+    # graph wrappers are never created or re-enabled by task_graph_scope.
+    def eager(model, *, family, vae=None, mode=None):
+        return configure(model, family=family, vae=vae, mode="baseline")
     verify(path)
-    engine = Engine(str(path), device=device, speed_mode="standard")
+    with patch("inference.loader.configure_speed", eager):
+        engine = Engine(str(path), device=device, speed_mode="standard")
+    if engine.speed_info["mode"] != "baseline":
+        raise RuntimeError("Expected upstream baseline inference.")
+    print("Loaded", engine.model_name, "on", device, engine.speed_info, flush=True)
     if engine.model_name != "versal9b" or engine.codec is None:
         raise ValueError("Missing the 9B action codec.")
     return engine

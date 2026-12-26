@@ -8,13 +8,20 @@ export PYOPENGL_PLATFORM=osmesa
 export MUJOCO_GL=osmesa
 export UV_NO_PROGRESS=1
 export UV_HTTP_TIMEOUT=240
+export UV_HTTP_RETRIES=4
+export HF_HUB_DOWNLOAD_TIMEOUT=240
+export TORCH_COMPILE_DISABLE=1
+export PILOT_TRACE=1
+export PYTHONUNBUFFERED=1
 export PIP_DISABLE_PIP_VERSION_CHECK=1
-apt-get update -qq
-apt-get install -y -qq --no-install-recommends git libosmesa6 libgl1 libglib2.0-0 libglfw3 libgomp1 ca-certificates
+apt-get -o Acquire::Retries=3 update -qq
+apt-get -o Acquire::Retries=3 install -y -qq --no-install-recommends git gcc g++ libosmesa6 libgl1 libglib2.0-0 libglfw3 libgomp1 ca-certificates
 python -m pip install --quiet uv
 python -u -m benchmark.setup --cuda
 SIM=.vendor/benchmark-venv/bin/python
 GPU=.vendor/port-venv/bin/python
 "$GPU" -c 'import torch; assert torch.cuda.is_available() and torch.cuda.is_bf16_supported(); print(torch.cuda.get_device_name())'
+echo "Downloading and verifying the official Versal-9B checkpoint"
 "$SIM" -u -m benchmark.worker download
+echo "Checkpoint verified. Starting Versal-9B inference"
 "$SIM" -u -m benchmark.bowl versal9b --trials 0 1 2 --label pilot --worker-python "$GPU" --device cuda:0
