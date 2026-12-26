@@ -1,0 +1,28 @@
+[project]
+name = "versal-sim-lab"
+version = "0.1.0"
+description = "Mac desk simulation and a local protocol check for LatentVerse VersalScope"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "mujoco>=3.3,<4",
+    "numpy>=1.26,<3",
+    "scipy>=1.11",
+    "pyyaml>=6",
+    "msgpack>=1.0.8",
+    "msgpack-numpy>=0.4.8",
+    "websockets>=14,<17",
+    "pydantic>=2.5,<3",
+    "opencv-python-headless>=4.8",
+    "huggingface-hub>=1,<2",
+]
+
+[project.optional-dependencies]
+train = [
+    "torch>=2.6,<2.11",
+    "torchvision>=0.21,<0.26",
+    "transformers>=5.2,<5.7",
+    "peft>=0.18,<0.21",
+    "h5py>=3.12",
+    "pillow>=11",
+    "sentencepiece>=0.2",
+]

@@ -1,0 +1,15 @@
+.venv/
+.uv-cache/
+.vendor/
+.env
+.env.*
+*.token
+__pycache__/
+*.py[cod]
+.DS_Store
+runs/
+checkpoints/
+models/
+*.safetensors
+*.pt
+*.ckpt

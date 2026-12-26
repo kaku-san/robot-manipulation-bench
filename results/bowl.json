@@ -1,0 +1,76 @@
+{
+  "model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "dataset": "yifengzhu-hf/LIBERO-datasets",
+  "data_revision": "f13aa24a3da8c43c7225569f28c562979fa0e35a",
+  "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+  "device": "mps",
+  "epochs": 12,
+  "seed": 73,
+  "train_frames": 160,
+  "test_frames": 160,
+  "trainable": 92160,
+  "motion_errors": {
+    "numeric_head": {
+      "translation_mae": 0.2210412368863007,
+      "rotation_mae": 0.040776811017776686
+    },
+    "constant_mean": {
+      "translation_mae": 0.35806835937500003,
+      "rotation_mae": 0.04392985491071429
+    }
+  },
+  "scores": {
+    "majority": {
+      "correct": 90,
+      "correct_open": 90,
+      "correct_close": 0
+    },
+    "time_oracle": {
+      "correct": 144,
+      "correct_open": 85,
+      "correct_close": 59
+    },
+    "base": {
+      "correct": 70,
+      "correct_open": 0,
+      "correct_close": 70
+    },
+    "numeric_head": {
+      "correct": 149,
+      "correct_open": 85,
+      "correct_close": 64
+    },
+    "head_shuffled": {
+      "correct": 77,
+      "correct_open": 49,
+      "correct_close": 28
+    },
+    "head_fixed_wrist": {
+      "correct": 90,
+      "correct_open": 90,
+      "correct_close": 0
+    },
+    "lora_3": {
+      "correct": 90,
+      "correct_open": 90,
+      "correct_close": 0
+    },
+    "adapted": {
+      "correct": 102,
+      "correct_open": 34,
+      "correct_close": 68
+    },
+    "shuffled_pairs": {
+      "correct": 70,
+      "correct_open": 18,
+      "correct_close": 52
+    },
+    "fixed_wrist": {
+      "correct": 89,
+      "correct_open": 19,
+      "correct_close": 70
+    }
+  },
+  "seconds_total": 67.0
+}

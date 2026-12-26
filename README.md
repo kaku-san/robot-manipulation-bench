@@ -1,0 +1,104 @@
+# Versal simulation lab
+
+**Can a camera model learn to pick up a bowl?** We gave it pictures from two cameras and a small set of demonstrations from an existing simulator. Then we let it move a virtual robot on its own.
+
+[Watch the bowl comparison](results/bowl.mp4) · [Watch the coffee test](results/desk.mp4) · [Explore all 11 handbook layers](HANDBOOK.md) · [Try LatentVerse](#where-versal-fits)
+
+## What happened on the Mac
+
+The task in [LIBERO Spatial](https://github.com/Lifelong-Robot-Learning/LIBERO) is to pick up the black bowl between the plate and the ramekin and put it on the plate. Robosuite supplies a virtual Franka Panda arm and controller. MuJoCo simulates contact and movement. LIBERO decides whether the goal was reached.
+
+**The strongest predictor matched 149 of 160 recorded gripper commands. When it had to control the whole robot, it placed zero of three bowls.** A hand can close at the right moment and still be a few centimeters away. The next camera view then differs from anything in the demonstration.
+
+### Test 1 · Predict the next gripper command
+
+We used [SmolVLM-256M-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct) and [one public demonstration file](https://huggingface.co/datasets/yifengzhu-hf/LIBERO-datasets/tree/main/libero_spatial). Training used 10 evenly spaced frames from each of 16 demonstrations, with a front view and a wrist view per frame. Testing used 16 different demonstrations. The question was always the same. Should the gripper be commanded open or closed at this instant?
+
+| Method | Correct / 160 | What it could use |
+|---|---:|---|
+| Original vision-language model (VLM) | 70 | Two views and the instruction. It always chose close. |
+| Always choose the most common training command | 90 | No images. It always chose open. |
+| VLM with a trained LoRA adapter | 102 | Two views and the same instruction. LoRA trains a small addition to a frozen model. |
+| Timing shortcut | 144 | Which tenth of the recording we sampled. This uses the full demonstration length, a clue unavailable during normal operation. |
+| Numeric action predictor | 149 | A separate linear layer trained on the frozen visual features of both views. It outputs all seven commands for this one task. |
+| Same numeric predictor with scrambled camera pairs | 77 | The paired views now come from the wrong moments. |
+| Same numeric predictor with a frozen wrist view | 90 | Only the front view updates. |
+
+**What changed during training?** The LoRA adapter learned 92,160 parameters in the last six language blocks over 12 passes through the training frames. We compared the next-token scores of 0 and 1. The separate numeric head used ridge regression to map camera features to three translation controls, three rotation controls and one grip command. Its task is fixed. It has no mechanism for switching tasks based on language. This tests two ways to produce actions on a small sample. It cannot rank all VLAs against all VLMs.
+
+There was an earlier [pilot](results/pilot.json) on eight separate demonstrations. After three passes, the adapter simply guessed open every time. We reserved that pilot set when comparing longer training and the numeric approach. The 160 test frames share 16 trajectories, so adjacent predictions are correlated. [Exact counts and movement errors](results/bowl.json) · [Per-frame decisions](results/decisions.csv)
+
+### Test 2 · Put the controller back in the loop
+
+Each step now changes the world. For each of the first three held-out starts, we restored the same recorded initial simulator state for every method. Each run had at most the length of its original recording. The camera models saw fresh views after every movement. The success check is LIBERO's built-in task predicate. This small diagnostic does not reproduce the full official benchmark.
+
+| Who chose the arm movement? | Who chose the grip? | Placed / 3 |
+|---|---|---:|
+| Recorded demonstration | Recorded demonstration | 3 |
+| Numeric predictor | Numeric predictor | 0 |
+| Numeric predictor | LoRA adapter | 0 |
+| Recorded arm commands | Numeric predictor | 1 |
+| Numeric predictor | Recorded grip commands | 0 |
+
+The first row checks whether the simulator can reproduce the task. The last two rows provide part of the correct answer. They help locate errors. Restoring grip timing alone was insufficient. Restoring the arm commands helped once. Three starts are too few to establish which method is best.
+
+[Live run logs](results/rollouts.json) · [Partial replay checks](results/diagnostic.json) · [Simulator code](libero_sim/rollout.py)
+
+### How close is this to Kratik's project?
+
+[Kratik Lodha's release](https://huggingface.co/kratikl/Inkling-MuJoCo) trained an Inkling 2 Mini adapter with 1,604 LIBERO demonstrations. It writes whole robot action sequences as text and repeatedly acts on fresh observations. Our smaller text experiment learns only the gripper decision on one bowl task. A separate numeric model supplies the six arm channels. It would be misleading to compare our frame accuracy to his whole-task completion rate. [His code and methodology](https://github.com/kratik1/inkling-libero)
+
+## Run it yourself
+
+The existing Mac checkout is already set up. Open Terminal in the repo. Run individual commands with the environments shown below. On a fresh clone use [uv](https://docs.astral.sh/uv/) and Python 3.12. The training environment is separate from the older MuJoCo runtime that LIBERO expects.
+
+```bash
+# Fresh clone only. The training dependencies include PyTorch.
+uv sync --locked --extra train
+
+# Start with these. No accounts, weights or GPU needed for the scripted checks.
+.venv/bin/python desk.py
+.venv/bin/python layers.py
+.venv/bin/python -m unittest -v
+# Optional local graphics. Creates runs/desk.mp4.
+.venv/bin/python desk.py --video
+```
+
+In the coffee task the paddle must push the orange cube inside the green zone, avoid touching the cup and keep its peak displacement below 5 mm. Try changing the position error in [layers.py](layers.py) from 4 cm to 1 cm. Predict which layouts will still work, then run the file. These scripted checks use simulator coordinates.
+
+```bash
+# Download about 1 GB of public model and task data on first run. Train locally.
+.venv/bin/python gripper.py
+
+# Prepare and verify only the required scene assets in an isolated simulator.
+.venv/bin/python libero_sim/setup.py
+# Run the actual task using the trained head and adapter from runs/bowl/.
+.vendor/libero-lab/.venv/bin/python libero_sim/rollout.py </dev/null
+.venv/bin/python libero_sim/compare.py --demo 24
+# Repeat with one part of the answer supplied by the demonstration.
+.vendor/libero-lab/.venv/bin/python libero_sim/rollout.py --policies given_arm given_grip </dev/null
+```
+
+Use a Mac terminal with graphics support for the rendered tests. The simulator runs offline after setup and training. Standard input is redirected to skip LIBERO's optional path prompt. Playback is at 20 simulated steps per second. Real elapsed time includes camera rendering, inference, physics and recording. The comparison holds each last pre-action frame when its run ends. The result labels use the post-action simulator check.
+
+Local outputs under `runs/` can be overwritten on each rerun. Reference summaries and two short videos live in `results/`. Model weights, raw datasets, private tokens, local environments and upstream repos stay outside Git.
+
+## Where Versal fits
+
+[LatentVerseTech on Hugging Face](https://huggingface.co/LatentVerseTech) publishes [4B](https://huggingface.co/LatentVerseTech/versal4b), [9B](https://huggingface.co/LatentVerseTech/versal9b) and [16B](https://huggingface.co/LatentVerseTech/versal16b). Anonymous metadata checks succeeded for all three. We ran the official VersalScope communication test locally. **No Versal weights were loaded or trained.**
+
+```bash
+.venv/bin/python versal.py hub                  # Check model file sizes, metadata only
+.venv/bin/python versal.py fetch                # Pin the two upstream Git repos under .vendor
+.venv/bin/python versal.py tasks                # Five existing tasks
+.venv/bin/python versal.py tasks --task organize_table
+.venv/bin/python scope_check.py                # One synthetic request to a local hold policy
+```
+
+The [VersalScope benchmark](https://github.com/LatentVerseTech/VersalScope) contains 360 subtasks and 1,800 trials. The local check confirms 16 unchanged control steps from the official hold policy. It verifies the connection only. The first test I would run with real Versal weights is [pressing a single button](HANDBOOK.md#existing-simulation-tasks-worth-trying).
+
+- **Browser route.** [LatentVerse's platform](https://versal.latentversetech.com/platform/) links to [Sim Studio](https://versal.latentversetech.com/studio/). Access requires separate permission. Confirm which hosted model and scenario you can use before treating a hosted result as a specific checkpoint.
+- **Exact weights.** The [reference environment](https://github.com/LatentVerseTech/Versal/blob/44f5aa877339f0c2ee2d52819af3cdaae50f8e04/ENVIRONMENT.md) uses Linux and NVIDIA CUDA. [LatentVerse lists](https://github.com/LatentVerseTech/Versal/tree/44f5aa877339f0c2ee2d52819af3cdaae50f8e04) about 12, 20 and 40 GB of inference GPU memory for 4B, 9B and 16B respectively. Simulation and training need additional resources. These numbers differ from download sizes. Versal code and weights carry a CC BY-NC 4.0 license.
+- **Connecting the two.** Live VersalScope uses RoboDojo assets, Isaac Sim, Isaac Lab and cuRobo. Implement the [policy adapter](https://github.com/LatentVerseTech/VersalScope/blob/f2fa3c882910900fd9763fee6685ed770fddd55a/docs/POLICY_INTERFACE.md) between its observations and the [Versal camera and action format](https://github.com/LatentVerseTech/Versal/blob/44f5aa877339f0c2ee2d52819af3cdaae50f8e04/docs/USAGE.md). LIBERO's seven relative controls and Versal's dual-arm camera-frame output have different meanings. Swapping the model ID alone would produce an invalid test. Build and validate the conversion before scoring or fine-tuning.
+
+No paid job, model upload or access token is required to repeat this local experiment. Only use these scripts in simulation.

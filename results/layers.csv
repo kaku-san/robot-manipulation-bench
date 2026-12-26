@@ -1,0 +1,22 @@
+layer,change,layout,in_goal,cup_contact,cup_shift_mm,success,seconds,cube_x_mm,cube_y_mm
+baseline,Baseline with a detour when needed,easy,True,False,0.0,True,2.334,169.9,-0.0
+baseline,Baseline with a detour when needed,shifted,True,False,0.0,True,2.812,169.9,120.0
+baseline,Baseline with a detour when needed,cup,True,False,0.0,True,3.334,170.9,0.0
+1,Wider paddle (44 mm instead of 24 mm),easy,True,False,0.0,True,2.334,180.0,-0.0
+1,Wider paddle (44 mm instead of 24 mm),shifted,True,False,0.0,True,2.812,180.0,120.0
+1,Wider paddle (44 mm instead of 24 mm),cup,False,True,7.69,False,3.334,-86.3,-70.6
+2,Limit each actuator to 0.30 N,easy,False,False,0.0,False,2.334,-108.9,-0.0
+2,Limit each actuator to 0.30 N,shifted,False,False,0.0,False,2.812,-98.1,124.9
+2,Limit each actuator to 0.30 N,cup,False,False,0.0,False,3.334,-139.4,-65.9
+4,Update targets every 200 ms instead of 2 ms,easy,True,False,0.0,True,2.334,172.5,-0.0
+4,Update targets every 200 ms instead of 2 ms,shifted,True,False,0.0,True,2.812,182.4,120.0
+4,Update targets every 200 ms instead of 2 ms,cup,True,False,0.0,True,3.334,176.6,0.0
+5,Push straight without planning a detour,easy,True,False,0.0,True,2.232,169.9,-0.0
+5,Push straight without planning a detour,shifted,True,False,0.0,True,2.812,169.9,120.0
+5,Push straight without planning a detour,cup,True,True,386.74,False,2.232,148.7,-61.9
+6,Estimate the cube 4 cm above its true position,easy,False,False,0.0,False,2.492,-46.6,-32.6
+6,Estimate the cube 4 cm above its true position,shifted,False,False,0.0,False,2.972,-46.6,87.4
+6,Estimate the cube 4 cm above its true position,cup,False,False,0.0,False,3.174,-48.4,-34.8
+10,Slippery desk (friction 0.05 instead of 0.52),easy,False,False,0.0,False,2.334,224.9,-0.0
+10,Slippery desk (friction 0.05 instead of 0.52),shifted,False,False,0.0,False,2.812,224.9,120.0
+10,Slippery desk (friction 0.05 instead of 0.52),cup,False,False,0.0,False,3.334,226.6,0.0
