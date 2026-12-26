@@ -1,6 +1,6 @@
 # Versal simulation lab
 
-**[Versal-9B vs Inkling · paired LIBERO benchmark](benchmark/README.md)** — Replayed all 50 published bowl trials with matching outcomes and stopping steps. Versal-9B score pending.
+**[Versal-9B vs Inkling · paired LIBERO benchmark](benchmark/README.md)**. On three matched starting scenes, Versal-9B placed the bowl 0/3 times and Kratik’s published Inkling run scored 3/3. We ran Versal with the released weights and replayed both sets of commands locally. [Watch all three trials side by side](results/versal-vs-inkling.mp4).
 
 **Can a camera model learn to pick up a bowl?** We gave it pictures from two cameras and a small set of demonstrations from an existing simulator. Then we let it move a virtual robot on its own.
 
@@ -83,11 +83,11 @@ In the coffee task the paddle must push the orange cube inside the green zone, a
 
 Use a Mac terminal with graphics support for the rendered tests. The simulator runs offline after setup and training. Standard input is redirected to skip LIBERO's optional path prompt. Playback is at 20 simulated steps per second. Real elapsed time includes camera rendering, inference, physics and recording. The comparison holds each last pre-action frame when its run ends. The result labels use the post-action simulator check.
 
-Local outputs under `runs/` can be overwritten on each rerun. Reference summaries and two short videos live in `results/`. Model weights, raw datasets, private tokens, local environments and upstream repos stay outside Git.
+Local outputs under `runs/` can be overwritten on each rerun. Reference summaries and videos live in `results/`. Model weights, raw datasets, private tokens, local environments and upstream repos stay outside Git.
 
 ## Where Versal fits
 
-[LatentVerseTech on Hugging Face](https://huggingface.co/LatentVerseTech) publishes [4B](https://huggingface.co/LatentVerseTech/versal4b), [9B](https://huggingface.co/LatentVerseTech/versal9b) and [16B](https://huggingface.co/LatentVerseTech/versal16b). Anonymous metadata checks succeeded for all three. We ran the official VersalScope communication test locally. **No Versal weights were loaded or trained.**
+[LatentVerseTech on Hugging Face](https://huggingface.co/LatentVerseTech) publishes [4B](https://huggingface.co/LatentVerseTech/versal4b), [9B](https://huggingface.co/LatentVerseTech/versal9b) and [16B](https://huggingface.co/LatentVerseTech/versal16b). Anonymous metadata checks succeeded for all three. We ran the official VersalScope communication test locally. The cloud pilot loaded the released Versal-9B weights for inference only. The Mac runs the simulator and can replay the saved robot commands offline.
 
 ```bash
 .venv/bin/python versal.py hub                  # Check model file sizes, metadata only
@@ -97,10 +97,10 @@ Local outputs under `runs/` can be overwritten on each rerun. Reference summarie
 .venv/bin/python scope_check.py                # One synthetic request to a local hold policy
 ```
 
-The [VersalScope benchmark](https://github.com/LatentVerseTech/VersalScope) contains 360 subtasks and 1,800 trials. The local check confirms 16 unchanged control steps from the official hold policy. It verifies the connection only. The first test I would run with real Versal weights is [pressing a single button](HANDBOOK.md#existing-simulation-tasks-worth-trying).
+The [VersalScope benchmark](https://github.com/LatentVerseTech/VersalScope) contains 360 subtasks and 1,800 trials. The local check confirms 16 unchanged control steps from the official hold policy. It verifies the connection only. A useful follow-up in VersalScope would be [pressing a single button](HANDBOOK.md#existing-simulation-tasks-worth-trying).
 
 - **Browser route.** [LatentVerse's platform](https://versal.latentversetech.com/platform/) links to [Sim Studio](https://versal.latentversetech.com/studio/). Access requires separate permission. Confirm which hosted model and scenario you can use before treating a hosted result as a specific checkpoint.
 - **Exact weights.** The [reference environment](https://github.com/LatentVerseTech/Versal/blob/44f5aa877339f0c2ee2d52819af3cdaae50f8e04/ENVIRONMENT.md) uses Linux and NVIDIA CUDA. [LatentVerse lists](https://github.com/LatentVerseTech/Versal/tree/44f5aa877339f0c2ee2d52819af3cdaae50f8e04) about 12, 20 and 40 GB of inference GPU memory for 4B, 9B and 16B respectively. Simulation and training need additional resources. These numbers differ from download sizes. Versal code and weights carry a CC BY-NC 4.0 license.
 - **Connecting the two.** Live VersalScope uses RoboDojo assets, Isaac Sim, Isaac Lab and cuRobo. Implement the [policy adapter](https://github.com/LatentVerseTech/VersalScope/blob/f2fa3c882910900fd9763fee6685ed770fddd55a/docs/POLICY_INTERFACE.md) between its observations and the [Versal camera and action format](https://github.com/LatentVerseTech/Versal/blob/44f5aa877339f0c2ee2d52819af3cdaae50f8e04/docs/USAGE.md). LIBERO's seven relative controls and Versal's dual-arm camera-frame output have different meanings. Swapping the model ID alone would produce an invalid test. Build and validate the conversion before scoring or fine-tuning.
 
-No paid job, model upload or access token is required to repeat this local experiment. Only use these scripts in simulation.
+Replaying the saved actions locally requires no paid job, model upload or access token. Rerunning full Versal inference on Hugging Face incurs GPU charges. Only use these scripts in simulation.

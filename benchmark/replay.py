@@ -40,14 +40,17 @@ def replay(env, start, moves, expected, movie):
     if bool(done) != expected["success"] or step != expected["steps"]:
         raise ValueError(f"Replay differed at step {step}. Do not publish a comparison.")
     xyz = np.array(positions)
+    height_change = 100 * (xyz[:, 2] - xyz[0, 2])
     metrics = dict(steps=step, success=bool(done),
                    close_commands=commands.count("Close"),
-                   peak_bowl_rise_cm=round(float(100 * (xyz[:, 2].max() - xyz[0, 2])), 2),
+                   peak_bowl_rise_cm=round(float(height_change.max()), 2),
+                   peak_rise_step=int(height_change.argmax()),
                    max_bowl_xy_displacement_cm=round(float(100 * np.linalg.norm(
                        xyz[:, :2] - xyz[0, :2], axis=1).max()), 2),
                    initial_bowl_plate_xy_cm=round(gaps[0] * 100, 2),
+                   closest_bowl_plate_xy_cm=round(min(gaps) * 100, 2),
                    final_bowl_plate_xy_cm=round(gaps[-1] * 100, 2))
-    return dict(metrics=metrics, frames=frames, commands=commands)
+    return dict(metrics=metrics, frames=frames, commands=commands, rise=height_change)
 
 
 @lru_cache(None)
@@ -83,10 +86,12 @@ def frame(trial, pair, t):
             message = "Placed on plate" if data["metrics"]["success"] else "Time limit reached"
             color = "#176957" if data["metrics"]["success"] else "#A64422"
             label(x, 691, message, 21, color, True)
-            label(x+512, 691, "Final frame", 18, MUTED, False, "rm")
+            label(x+512, 691, f"Peak rise  {data['metrics']['peak_bowl_rise_cm']:.1f} cm", 18, MUTED, False, "rm")
         else:
             label(x, 691, f"Gripper command  /  {data['commands'][k]}", 20, INK)
-    label(36, 735, "Same starting scene and step limit. Playback follows simulator time at 20 steps per second.", 17, MUTED)
+            rise = round(float(data['rise'][k]), 1) or 0.
+            label(x+512, 691, f"Bowl rise  {rise:.1f} cm", 18, MUTED, False, "rm")
+    label(36, 735, "Recorded movements at 20 simulated steps per second. Each side freezes when its trial ends.", 17, MUTED)
     return im.tobytes()
 
 

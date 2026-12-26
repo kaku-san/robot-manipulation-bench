@@ -23,6 +23,7 @@ class ReplayTests(unittest.TestCase):
         actions = [[0.] * 6 + [1.], [0.] * 6 + [-1.]]
         metrics = replay.replay(env, None, actions, dict(steps=2, success=True), False)["metrics"]
         self.assertEqual(metrics, dict(steps=2, success=True, close_commands=1, peak_bowl_rise_cm=4.,
+                          peak_rise_step=1, closest_bowl_plate_xy_cm=1.,
                           max_bowl_xy_displacement_cm=13., initial_bowl_plate_xy_cm=14.,
                           final_bowl_plate_xy_cm=1.))
         env.step = lambda action: (observation(0.14, 0.02), 0., True, {})

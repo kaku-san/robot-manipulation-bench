@@ -34,7 +34,16 @@ Start with one scene, one camera arrangement, one controller, one action convent
 | Does a world model improve a decision? | Save one simulated state. Predict what happens for a straight push and a detour, then reset and execute both. | Predicted vs observed contact and final position. Compare against a simple straight-line collision check. |
 | Does a world-action model help? | Run a model that learns future observations and actions. Compare it with a matched action-only version when available. | Whole-task outcomes and prediction errors separately. If training data, size or compute change too, the test cannot isolate the effect of future prediction. |
 
-These are proposed tests. This repo has no Astra, Claude, Versal or world-model scores. Its simulator provides the outcome used for grading. It is a physics engine, distinct from a learned world model.
+The [Versal-9B pilot](benchmark/README.md) tested the VLA question on three official starts. These experiments have no Astra, Claude or learned world-model scores. The simulator computes the physical outcome and LIBERO checks the goal.
+
+### Reading the first Versal trial
+
+Pause the [paired replay](results/versal-vs-inkling.mp4) at 8.5 seconds. The robot on the right has raised the correct bowl by 8.43 cm, yet the plate is still far away. Trace those movements through the stack.
+
+1. **Cameras and model, layers 6–7.** Versal receives the goal, camera views and hand state. It predicts 50 future hand targets. Our code follows the first eight before asking again.
+2. **Control and hardware, layers 4 and 1.** The adapter turns each target into a small position change, a rotation and a command to open or close the fingers. The simulated arm tries to follow it. A close command cannot tell you whether a bowl is between the fingers.
+3. **Simulation and scoring, layers 10–11.** MuJoCo updates the bowl's position. LIBERO checks whether it is on the plate. On this start, Versal never brought the two centers closer than 10.57 cm horizontally. The partial lift earned no placement.
+4. **Training data, layer 8.** Kratik trained Inkling on LIBERO demonstrations. We ran Versal with no additional training. A useful next test changes one setting at a time before spending money on fine-tuning.
 
 ## Existing simulation tasks worth trying
 

@@ -62,6 +62,30 @@ class GeometryTests(unittest.TestCase):
 
 @unittest.skipUnless(os.environ.get("LIBERO_LIVE") == "1", "optional live simulator")
 class PandaTests(unittest.TestCase):
+    def test_inkling_targets_round_trip(self):
+        """A known-good controller target should survive the camera adapter."""
+        from benchmark import bowl, inkling
+        env, starts = bowl.make_env()
+        self.addCleanup(env.close)
+        from robosuite.utils.camera_utils import get_camera_extrinsic_matrix
+        for i in (0, 1, 2):
+            bowl.reset(env, starts[i])
+            for step, action in enumerate(inkling.replay(i), 1):
+                ctrl = env.robots[0].controller
+                ctrl.set_goal(np.array(action[:6]))
+                cam = np.linalg.inv(get_camera_extrinsic_matrix(env.sim, "agentview"))
+                target = dict(xyz_camera=[cam[:3, :3] @ ctrl.goal_pos + cam[:3, 3]],
+                              rotmat_camera=[cam[:3, :3] @ ctrl.goal_ori],
+                              gripper=[float(action[-1] < 0)])
+                restored = osc_action(env, target, 0)
+                np.testing.assert_allclose(restored[:6], action[:6], rtol=0, atol=1e-6)
+                self.assertEqual(np.sign(action[6]), restored[6])
+                _, _, done, _ = env.step(restored.tolist())
+                if done:
+                    break
+            self.assertTrue(done)
+            self.assertEqual(step, inkling.bowl()[i]["steps"])
+
     def test_camera_and_control(self):
         base = Path(__file__).resolve().parents[1] / ".vendor/libero-lab"
         os.environ.update(LIBERO_CONFIG_PATH=str(base / "config"), NUMBA_DISABLE_JIT="1",
