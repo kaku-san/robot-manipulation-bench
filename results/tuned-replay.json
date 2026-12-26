@@ -1,0 +1,413 @@
+[
+  {
+    "trial": 0,
+    "inkling": {
+      "steps": 76,
+      "success": true,
+      "close_commands": 37,
+      "peak_bowl_rise_cm": 9.19,
+      "peak_rise_step": 65,
+      "max_bowl_xy_displacement_cm": 12.8,
+      "initial_bowl_plate_xy_cm": 11.69,
+      "closest_bowl_plate_xy_cm": 0.62,
+      "final_bowl_plate_xy_cm": 0.73
+    },
+    "versal": {
+      "steps": 220,
+      "success": false,
+      "close_commands": 145,
+      "peak_bowl_rise_cm": 8.43,
+      "peak_rise_step": 156,
+      "max_bowl_xy_displacement_cm": 2.78,
+      "initial_bowl_plate_xy_cm": 11.69,
+      "closest_bowl_plate_xy_cm": 10.57,
+      "final_bowl_plate_xy_cm": 10.73
+    },
+    "tuned": {
+      "steps": 220,
+      "success": false,
+      "close_commands": 38,
+      "peak_bowl_rise_cm": 9.61,
+      "peak_rise_step": 186,
+      "max_bowl_xy_displacement_cm": 7.86,
+      "initial_bowl_plate_xy_cm": 11.69,
+      "closest_bowl_plate_xy_cm": 4.74,
+      "final_bowl_plate_xy_cm": 5.56
+    },
+    "contact_snapshots": {
+      "inkling": {
+        "peak": {
+          "step": 65,
+          "command": "Close",
+          "bowl_rise_cm": 9.19,
+          "gap_cm": 3.28,
+          "touching": [
+            "gripper0_finger_joint1_tip",
+            "gripper0_finger_joint2_tip"
+          ]
+        },
+        "nearest": {
+          "step": 75,
+          "command": "Close",
+          "bowl_rise_cm": 1.53,
+          "gap_cm": 0.62,
+          "touching": [
+            "gripper0_finger_joint1_tip",
+            "gripper0_finger_joint2_tip"
+          ]
+        },
+        "end": {
+          "step": 76,
+          "command": "Close",
+          "bowl_rise_cm": 1.07,
+          "gap_cm": 0.73,
+          "touching": [
+            "gripper0_finger_joint1_tip",
+            "gripper0_finger_joint2_tip",
+            "gripper0_leftfinger",
+            "gripper0_rightfinger",
+            "plate_1_main"
+          ]
+        }
+      },
+      "versal": {
+        "peak": {
+          "step": 156,
+          "command": "Close",
+          "bowl_rise_cm": 8.43,
+          "gap_cm": 10.88,
+          "touching": []
+        },
+        "nearest": {
+          "step": 180,
+          "command": "Open",
+          "bowl_rise_cm": 0.84,
+          "gap_cm": 10.57,
+          "touching": [
+            "gripper0_leftfinger",
+            "gripper0_rightfinger"
+          ]
+        },
+        "end": {
+          "step": 220,
+          "command": "Open",
+          "bowl_rise_cm": 0.2,
+          "gap_cm": 10.73,
+          "touching": [
+            "gripper0_leftfinger",
+            "gripper0_rightfinger",
+            "plate_1_main",
+            "table"
+          ]
+        }
+      },
+      "tuned": {
+        "peak": {
+          "step": 186,
+          "command": "Open",
+          "bowl_rise_cm": 9.61,
+          "gap_cm": 11.33,
+          "touching": [
+            "gripper0_leftfinger",
+            "gripper0_rightfinger"
+          ]
+        },
+        "nearest": {
+          "step": 201,
+          "command": "Open",
+          "bowl_rise_cm": 4.94,
+          "gap_cm": 4.74,
+          "touching": [
+            "gripper0_leftfinger",
+            "gripper0_rightfinger"
+          ]
+        },
+        "end": {
+          "step": 220,
+          "command": "Open",
+          "bowl_rise_cm": 6.4,
+          "gap_cm": 5.56,
+          "touching": [
+            "gripper0_leftfinger",
+            "gripper0_rightfinger"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "trial": 1,
+    "inkling": {
+      "steps": 74,
+      "success": true,
+      "close_commands": 37,
+      "peak_bowl_rise_cm": 9.97,
+      "peak_rise_step": 63,
+      "max_bowl_xy_displacement_cm": 13.66,
+      "initial_bowl_plate_xy_cm": 12.56,
+      "closest_bowl_plate_xy_cm": 1.34,
+      "final_bowl_plate_xy_cm": 1.34
+    },
+    "versal": {
+      "steps": 220,
+      "success": false,
+      "close_commands": 94,
+      "peak_bowl_rise_cm": 0.32,
+      "peak_rise_step": 118,
+      "max_bowl_xy_displacement_cm": 2.87,
+      "initial_bowl_plate_xy_cm": 12.56,
+      "closest_bowl_plate_xy_cm": 12.56,
+      "final_bowl_plate_xy_cm": 13.59
+    },
+    "tuned": {
+      "steps": 220,
+      "success": false,
+      "close_commands": 59,
+      "peak_bowl_rise_cm": 8.9,
+      "peak_rise_step": 185,
+      "max_bowl_xy_displacement_cm": 4.9,
+      "initial_bowl_plate_xy_cm": 12.56,
+      "closest_bowl_plate_xy_cm": 8.6,
+      "final_bowl_plate_xy_cm": 8.78
+    },
+    "contact_snapshots": {
+      "inkling": {
+        "peak": {
+          "step": 63,
+          "command": "Close",
+          "bowl_rise_cm": 9.97,
+          "gap_cm": 3.83,
+          "touching": [
+            "gripper0_finger_joint1_tip",
+            "gripper0_finger_joint2_tip",
+            "gripper0_rightfinger"
+          ]
+        },
+        "nearest": {
+          "step": 74,
+          "command": "Close",
+          "bowl_rise_cm": 1.38,
+          "gap_cm": 1.34,
+          "touching": [
+            "gripper0_finger_joint1_tip",
+            "gripper0_finger_joint2_tip",
+            "gripper0_rightfinger",
+            "plate_1_main"
+          ]
+        },
+        "end": {
+          "step": 74,
+          "command": "Close",
+          "bowl_rise_cm": 1.38,
+          "gap_cm": 1.34,
+          "touching": [
+            "gripper0_finger_joint1_tip",
+            "gripper0_finger_joint2_tip",
+            "gripper0_rightfinger",
+            "plate_1_main"
+          ]
+        }
+      },
+      "versal": {
+        "peak": {
+          "step": 118,
+          "command": "Open",
+          "bowl_rise_cm": 0.32,
+          "gap_cm": 13.21,
+          "touching": [
+            "gripper0_rightfinger",
+            "table"
+          ]
+        },
+        "nearest": {
+          "step": 10,
+          "command": "Close",
+          "bowl_rise_cm": 0.0,
+          "gap_cm": 12.56,
+          "touching": [
+            "table"
+          ]
+        },
+        "end": {
+          "step": 220,
+          "command": "Open",
+          "bowl_rise_cm": 0.0,
+          "gap_cm": 13.59,
+          "touching": [
+            "table"
+          ]
+        }
+      },
+      "tuned": {
+        "peak": {
+          "step": 185,
+          "command": "Open",
+          "bowl_rise_cm": 8.9,
+          "gap_cm": 11.91,
+          "touching": [
+            "gripper0_leftfinger",
+            "gripper0_rightfinger"
+          ]
+        },
+        "nearest": {
+          "step": 195,
+          "command": "Open",
+          "bowl_rise_cm": 0.98,
+          "gap_cm": 8.6,
+          "touching": [
+            "plate_1_main",
+            "table"
+          ]
+        },
+        "end": {
+          "step": 220,
+          "command": "Close",
+          "bowl_rise_cm": 0.75,
+          "gap_cm": 8.78,
+          "touching": [
+            "gripper0_rightfinger",
+            "plate_1_main",
+            "table"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "trial": 2,
+    "inkling": {
+      "steps": 78,
+      "success": true,
+      "close_commands": 43,
+      "peak_bowl_rise_cm": 11.02,
+      "peak_rise_step": 63,
+      "max_bowl_xy_displacement_cm": 19.56,
+      "initial_bowl_plate_xy_cm": 16.85,
+      "closest_bowl_plate_xy_cm": 2.45,
+      "final_bowl_plate_xy_cm": 2.45
+    },
+    "versal": {
+      "steps": 220,
+      "success": false,
+      "close_commands": 92,
+      "peak_bowl_rise_cm": 1.15,
+      "peak_rise_step": 166,
+      "max_bowl_xy_displacement_cm": 4.0,
+      "initial_bowl_plate_xy_cm": 16.85,
+      "closest_bowl_plate_xy_cm": 15.97,
+      "final_bowl_plate_xy_cm": 15.97
+    },
+    "tuned": {
+      "steps": 220,
+      "success": false,
+      "close_commands": 47,
+      "peak_bowl_rise_cm": 2.39,
+      "peak_rise_step": 105,
+      "max_bowl_xy_displacement_cm": 8.29,
+      "initial_bowl_plate_xy_cm": 16.85,
+      "closest_bowl_plate_xy_cm": 11.65,
+      "final_bowl_plate_xy_cm": 12.04
+    },
+    "contact_snapshots": {
+      "inkling": {
+        "peak": {
+          "step": 63,
+          "command": "Close",
+          "bowl_rise_cm": 11.02,
+          "gap_cm": 5.73,
+          "touching": [
+            "gripper0_finger_joint1_tip",
+            "gripper0_finger_joint2_tip",
+            "gripper0_rightfinger"
+          ]
+        },
+        "nearest": {
+          "step": 78,
+          "command": "Close",
+          "bowl_rise_cm": 0.98,
+          "gap_cm": 2.45,
+          "touching": [
+            "gripper0_finger_joint1_tip",
+            "gripper0_finger_joint2_tip",
+            "gripper0_rightfinger",
+            "plate_1_main"
+          ]
+        },
+        "end": {
+          "step": 78,
+          "command": "Close",
+          "bowl_rise_cm": 0.98,
+          "gap_cm": 2.45,
+          "touching": [
+            "gripper0_finger_joint1_tip",
+            "gripper0_finger_joint2_tip",
+            "gripper0_rightfinger",
+            "plate_1_main"
+          ]
+        }
+      },
+      "versal": {
+        "peak": {
+          "step": 166,
+          "command": "Open",
+          "bowl_rise_cm": 1.15,
+          "gap_cm": 17.96,
+          "touching": [
+            "gripper0_rightfinger",
+            "table"
+          ]
+        },
+        "nearest": {
+          "step": 220,
+          "command": "Open",
+          "bowl_rise_cm": 0.09,
+          "gap_cm": 15.97,
+          "touching": [
+            "gripper0_rightfinger",
+            "table"
+          ]
+        },
+        "end": {
+          "step": 220,
+          "command": "Open",
+          "bowl_rise_cm": 0.09,
+          "gap_cm": 15.97,
+          "touching": [
+            "gripper0_rightfinger",
+            "table"
+          ]
+        }
+      },
+      "tuned": {
+        "peak": {
+          "step": 105,
+          "command": "Open",
+          "bowl_rise_cm": 2.39,
+          "gap_cm": 11.94,
+          "touching": [
+            "gripper0_finger_joint2_tip"
+          ]
+        },
+        "nearest": {
+          "step": 109,
+          "command": "Open",
+          "bowl_rise_cm": -0.02,
+          "gap_cm": 11.65,
+          "touching": [
+            "plate_1_main",
+            "table"
+          ]
+        },
+        "end": {
+          "step": 220,
+          "command": "Open",
+          "bowl_rise_cm": -0.06,
+          "gap_cm": 12.04,
+          "touching": [
+            "table"
+          ]
+        }
+      }
+    }
+  }
+]

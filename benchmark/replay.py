@@ -22,12 +22,24 @@ def replay(env, start, moves, expected, movie):
         raise ValueError("Unexpected target")
     if env.env.control_freq != FPS or len(moves) != expected["steps"]:
         raise ValueError("Replay length or frame rate mismatch")
-    frames, positions, gaps, commands = [], [], [], []
+    frames, positions, gaps, commands, contacts = [], [], [], [], []
+    sim = env.sim
+    bodies = sim.model.body_names
+    target = bodies.index("akita_black_bowl_1_main")
+    geom_body = sim.model.geom_bodyid
     def observe(command):
         pos = obs["akita_black_bowl_1_pos"].copy()
         positions.append(pos)
         gaps.append(float(np.linalg.norm(pos[:2] - obs["plate_1_pos"][:2])))
         commands.append(command)
+        # Snapshot contact partners, not a grasp classifier. Finger links and
+        # fingertip pads are separate collision bodies in this Panda model.
+        partners = set()
+        for c in sim.data.contact[:sim.data.ncon]:
+            a, b = geom_body[c.geom1], geom_body[c.geom2]
+            if a == target or b == target:
+                partners.add(bodies[b if a == target else a])
+        contacts.append(sorted(partners))
         if movie:
             rgb = env.sim.render(camera_name="agentview", height=512, width=512)
             frames.append(Image.fromarray(rgb[::-1].copy()))
@@ -50,7 +62,12 @@ def replay(env, start, moves, expected, movie):
                    initial_bowl_plate_xy_cm=round(gaps[0] * 100, 2),
                    closest_bowl_plate_xy_cm=round(min(gaps) * 100, 2),
                    final_bowl_plate_xy_cm=round(gaps[-1] * 100, 2))
-    return dict(metrics=metrics, frames=frames, commands=commands, rise=height_change,
+    def snapshot(i):
+        return dict(step=i, command=commands[i], bowl_rise_cm=round(float(height_change[i]), 2),
+                    gap_cm=round(gaps[i] * 100, 2), touching=contacts[i])
+    checkpoints = dict(peak=snapshot(metrics["peak_rise_step"]),
+                       nearest=snapshot(int(np.argmin(gaps))), end=snapshot(step))
+    return dict(metrics=metrics, contacts=checkpoints, frames=frames, commands=commands, rise=height_change,
                 gap=np.asarray(gaps) * 100)
 
 
@@ -141,6 +158,9 @@ def main():
             if args.tuned:
                 pair.append(replay(env, starts[i], extra[str(i)], tuned["rows"][i], args.movie))
                 rows[-1]["tuned"] = pair[-1]["metrics"]
+                rows[-1]["contact_snapshots"] = {
+                    name: item["contacts"] for name, item in zip(("inkling", "versal", "tuned"), pair)
+                }
             print(rows[-1], flush=True)
             if ff:
                 limit = max(item["metrics"]["steps"] for item in pair)

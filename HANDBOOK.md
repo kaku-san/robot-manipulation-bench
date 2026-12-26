@@ -43,7 +43,13 @@ Pause the [paired replay](results/versal-vs-inkling.mp4) at 8.5 seconds. The rob
 1. **Cameras and model, layers 6–7.** Versal receives the goal, camera views and hand state. It predicts 50 future hand targets. Our code follows the first eight before asking again.
 2. **Control and hardware, layers 4 and 1.** The adapter turns each target into a small position change, a rotation and a command to open or close the fingers. The simulated arm tries to follow it. A close command cannot tell you whether a bowl is between the fingers.
 3. **Simulation and scoring, layers 10–11.** MuJoCo updates the bowl's position. LIBERO checks whether it is on the plate. On this start, Versal never brought the two centers closer than 10.57 cm horizontally. The partial lift earned no placement.
-4. **Training data, layer 8.** Kratik trained Inkling on LIBERO demonstrations. We ran Versal with no additional training. A useful next test changes one setting at a time before spending money on fine-tuning.
+4. **Training data, layer 8.** Kratik trained Inkling on LIBERO demonstrations. Our first Versal test used the released model. Then we changed only the weights of a small add-on and repeated the same three starts.
+
+### Did learning from demonstrations solve the task?
+
+Watch the [three-way replay](results/tuned-comparison.mp4) around 11 seconds. The trained version on the right brought the bowl within 4.74 cm of the plate center horizontally, compared with 10.57 cm in the middle. The bowl was still above the table. At timeout the simulator still recorded both fingers touching it, even though the model had told the gripper to open.
+
+That sequence connects three layers. Layer 7 chose a movement. Layer 10 determined what the objects actually did. Layer 11 checked the final placement. The [fine-tuning experiment](benchmark/TUNING.md) reduced prediction error by 37.6% on four separate demonstrations, but the robot still completed zero of three placements. When judging a robot, ask which of those outcomes a reported score measures.
 
 ## Existing simulation tasks worth trying
 

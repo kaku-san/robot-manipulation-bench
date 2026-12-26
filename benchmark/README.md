@@ -1,5 +1,7 @@
 # Versal-9B against Inkling on one bowl task
 
+This page covers the original model. The [fine-tuning report](TUNING.md) and [three-way replay](../results/tuned-comparison.mp4) show what changed after training on 41 bowl demonstrations.
+
 **Question** — Can the released [Versal-9B](https://huggingface.co/LatentVerseTech/versal9b/tree/ddce17e3543c4ed3877619afc312e7bdc8b34474) complete the same LIBERO task as Kratik Lodha's [Inkling-MuJoCo](https://huggingface.co/kratikl/Inkling-MuJoCo)?
 
 A virtual Panda arm must move the black bowl between a plate and a ramekin onto the plate. We give both systems identical starting scenes and the same time limit. The simulator checks if the bowl reached the plate. Correctly guessing when to close the fingers earns no partial credit.
@@ -28,6 +30,7 @@ The [Hugging Face job](https://huggingface.co/jobs/kakusanjain/6b2ff48eb24e6835c
 | [Local action replay](../results/inkling-replay.json) | 49 / 50 | All 50 outcomes and stopping steps match. We replayed the saved commands, without calling Inkling. |
 | Inkling on the pilot starts 0, 1, 2 | 3 / 3 | The published traces succeed at steps 76, 74, 78 respectively. |
 | [Versal-9B on starts 0, 1, 2](../results/versal-pilot.json) | 0 / 3 | All three completed the 220-step budget. Every local replay matched the cloud outcome and stopping step. |
+| [Fine-tuned Versal-9B on starts 0, 1, 2](../results/tuned-pilot.json) | 0 / 3 | The bowl got closer in all three starts. Each attempt reached the 220-step limit. |
 
 The often quoted 92.85% covers 2,000 trials over 40 tasks. This comparison uses one task. Our earlier SmolVLM experiment used demonstration resets and a different MuJoCo release. Those results cannot be added to this table.
 
@@ -46,7 +49,7 @@ The [reference environment](https://github.com/kratik1/inkling-libero/blob/eaaa2
 
 We checked the conversion from camera targets to arm commands separately. The [control test](test_geometry.py) turns Kratik's successful commands into camera targets using the simulator's controller, then feeds those targets through our adapter. All three still finished at the same steps. This verifies the arithmetic for known targets. It leaves open whether Versal predicts targets with the intended wrist alignment and timing.
 
-For the next experiment, keep these three starts and weights fixed. Compare eight movements per camera update with four. At 20 simulator steps per second, that changes the observation interval from 0.4 to 0.2 simulated seconds. Track placements, peak bowl height, closest horizontal distance and compute per attempt. Faster feedback could help recover from a poor grasp. It could also interrupt a useful movement. Keep starts 3–49 for evaluating the chosen settings later. No additional GPU trial has been run.
+The [fine-tuning run](TUNING.md) kept the interval at eight movements per camera update. A separate test could keep the three starts and trained weights fixed and compare eight movements per update with four. At 20 simulator steps per second, that changes the observation interval from 0.4 to 0.2 simulated seconds. Track placements, peak bowl height, closest horizontal distance and compute per attempt. Faster feedback could help recover from a poor grasp. It could also interrupt a useful movement. Keep starts 3–49 for evaluating the chosen settings later.
 
 ## Repeat the free checks
 

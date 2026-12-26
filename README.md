@@ -1,6 +1,6 @@
 # Versal simulation lab
 
-**[Versal-9B vs Inkling · paired LIBERO benchmark](benchmark/README.md)**. On three matched starting scenes, Versal-9B placed the bowl 0/3 times and Kratik’s published Inkling run scored 3/3. We ran Versal with the released weights and replayed both sets of commands locally. [Watch all three trials side by side](results/versal-vs-inkling.mp4).
+**[Did fine-tuning Versal-9B help?](benchmark/TUNING.md)** We trained a small adapter on 41 bowl demonstrations. The bowl came closer to the plate in all three trials. Both the [original](benchmark/README.md) and fine-tuned Versal scored 0/3 for placement. Kratik’s published Inkling commands scored 3/3 on the same starts. [Watch all three methods side by side](results/tuned-comparison.mp4).
 
 **Can a camera model learn to pick up a bowl?** We gave it pictures from two cameras and a small set of demonstrations from an existing simulator. Then we let it move a virtual robot on its own.
 
@@ -87,7 +87,7 @@ Local outputs under `runs/` can be overwritten on each rerun. Reference summarie
 
 ## Where Versal fits
 
-[LatentVerseTech on Hugging Face](https://huggingface.co/LatentVerseTech) publishes [4B](https://huggingface.co/LatentVerseTech/versal4b), [9B](https://huggingface.co/LatentVerseTech/versal9b) and [16B](https://huggingface.co/LatentVerseTech/versal16b). Anonymous metadata checks succeeded for all three. We ran the official VersalScope communication test locally. The cloud pilot loaded the released Versal-9B weights for inference only. The Mac runs the simulator and can replay the saved robot commands offline.
+[LatentVerseTech on Hugging Face](https://huggingface.co/LatentVerseTech) publishes [4B](https://huggingface.co/LatentVerseTech/versal4b), [9B](https://huggingface.co/LatentVerseTech/versal9b) and [16B](https://huggingface.co/LatentVerseTech/versal16b). Anonymous metadata checks succeeded for all three. We ran the official VersalScope communication test locally. The first cloud job ran the released Versal-9B weights. The second trained and tested a small adapter with those weights frozen. The Mac runs the simulator and can replay the saved robot commands offline.
 
 ```bash
 .venv/bin/python versal.py hub                  # Check model file sizes, metadata only

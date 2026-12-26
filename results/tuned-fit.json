@@ -1,0 +1,86 @@
+{
+  "revision": "ddce17e3543c4ed3877619afc312e7bdc8b34474",
+  "schema": "versal9b-act-down4-output-r16-a32-v1",
+  "trainable": 344672,
+  "seed": 712,
+  "lr": 0.0004,
+  "rank": 16,
+  "batch": 8,
+  "stride": 8,
+  "train_windows": 531,
+  "val_windows": 49,
+  "text_dropout": 0.1,
+  "epochs": [
+    {
+      "epoch": 1,
+      "updates": 67,
+      "seen": 531,
+      "train": 0.07864756683100772,
+      "val": 0.07611464771765228,
+      "elapsed": 143.4
+    },
+    {
+      "epoch": 2,
+      "updates": 134,
+      "seen": 1062,
+      "train": 0.06798483690039979,
+      "val": 0.06792054239812555,
+      "elapsed": 218.7
+    },
+    {
+      "epoch": 3,
+      "updates": 201,
+      "seen": 1593,
+      "train": 0.056836161587085654,
+      "val": 0.06222415287807888,
+      "elapsed": 288.1
+    },
+    {
+      "epoch": 4,
+      "updates": 268,
+      "seen": 2124,
+      "train": 0.052155550051894456,
+      "val": 0.058538844837445994,
+      "elapsed": 357.7
+    },
+    {
+      "epoch": 5,
+      "updates": 335,
+      "seen": 2655,
+      "train": 0.05049356583483068,
+      "val": 0.055944405201518416,
+      "elapsed": 427.5
+    },
+    {
+      "epoch": 6,
+      "updates": 402,
+      "seen": 3186,
+      "train": 0.0459557573851233,
+      "val": 0.05480457774876636,
+      "elapsed": 497.5
+    },
+    {
+      "epoch": 7,
+      "updates": 469,
+      "seen": 3717,
+      "train": 0.04479537338234148,
+      "val": 0.054119210747279684,
+      "elapsed": 567.9
+    },
+    {
+      "epoch": 8,
+      "updates": 536,
+      "seen": 4248,
+      "train": 0.04724410575553214,
+      "val": 0.054113784225239436,
+      "elapsed": 639.0
+    }
+  ],
+  "initial_val": 0.08676505766390842,
+  "stop": "planned_passes",
+  "selected": 8,
+  "sha256": "93f4adf0a52ef3b2edf76488af0c03696958bbc8c3439bd1758c81c8c841b3f6",
+  "restored_val": 0.054110370823467265,
+  "peak_gib": 49.987,
+  "elapsed": 648.7
+}
