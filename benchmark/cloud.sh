@@ -22,14 +22,17 @@ python -u -m benchmark.setup --cuda
 SIM=.vendor/benchmark-venv/bin/python
 GPU=.vendor/port-venv/bin/python
 "$GPU" -c 'import torch; assert torch.cuda.is_available() and torch.cuda.is_bf16_supported(); print(torch.cuda.get_device_name())'
-if [[ ${1:-} == finetune ]]; then
+if [[ ${1:-} == finetune || ${1:-} == paired ]]; then
     uv pip install --python "$SIM" pyarrow==25.0.0
     "$SIM" -m benchmark.finetune_data prepare
 fi
 echo "Downloading and verifying the official Versal-9B checkpoint"
 "$SIM" -u -m benchmark.worker download
 echo "Checkpoint verified. Starting Versal-9B inference"
-if [[ ${1:-} == finetune ]]; then
+if [[ ${1:-} == paired ]]; then
+    export HF_HUB_OFFLINE=1
+    "$SIM" -u -m benchmark.paired "$START"
+elif [[ ${1:-} == finetune ]]; then
     export HF_HUB_OFFLINE=1
     "$GPU" -m benchmark.fit --deadline "$((START + 85 * 60))"
     "$GPU" -c 'from benchmark.weights_log import emit; emit("runs/versal/trained/adapter.safetensors")'
