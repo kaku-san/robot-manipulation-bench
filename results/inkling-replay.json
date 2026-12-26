@@ -1,0 +1,518 @@
+{
+  "source": "inkling_trace_replay",
+  "suite": "libero_spatial",
+  "task": 0,
+  "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "steps_max": 220,
+  "simulator": {
+    "hf-libero": "0.1.5",
+    "mujoco": "3.3.2",
+    "robosuite": "1.4.0"
+  },
+  "reference_revision": "26348aa682bbb4405d0c9ea7b0a214d162774ceb",
+  "requested": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "rows": [
+    {
+      "trial": 0,
+      "steps": 76,
+      "success": true,
+      "seconds": 1.14,
+      "reference_success": true,
+      "reference_steps": 76,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 1,
+      "steps": 74,
+      "success": true,
+      "seconds": 1.15,
+      "reference_success": true,
+      "reference_steps": 74,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 2,
+      "steps": 78,
+      "success": true,
+      "seconds": 1.16,
+      "reference_success": true,
+      "reference_steps": 78,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 3,
+      "steps": 78,
+      "success": true,
+      "seconds": 1.2,
+      "reference_success": true,
+      "reference_steps": 78,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 4,
+      "steps": 71,
+      "success": true,
+      "seconds": 1.12,
+      "reference_success": true,
+      "reference_steps": 71,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 5,
+      "steps": 74,
+      "success": true,
+      "seconds": 1.26,
+      "reference_success": true,
+      "reference_steps": 74,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 6,
+      "steps": 73,
+      "success": true,
+      "seconds": 1.18,
+      "reference_success": true,
+      "reference_steps": 73,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 7,
+      "steps": 77,
+      "success": true,
+      "seconds": 1.29,
+      "reference_success": true,
+      "reference_steps": 77,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 8,
+      "steps": 78,
+      "success": true,
+      "seconds": 1.17,
+      "reference_success": true,
+      "reference_steps": 78,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 9,
+      "steps": 74,
+      "success": true,
+      "seconds": 1.19,
+      "reference_success": true,
+      "reference_steps": 74,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 10,
+      "steps": 74,
+      "success": true,
+      "seconds": 1.19,
+      "reference_success": true,
+      "reference_steps": 74,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 11,
+      "steps": 73,
+      "success": true,
+      "seconds": 1.2,
+      "reference_success": true,
+      "reference_steps": 73,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 12,
+      "steps": 74,
+      "success": true,
+      "seconds": 1.2,
+      "reference_success": true,
+      "reference_steps": 74,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 13,
+      "steps": 79,
+      "success": true,
+      "seconds": 1.24,
+      "reference_success": true,
+      "reference_steps": 79,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 14,
+      "steps": 76,
+      "success": true,
+      "seconds": 1.17,
+      "reference_success": true,
+      "reference_steps": 76,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 15,
+      "steps": 72,
+      "success": true,
+      "seconds": 1.17,
+      "reference_success": true,
+      "reference_steps": 72,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 16,
+      "steps": 74,
+      "success": true,
+      "seconds": 1.11,
+      "reference_success": true,
+      "reference_steps": 74,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 17,
+      "steps": 71,
+      "success": true,
+      "seconds": 1.06,
+      "reference_success": true,
+      "reference_steps": 71,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 18,
+      "steps": 81,
+      "success": true,
+      "seconds": 1.2,
+      "reference_success": true,
+      "reference_steps": 81,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 19,
+      "steps": 78,
+      "success": true,
+      "seconds": 1.22,
+      "reference_success": true,
+      "reference_steps": 78,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 20,
+      "steps": 75,
+      "success": true,
+      "seconds": 1.15,
+      "reference_success": true,
+      "reference_steps": 75,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 21,
+      "steps": 73,
+      "success": true,
+      "seconds": 1.19,
+      "reference_success": true,
+      "reference_steps": 73,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 22,
+      "steps": 77,
+      "success": true,
+      "seconds": 1.15,
+      "reference_success": true,
+      "reference_steps": 77,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 23,
+      "steps": 72,
+      "success": true,
+      "seconds": 1.06,
+      "reference_success": true,
+      "reference_steps": 72,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 24,
+      "steps": 72,
+      "success": true,
+      "seconds": 1.11,
+      "reference_success": true,
+      "reference_steps": 72,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 25,
+      "steps": 71,
+      "success": true,
+      "seconds": 1.12,
+      "reference_success": true,
+      "reference_steps": 71,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 26,
+      "steps": 76,
+      "success": true,
+      "seconds": 1.06,
+      "reference_success": true,
+      "reference_steps": 76,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 27,
+      "steps": 220,
+      "success": false,
+      "seconds": 3.37,
+      "reference_success": false,
+      "reference_steps": 220,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 28,
+      "steps": 74,
+      "success": true,
+      "seconds": 1.19,
+      "reference_success": true,
+      "reference_steps": 74,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 29,
+      "steps": 73,
+      "success": true,
+      "seconds": 1.1,
+      "reference_success": true,
+      "reference_steps": 73,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 30,
+      "steps": 75,
+      "success": true,
+      "seconds": 1.08,
+      "reference_success": true,
+      "reference_steps": 75,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 31,
+      "steps": 77,
+      "success": true,
+      "seconds": 1.22,
+      "reference_success": true,
+      "reference_steps": 77,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 32,
+      "steps": 79,
+      "success": true,
+      "seconds": 1.2,
+      "reference_success": true,
+      "reference_steps": 79,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 33,
+      "steps": 75,
+      "success": true,
+      "seconds": 1.1,
+      "reference_success": true,
+      "reference_steps": 75,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 34,
+      "steps": 74,
+      "success": true,
+      "seconds": 1.08,
+      "reference_success": true,
+      "reference_steps": 74,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 35,
+      "steps": 76,
+      "success": true,
+      "seconds": 1.2,
+      "reference_success": true,
+      "reference_steps": 76,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 36,
+      "steps": 75,
+      "success": true,
+      "seconds": 1.1,
+      "reference_success": true,
+      "reference_steps": 75,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 37,
+      "steps": 77,
+      "success": true,
+      "seconds": 1.32,
+      "reference_success": true,
+      "reference_steps": 77,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 38,
+      "steps": 75,
+      "success": true,
+      "seconds": 1.09,
+      "reference_success": true,
+      "reference_steps": 75,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 39,
+      "steps": 76,
+      "success": true,
+      "seconds": 1.12,
+      "reference_success": true,
+      "reference_steps": 76,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 40,
+      "steps": 74,
+      "success": true,
+      "seconds": 1.1,
+      "reference_success": true,
+      "reference_steps": 74,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 41,
+      "steps": 72,
+      "success": true,
+      "seconds": 1.17,
+      "reference_success": true,
+      "reference_steps": 72,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 42,
+      "steps": 77,
+      "success": true,
+      "seconds": 1.4,
+      "reference_success": true,
+      "reference_steps": 77,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 43,
+      "steps": 71,
+      "success": true,
+      "seconds": 1.11,
+      "reference_success": true,
+      "reference_steps": 71,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 44,
+      "steps": 71,
+      "success": true,
+      "seconds": 1.1,
+      "reference_success": true,
+      "reference_steps": 71,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 45,
+      "steps": 76,
+      "success": true,
+      "seconds": 1.27,
+      "reference_success": true,
+      "reference_steps": 76,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 46,
+      "steps": 69,
+      "success": true,
+      "seconds": 1.23,
+      "reference_success": true,
+      "reference_steps": 69,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 47,
+      "steps": 79,
+      "success": true,
+      "seconds": 1.27,
+      "reference_success": true,
+      "reference_steps": 79,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 48,
+      "steps": 72,
+      "success": true,
+      "seconds": 1.13,
+      "reference_success": true,
+      "reference_steps": 72,
+      "same_outcome_and_step": true
+    },
+    {
+      "trial": 49,
+      "steps": 69,
+      "success": true,
+      "seconds": 1.12,
+      "reference_success": true,
+      "reference_steps": 69,
+      "same_outcome_and_step": true
+    }
+  ],
+  "matched": 50
+}

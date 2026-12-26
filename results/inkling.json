@@ -1,0 +1,40 @@
+{
+  "dataset": "kratikl/Inkling-MuJoCo",
+  "revision": "26348aa682bbb4405d0c9ea7b0a214d162774ceb",
+  "run": "run3_libero4_v1_ckpt8104_C1",
+  "all": {
+    "successes": 1857,
+    "trials": 2000,
+    "percent": 92.85
+  },
+  "suites": {
+    "libero_spatial": {
+      "successes": 485,
+      "trials": 500,
+      "percent": 97.0
+    },
+    "libero_object": {
+      "successes": 486,
+      "trials": 500,
+      "percent": 97.2
+    },
+    "libero_goal": {
+      "successes": 478,
+      "trials": 500,
+      "percent": 95.6
+    },
+    "libero_10": {
+      "successes": 408,
+      "trials": 500,
+      "percent": 81.6
+    }
+  },
+  "spatial_task_0": {
+    "successes": 49,
+    "trials": 50,
+    "percent": 98.0
+  },
+  "task_0_failed_trials": [
+    27
+  ]
+}

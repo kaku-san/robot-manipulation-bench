@@ -1,5 +1,7 @@
 # Versal simulation lab
 
+**[Versal-9B vs Inkling · paired LIBERO benchmark](benchmark/README.md)** — Replayed all 50 published bowl trials with matching outcomes and stopping steps. Versal-9B score pending.
+
 **Can a camera model learn to pick up a bowl?** We gave it pictures from two cameras and a small set of demonstrations from an existing simulator. Then we let it move a virtual robot on its own.
 
 [Watch the bowl comparison](results/bowl.mp4) · [Watch the coffee test](results/desk.mp4) · [Explore all 11 handbook layers](HANDBOOK.md) · [Try LatentVerse](#where-versal-fits)
