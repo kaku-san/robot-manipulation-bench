@@ -1,0 +1,135 @@
+"""Re-simulate commands without either model. Optional synchronized comparison movie."""
+import argparse
+from functools import lru_cache
+import json
+from pathlib import Path
+import subprocess
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+from . import bowl, inkling
+
+OUT = bowl.ROOT / "results"
+FPS = 20
+W, H = 1120, 760
+INK, MUTED, PAPER = "#132F2A", "#45605B", "#F7F6F0"
+COLORS = ("#176957", "#365A99")
+
+
+def replay(env, start, moves, expected, movie):
+    """All positions are observed after the fact, never given to the policy."""
+    obs = bowl.reset(env, start)
+    if env.env.parsed_problem["goal_state"] != [["on", "akita_black_bowl_1", "plate_1"]]:
+        raise ValueError("Unexpected target")
+    if env.env.control_freq != FPS or len(moves) != expected["steps"]:
+        raise ValueError("Replay length or frame rate mismatch")
+    frames, positions, gaps, commands = [], [], [], []
+    def observe(command):
+        pos = obs["akita_black_bowl_1_pos"].copy()
+        positions.append(pos)
+        gaps.append(float(np.linalg.norm(pos[:2] - obs["plate_1_pos"][:2])))
+        commands.append(command)
+        if movie:
+            rgb = env.sim.render(camera_name="agentview", height=512, width=512)
+            frames.append(Image.fromarray(rgb[::-1].copy()))
+    observe("Ready")
+    for step, action in enumerate(moves, 1):
+        obs, _, done, _ = env.step(list(action))
+        observe("Close" if action[-1] > 0 else "Open")
+        if done:
+            break
+    if bool(done) != expected["success"] or step != expected["steps"]:
+        raise ValueError(f"Replay differed at step {step}. Do not publish a comparison.")
+    xyz = np.array(positions)
+    metrics = dict(steps=step, success=bool(done),
+                   close_commands=commands.count("Close"),
+                   peak_bowl_rise_cm=round(float(100 * (xyz[:, 2].max() - xyz[0, 2])), 2),
+                   max_bowl_xy_displacement_cm=round(float(100 * np.linalg.norm(
+                       xyz[:, :2] - xyz[0, :2], axis=1).max()), 2),
+                   initial_bowl_plate_xy_cm=round(gaps[0] * 100, 2),
+                   final_bowl_plate_xy_cm=round(gaps[-1] * 100, 2))
+    return dict(metrics=metrics, frames=frames, commands=commands)
+
+
+@lru_cache(None)
+def font(size, bold=False):
+    for name in ("/System/Library/Fonts/Supplemental/Arial" + (" Bold" if bold else "") + ".ttf",
+                 "DejaVuSans" + ("-Bold" if bold else "") + ".ttf"):
+        try:
+            return ImageFont.truetype(name, size)
+        except OSError:
+            pass
+    return ImageFont.load_default(size)
+
+
+def frame(trial, pair, t):
+    im = Image.new("RGB", (W, H), PAPER)
+    draw = ImageDraw.Draw(im)
+    def label(x, y, text, size, color=INK, bold=False, anchor="lm"):
+        draw.text((x, y), text, font=font(size, bold), fill=color, anchor=anchor)
+    label(36, 28, "LIBERO SPATIAL    /    TASK 0    /    SIMULATION REPLAY", 16, MUTED, True)
+    label(36, 68, "Move the black bowl onto the plate", 34, bold=True)
+    label(W-36, 65, f"Official trial {trial}", 22, MUTED, True, "rm")
+    for i, data in enumerate(pair):
+        x = 36 + 536*i
+        n = data["metrics"]["steps"]
+        k = min(t, n)
+        label(x, 121, ("Inkling-MuJoCo", "Versal-9B")[i], 26, COLORS[i], True)
+        label(x+512, 121, f"Step {k} / 220", 19, MUTED, False, "rm")
+        im.paste(data["frames"][k], (x, 146))
+        draw.rectangle((x, 658, x+511, 663), fill="#DADDD9")
+        if k:
+            draw.rectangle((x, 658, x+int(511*k/220), 663), fill=COLORS[i])
+        if k == n:
+            message = "Placed on plate" if data["metrics"]["success"] else "Time limit reached"
+            color = "#176957" if data["metrics"]["success"] else "#A64422"
+            label(x, 691, message, 21, color, True)
+            label(x+512, 691, "Final frame", 18, MUTED, False, "rm")
+        else:
+            label(x, 691, f"Gripper command  /  {data['commands'][k]}", 20, INK)
+    label(36, 735, "Same starting scene and step limit. Playback follows simulator time at 20 steps per second.", 17, MUTED)
+    return im.tobytes()
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--movie", action="store_true")
+    args = p.parse_args()
+    report = json.loads((OUT / "versal-pilot.json").read_text())
+    actions = json.loads((OUT / "versal-actions.json").read_text())
+    if report["source"] != "versal9b" or [r["trial"] for r in report["rows"]] != [0,1,2]:
+        raise ValueError("Run benchmark.collect on the complete log first")
+    env, starts = bowl.make_env()
+    rows = []
+    temp = bowl.OUT / "synchronized.mp4"
+    ff = None
+    try:
+        if args.movie:
+            ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo",
+                "-vcodec", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+                "-i", "-", "-an", "-c:v", "libx264", "-preset", "fast", "-crf", "17",
+                "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(temp)], stdin=subprocess.PIPE)
+        for row in report["rows"]:
+            i = row["trial"]
+            pair = [replay(env, starts[i], inkling.replay(i), inkling.bowl()[i], args.movie),
+                    replay(env, starts[i], actions[str(i)], row, args.movie)]
+            rows.append(dict(trial=i, inkling=pair[0]["metrics"], versal=pair[1]["metrics"]))
+            print(rows[-1], flush=True)
+            if ff:
+                limit = max(item["metrics"]["steps"] for item in pair)
+                for t in range(limit + 1):
+                    pixels = frame(i, pair, t)
+                    for _ in range(15 if t == 0 else 27 if t == limit else 1):
+                        ff.stdin.write(pixels)
+    finally:
+        env.close()
+        if ff:
+            ff.stdin.close()
+            if ff.wait() != 0:
+                raise RuntimeError("Video encoding failed")
+    if args.movie:
+        temp.replace(OUT / "versal-vs-inkling.mp4")
+    (OUT / "versal-replay.json").write_text(json.dumps(rows, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    main()
