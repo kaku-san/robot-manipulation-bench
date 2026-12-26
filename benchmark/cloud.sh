@@ -1,6 +1,7 @@
 #!/bin/bash
 # Runs inside one ephemeral Linux GPU job. No personal accounts mounted.
 set -eu -o pipefail
+START=$(date +%s)
 export DEBIAN_FRONTEND=noninteractive
 export HF_HUB_DISABLE_PROGRESS_BARS=1
 export OMP_NUM_THREADS=4
@@ -21,7 +22,18 @@ python -u -m benchmark.setup --cuda
 SIM=.vendor/benchmark-venv/bin/python
 GPU=.vendor/port-venv/bin/python
 "$GPU" -c 'import torch; assert torch.cuda.is_available() and torch.cuda.is_bf16_supported(); print(torch.cuda.get_device_name())'
+if [[ ${1:-} == finetune ]]; then
+    uv pip install --python "$SIM" pyarrow==25.0.0
+    "$SIM" -m benchmark.finetune_data prepare
+fi
 echo "Downloading and verifying the official Versal-9B checkpoint"
 "$SIM" -u -m benchmark.worker download
 echo "Checkpoint verified. Starting Versal-9B inference"
-"$SIM" -u -m benchmark.bowl versal9b --trials 0 1 2 --label pilot --worker-python "$GPU" --device cuda:0
+if [[ ${1:-} == finetune ]]; then
+    export HF_HUB_OFFLINE=1
+    "$GPU" -m benchmark.fit --deadline "$((START + 85 * 60))"
+    "$GPU" -c 'from benchmark.weights_log import emit; emit("runs/versal/trained/adapter.safetensors")'
+    "$SIM" -u -m benchmark.bowl versal9b --trials 0 1 2 --label tuned --worker-python "$GPU" --device cuda:0 --adapter runs/versal/trained/adapter.safetensors
+else
+    "$SIM" -u -m benchmark.bowl versal9b --trials 0 1 2 --label pilot --worker-python "$GPU" --device cuda:0
+fi

@@ -119,6 +119,7 @@ def main():
     parser.add_argument("--chunk", type=int, default=8, choices=range(1, 51), metavar="1-50")
     parser.add_argument("--device", choices=["cuda:0", "mps"], default="cuda:0")
     parser.add_argument("--worker-python", type=Path, help="Separate interpreter on the GPU host")
+    parser.add_argument("--adapter", type=Path, help="9B action adapter for a separate evaluation")
     parser.add_argument("--checkpoint", type=Path, default=ROOT / "checkpoints/versal9b")
     parser.add_argument("--label", default="default")
     args = parser.parse_args()
@@ -128,6 +129,10 @@ def main():
     if not args.label.replace("-", "").replace("_", "").isalnum():
         parser.error("Use letters, digits, hyphens or underscores in labels.")
     name = "inkling_trace_replay" if args.mode == "replay" else "versal9b"
+    if args.adapter is not None:
+        if args.mode != "versal9b" or not args.adapter.is_file():
+            parser.error("Expected a trained Versal-9B adapter file")
+        name = "versal9b_lora"
     folder = OUT / name / args.label
     folder.mkdir(exist_ok=True, parents=True)
     if (folder / "report.json").exists():
@@ -138,7 +143,7 @@ def main():
         from .worker import session
         if not args.worker_python:
             parser.error("Set --worker-python to your GPU environment's Python.")
-        worker = session(args.worker_python, args.checkpoint, args.device)
+        worker = session(args.worker_python, args.checkpoint, args.device, adapter_path=args.adapter)
     inkling.bowl()
     report = dict(source=name, suite=inkling.SUITE, task=inkling.TASK_ID, instruction=inkling.INSTRUCTION,
                   steps_max=220, simulator=PINS, reference_revision=inkling.REVISION,
@@ -146,6 +151,9 @@ def main():
     if args.mode == "versal9b":
         from .worker import REV
         report.update(device=args.device, checkpoint_revision=REV, chunk=args.chunk, cfg=4, denoising_steps=10, seed=42, speed="baseline")
+        if args.adapter is not None:
+            import hashlib
+            report["adapter_sha256"] = hashlib.sha256(args.adapter.read_bytes()).hexdigest()
     with worker as query:
         env, starts = make_env()
         try:

@@ -86,7 +86,7 @@ def infer(engine, first, view, instruction, seed):
     return {k: right[k] for k in ("xyz_camera", "rotmat_camera", "gripper")}
 
 
-def serve(folder, path, device, smoke=False):
+def serve(folder, path, device, smoke=False, adapter_path=None):
     # Keep stdout reserved for the line protocol. No network listener or pickle.
     pipe = sys.stdout
     with contextlib.redirect_stdout(sys.stderr):
@@ -97,6 +97,13 @@ def serve(folder, path, device, smoke=False):
             engine.codec = _build_codec(path / "action_stats.json")
         else:
             engine = load(path, device)
+        if adapter_path is not None:
+            from . import adapter
+            trained = adapter.attach(engine)
+            sha = adapter.restore(trained, adapter_path)
+            if not all(bool(m.b.detach().abs().max()) for m in trained.values()):
+                raise ValueError("Adapter has an untrained projection")
+            print("ACTIVE_ADAPTER", sha, flush=True)
         print("ready", file=pipe, flush=True)
         for line in sys.stdin:
             request = json.loads(line)
@@ -107,12 +114,14 @@ def serve(folder, path, device, smoke=False):
 
 
 @contextlib.contextmanager
-def session(python, checkpoint, device="cuda:0", *, smoke=False):
+def session(python, checkpoint, device="cuda:0", *, smoke=False, adapter_path=None):
     with tempfile.TemporaryDirectory() as tmp:
         folder = Path(tmp)
         cmd = [str(Path(python).absolute()), "-Bu", "-m", "benchmark.worker",
                "probe-worker" if smoke else "serve", "--folder", tmp, "--device", device,
                "--checkpoint", str(Path(checkpoint).absolute())]
+        if adapter_path is not None:
+            cmd += ["--adapter", str(Path(adapter_path).absolute())]
         proc = subprocess.Popen(cmd, cwd=ROOT, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                                 text=True, env={**os.environ, "HF_HUB_OFFLINE": "1"})
         def expect(key):
@@ -150,6 +159,7 @@ if __name__ == "__main__":
     p.add_argument("--checkpoint", type=Path, default=CHECKPOINT)
     p.add_argument("--folder", type=Path)
     p.add_argument("--input", type=Path)
+    p.add_argument("--adapter", type=Path)
     opts = p.parse_args()
     if opts.mode in {"download", "metadata"}:
         download(opts.checkpoint, opts.mode == "metadata")
@@ -163,4 +173,4 @@ if __name__ == "__main__":
                     raise ValueError(f"Invalid decoded {key}.")
         print("Passed on real LIBERO camera input with tiny random weights. No Versal-9B score.")
     else:
-        serve(opts.folder, opts.checkpoint, opts.device, opts.mode == "probe-worker")
+        serve(opts.folder, opts.checkpoint, opts.device, opts.mode == "probe-worker", opts.adapter)
