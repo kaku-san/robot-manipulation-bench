@@ -1,5 +1,7 @@
 # Teaching Versal-9B to put a bowl on a plate
 
+[Follow-up experiment](SUPERVISION.md) — GPT-6.3 Astra reviewed camera images and supervised the fingers during a local replay. The report also covers two new training options.
+
 **The bowl got closer to the plate in all three trials. The score stayed at 0/3.** Both versions of Versal ran out of time at 220 steps on each start. Kratik's published Inkling commands succeeded on the same three starts. We ran both Versal models on live simulator observations and replayed Kratik's saved commands. All nine replays matched their recorded outcomes and stopping steps.
 
 [Watch the 39-second replay](../results/tuned-comparison.mp4) · [Original benchmark](README.md) · [Training record](../results/tuned-fit.json) · [New trials](../results/tuned-pilot.json) · [Saved commands](../results/tuned-actions.json) · [Replay measurements](../results/tuned-replay.json)

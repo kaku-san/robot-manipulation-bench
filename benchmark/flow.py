@@ -10,6 +10,15 @@ import torch
 
 
 SHAPE = (50, 38)
+RIGHT_GRIPPER = 9  # Zero-based, in Versal's compact 38-column action layout.
+
+
+def check_gripper_weight(value):
+    """Check before model loading as well as for callers using the loss directly."""
+    weight = float(value)
+    if not np.isfinite(weight) or weight <= 0:
+        raise ValueError("Gripper weight must be positive and finite")
+    return weight
 
 
 @torch.no_grad()
@@ -72,8 +81,9 @@ def velocity(engine, context, noisy_action, timestep):
         return query(view, x_t=noisy_action, timestep=timestep.expand(SHAPE[0]), **context)
 
 
-def loss_from_prefix(engine, context, target, mask):
+def loss_from_prefix(engine, context, target, mask, *, gripper_weight=1.):
     """Resample a noise level and noise tensor for one normalized action window."""
+    gripper_weight = check_gripper_weight(gripper_weight)
     target, mask = np.asarray(target, dtype=np.float32), np.asarray(mask)
     if (target.shape != SHAPE or mask.shape != SHAPE or not np.isfinite(target).all()
             or not np.isin(mask, [0, 1]).all() or not mask.any()):
@@ -88,7 +98,12 @@ def loss_from_prefix(engine, context, target, mask):
     estimate = velocity(engine, context, (1 - t) * data + t * noise, t)
     # Versal learns velocity toward noise. Generation integrates in reverse.
     error = estimate.float() - (noise - data)
-    return (error.square() * active).sum() / active.sum()
+    if gripper_weight == 1.:
+        return (error.square() * active).sum() / active.sum()
+    # Scale the active right gripper only. Padded steps and absent arms stay masked.
+    weights = active.float()
+    weights[:, RIGHT_GRIPPER] *= gripper_weight
+    return (error.square() * weights).sum() / weights.sum()
 
 
 def loss(engine, first, view, instruction, target, mask):

@@ -17,7 +17,9 @@ STRIDE = 8
 PATIENCE = 2
 
 
-def run(engine, training, validation, folder, deadline, *, passes=PASSES, batch=BATCH, smoke=False):
+def run(engine, training, validation, folder, deadline, *, passes=PASSES, batch=BATCH, smoke=False,
+        gripper_weight=1., rotate_starts=False):
+    gripper_weight = flow.check_gripper_weight(gripper_weight)
     torch.manual_seed(SEED)
     rng = random.Random(SEED)
     device = engine.device
@@ -35,6 +37,11 @@ def run(engine, training, validation, folder, deadline, *, passes=PASSES, batch=
     record = dict(revision=worker.REV, schema=adapter.SCHEMA, trainable=n, seed=SEED, lr=LR,
                   rank=adapter.RANK, batch=batch, stride=STRIDE, train_windows=len(training),
                   val_windows=len(validation), text_dropout=.1, epochs=[])
+    # Keep the default job's exact record schema. Custom fits are separate experiments.
+    if gripper_weight != 1.:
+        record["gripper_weight"] = gripper_weight
+    if rotate_starts:
+        record["rotate_starts"] = True
     print("FIT_CONFIG", json.dumps(record), flush=True)
     # Only the visual/text prefix is frozen. Reuse a bounded number of those
     # states across passes. The action decoder receives fresh noise each time.
@@ -44,13 +51,13 @@ def run(engine, training, validation, folder, deadline, *, passes=PASSES, batch=
         if key in cache:
             return cache[key]
         ctx = flow.prefix(engine, s["first"], s, None if drop else inkling.INSTRUCTION)
-        if gpu and not drop and torch.cuda.memory_allocated(device) < 60 * 2**30:
+        if gpu and not rotate_starts and not drop and torch.cuda.memory_allocated(device) < 60 * 2**30:
             cache[key] = ctx
         return ctx
 
     @torch.no_grad()
     def validate():
-        # Same noise samples and validation frames at every checkpoint.
+        # Always unweighted, with the same noise samples and frames at every checkpoint.
         scores = []
         with torch.random.fork_rng(devices=[device.index or 0] if gpu else []):
             for j in range(len(validation)):
@@ -70,6 +77,8 @@ def run(engine, training, validation, folder, deadline, *, passes=PASSES, batch=
     total = math.ceil(len(training) / batch) * passes
     record["stop"] = "planned_passes"
     for epoch in range(1, passes+1):
+        if rotate_starts:
+            training.rotate_starts(epoch - 1)
         order = list(range(len(training)))
         rng.shuffle(order)
         values = []
@@ -82,7 +91,8 @@ def run(engine, training, validation, folder, deadline, *, passes=PASSES, batch=
             for j in ids:
                 s = training[j]
                 c = context(s, rng.random() < .1)
-                loss = flow.loss_from_prefix(engine, c, s["actions"], s["mask"])
+                loss = flow.loss_from_prefix(engine, c, s["actions"], s["mask"],
+                                             gripper_weight=gripper_weight)
                 (loss / len(ids)).backward()
                 values.append(float(loss.detach()))
             if not updates:
@@ -137,11 +147,17 @@ def main():
     p.add_argument("--data", type=Path, default=Path("runs/versal/finetune"))
     p.add_argument("--output", type=Path, default=Path("runs/versal/trained"))
     p.add_argument("--deadline", type=int, required=True)
+    p.add_argument("--gripper-weight", type=flow.check_gripper_weight, default=1.,
+                   help="Relative training weight for right gripper errors (default 1). "
+                        "Validation always weights all active dimensions equally.")
+    p.add_argument("--rotate-starts", action="store_true",
+                   help="Cycle through eight start offsets across eight training passes")
     args = p.parse_args()
     train = Dataset(str(args.data), split="train", stride=STRIDE)
     val = Dataset(str(args.data), split="validation", stride=STRIDE)
     engine = worker.load(worker.CHECKPOINT, "cuda:0")
-    run(engine, train, val, args.output, args.deadline)
+    run(engine, train, val, args.output, args.deadline, gripper_weight=args.gripper_weight,
+        rotate_starts=args.rotate_starts)
 
 
 if __name__ == "__main__":

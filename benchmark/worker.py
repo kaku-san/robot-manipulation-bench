@@ -122,8 +122,10 @@ def session(python, checkpoint, device="cuda:0", *, smoke=False, adapter_path=No
                "--checkpoint", str(Path(checkpoint).absolute())]
         if adapter_path is not None:
             cmd += ["--adapter", str(Path(adapter_path).absolute())]
+        child_env = {**os.environ, "HF_HUB_OFFLINE": "1"}
+        child_env.pop("OPENAI_API_KEY", None)
         proc = subprocess.Popen(cmd, cwd=ROOT, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                                text=True, env={**os.environ, "HF_HUB_OFFLINE": "1"})
+                                text=True, env=child_env)
         def expect(key):
             while True:
                 line = proc.stdout.readline()

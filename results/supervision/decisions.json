@@ -1,0 +1,72 @@
+{
+  "48": {
+    "0": {
+      "phase": "REACH",
+      "grip": "LATCH"
+    },
+    "1": {
+      "phase": "REACH",
+      "grip": "LATCH"
+    },
+    "2": {
+      "phase": "REACH",
+      "grip": "LATCH"
+    }
+  },
+  "88": {
+    "0": {
+      "phase": "CARRY",
+      "grip": "CLOSE"
+    },
+    "1": {
+      "phase": "CARRY",
+      "grip": "CLOSE"
+    },
+    "2": {
+      "phase": "CARRY",
+      "grip": "CLOSE"
+    }
+  },
+  "128": {
+    "0": {
+      "phase": "CARRY",
+      "grip": "CLOSE"
+    },
+    "1": {
+      "phase": "CARRY",
+      "grip": "CLOSE"
+    },
+    "2": {
+      "phase": "CARRY",
+      "grip": "CLOSE"
+    }
+  },
+  "168": {
+    "0": {
+      "phase": "CARRY",
+      "grip": "CLOSE"
+    },
+    "1": {
+      "phase": "CARRY",
+      "grip": "CLOSE"
+    },
+    "2": {
+      "phase": "CARRY",
+      "grip": "CLOSE"
+    }
+  },
+  "208": {
+    "0": {
+      "phase": "CARRY",
+      "grip": "CLOSE"
+    },
+    "1": {
+      "phase": "CARRY",
+      "grip": "CLOSE"
+    },
+    "2": {
+      "phase": "CARRY",
+      "grip": "CLOSE"
+    }
+  }
+}

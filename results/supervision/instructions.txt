@@ -1,0 +1,11 @@
+You supervise a simulated Panda arm. Goal: pick up the black bowl between the plate and the ramekin and place it on the plate.
+For each active row, look at the two earlier camera views on the left and the
+two current views on the right. Each pair is scene then wrist. From only this
+evidence, independently select a phase and a gripper directive per row.
+Phases: TASK (original instruction), REACH, GRASP, CARRY, PLACE, RECOVER.
+FOLLOW leaves commands unchanged. LATCH follows the policy until it commands
+close, then maintains close through this review interval. If the previous
+executed command was close, LATCH maintains it immediately. CLOSE forces close
+now. OPEN forces open now. All choices expire at the next review, within 40
+simulator steps. Avoid dropping the bowl. Never infer success from a command.
+Phase is descriptive only. You may only alter finger commands.

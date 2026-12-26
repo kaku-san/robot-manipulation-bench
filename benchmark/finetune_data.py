@@ -219,14 +219,29 @@ class Dataset:
             raise ValueError("Prepared data does not match the pinned pilot")
         self.index = [(r["episode"], r["offset"], t) for r in rows if r["split"] == split
                       for t in range(0, r["length"], stride)]
+        self.split = split
+        self.stride = stride
+        self.lengths = {r["episode"]: r["length"] for r in rows if r["split"] == split}
+        self.start_shift = 0
         self.arrays = {k: np.load(root / f"{k}.npy", mmap_mode="r", allow_pickle=False) for k in ARRAYS}
         self.cal = {k: np.array(info["calibration"][k], dtype=np.float32) for k in CAL_KEYS}
+
+    def rotate_starts(self, pass_index):
+        """Cycle each stride-sized block without crossing a demonstration boundary."""
+        if self.split != "train" or type(pass_index) is not int or pass_index < 0:
+            raise ValueError("Rotate training windows only, with a zero-based pass index")
+        self.start_shift = pass_index % self.stride
 
     def __len__(self):
         return len(self.index)
 
-    def __getitem__(self, i):
+    def window(self, i):
         episode, start, t = self.index[i]
+        width = min(self.stride, self.lengths[episode] - t)
+        return episode, start, t + self.start_shift % width
+
+    def __getitem__(self, i):
+        episode, start, t = self.window(i)
         return dict(episode=episode, frame=t, first=self.arrays["head"][start].copy(),
                     **{k: v[start+t].copy() for k, v in self.arrays.items()}, **self.cal)
 

@@ -1,0 +1,166 @@
+{
+  "policy": "recorded",
+  "reviewer": "LATCH",
+  "phase_cues": false,
+  "chunk": 8,
+  "source_sha256": "53779cc38eba5ec896c91d3e06c7fc98c785ad7d4c0e6220bce7439b5446dc24",
+  "reviews": [
+    {
+      "step": 48,
+      "ids": [
+        0,
+        1,
+        2
+      ],
+      "image_sha256": "958bf127f6cc8e4902a0f3d9c3fde297565aa7763c45035dfa58a83f735442b8",
+      "seconds": 0.0
+    },
+    {
+      "step": 88,
+      "ids": [
+        0,
+        1,
+        2
+      ],
+      "image_sha256": "7961c06d6383cae031948f7e24bc8609c7e747964e0ecfa2f4cd7c1f7a1c8184",
+      "seconds": 0.0
+    },
+    {
+      "step": 128,
+      "ids": [
+        0,
+        1,
+        2
+      ],
+      "image_sha256": "ace89447389eea66baed3c30d526ecd8eb7e27397e6baf7a77a4447e05d05efd",
+      "seconds": 0.0
+    },
+    {
+      "step": 168,
+      "ids": [
+        0,
+        1,
+        2
+      ],
+      "image_sha256": "5196ab3ded51882e353fb874c98c865b5b9bccce84ad830f3d59c6f4b39eb075",
+      "seconds": 0.0
+    },
+    {
+      "step": 208,
+      "ids": [
+        0,
+        1,
+        2
+      ],
+      "image_sha256": "622c262607f2a0c9a4aeeb4d98fdb41f4262ee169d9c9c4ada83a8c95e27e1b0",
+      "seconds": 0.0
+    }
+  ],
+  "rows": [
+    {
+      "trial": 0,
+      "success": false,
+      "steps": 220,
+      "decisions": [
+        {
+          "after_step": 48,
+          "phase": "TASK",
+          "grip": "LATCH"
+        },
+        {
+          "after_step": 88,
+          "phase": "TASK",
+          "grip": "LATCH"
+        },
+        {
+          "after_step": 128,
+          "phase": "TASK",
+          "grip": "LATCH"
+        },
+        {
+          "after_step": 168,
+          "phase": "TASK",
+          "grip": "LATCH"
+        },
+        {
+          "after_step": 208,
+          "phase": "TASK",
+          "grip": "LATCH"
+        }
+      ],
+      "peak_rise_cm": 8.97,
+      "closest_gap_cm": 3.86,
+      "final_gap_cm": 3.86
+    },
+    {
+      "trial": 1,
+      "success": false,
+      "steps": 220,
+      "decisions": [
+        {
+          "after_step": 48,
+          "phase": "TASK",
+          "grip": "LATCH"
+        },
+        {
+          "after_step": 88,
+          "phase": "TASK",
+          "grip": "LATCH"
+        },
+        {
+          "after_step": 128,
+          "phase": "TASK",
+          "grip": "LATCH"
+        },
+        {
+          "after_step": 168,
+          "phase": "TASK",
+          "grip": "LATCH"
+        },
+        {
+          "after_step": 208,
+          "phase": "TASK",
+          "grip": "LATCH"
+        }
+      ],
+      "peak_rise_cm": 9.82,
+      "closest_gap_cm": 5.11,
+      "final_gap_cm": 7.1
+    },
+    {
+      "trial": 2,
+      "success": false,
+      "steps": 220,
+      "decisions": [
+        {
+          "after_step": 48,
+          "phase": "TASK",
+          "grip": "LATCH"
+        },
+        {
+          "after_step": 88,
+          "phase": "TASK",
+          "grip": "LATCH"
+        },
+        {
+          "after_step": 128,
+          "phase": "TASK",
+          "grip": "LATCH"
+        },
+        {
+          "after_step": 168,
+          "phase": "TASK",
+          "grip": "LATCH"
+        },
+        {
+          "after_step": 208,
+          "phase": "TASK",
+          "grip": "LATCH"
+        }
+      ],
+      "peak_rise_cm": 8.13,
+      "closest_gap_cm": 9.63,
+      "final_gap_cm": 9.76
+    }
+  ]
+}

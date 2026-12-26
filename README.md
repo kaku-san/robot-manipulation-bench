@@ -1,5 +1,7 @@
 # Versal simulation lab
 
+[Can Astra help Versal place the bowl?](benchmark/SUPERVISION.md) See the camera views, decisions and comparison against a simple gripper rule.
+
 **[Did fine-tuning Versal-9B help?](benchmark/TUNING.md)** We trained a small adapter on 41 bowl demonstrations. The bowl came closer to the plate in all three trials. Both the [original](benchmark/README.md) and fine-tuned Versal scored 0/3 for placement. Kratik’s published Inkling commands scored 3/3 on the same starts. [Watch all three methods side by side](results/tuned-comparison.mp4).
 
 **Can a camera model learn to pick up a bowl?** We gave it pictures from two cameras and a small set of demonstrations from an existing simulator. Then we let it move a virtual robot on its own.

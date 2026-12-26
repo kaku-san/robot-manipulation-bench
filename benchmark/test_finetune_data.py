@@ -44,6 +44,24 @@ class DataTests(unittest.TestCase):
 
 @unittest.skipUnless(os.environ.get("FT_DATA_LIVE") == "1", "optional local dataset and Versal")
 class PreparedDataTests(unittest.TestCase):
+    def test_cycle_covers_every_training_frame(self):
+        train = ft.Dataset(ft.BASE/"finetune", stride=8)
+        val = ft.Dataset(ft.BASE/"finetune", split="validation", stride=8)
+        with self.assertRaises(ValueError):
+            val.rotate_starts(1)
+        visited = set()
+        for shift in range(8):
+            train.rotate_starts(shift)
+            starts = {train.window(i) for i in range(len(train))}
+            self.assertEqual(len(starts), 531)
+            visited.update(starts)
+            self.assertEqual(train[0]["frame"], shift)
+            self.assertTrue(np.array_equal(train[0]["first"], train.arrays["head"][train.index[0][1]]))
+        self.assertEqual(visited, set(ft.Dataset(ft.BASE/"finetune").index))
+        self.assertEqual(len(visited), 4109)
+        for i in range(len(val)):
+            self.assertEqual(val.window(i), val.index[i])
+
     def test_splits_and_episode_boundaries(self):
         train = ft.Dataset(ft.BASE/"finetune")
         val = ft.Dataset(ft.BASE/"finetune", split="validation")
