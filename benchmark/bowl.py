@@ -65,9 +65,11 @@ def cameras(env, obs):
     return observe(env, obs)
 
 
-def trial(env, start, idx, query, chunk, folder, snapshot=False):
+def trial(env, start, idx, query, chunk, folder, snapshot=False, *, timing_audit=False):
+    if timing_audit and (query is None or chunk not in (4, 8)):
+        raise ValueError("Timing audit requires a live 4- or 8-step policy")
     obs = reset(env, start)
-    actual, history = [], []
+    actual, history, plans = [], [], []
     reference = inkling.bowl()[idx]
     saved = inkling.replay(idx) if query is None else None
     first = None
@@ -84,8 +86,15 @@ def trial(env, start, idx, query, chunk, folder, snapshot=False):
                 if first is None:
                     first = view["head"].copy()
                 before = time.perf_counter()
-                right = query(first, view, inkling.INSTRUCTION, 42 + step // chunk)
+                # In the paired timing audit only, align shared query seeds by
+                # simulated time. The 4-step side retains the prior solo seeds.
+                seed = 42 + step // (4 if timing_audit else chunk)
+                right = query(first, view, inkling.INSTRUCTION, seed)
                 history.append(round(time.perf_counter() - before, 4))
+                if timing_audit:
+                    plans.append(dict(after_step=step, seed=seed, proprio=view["proprio"].copy(),
+                                      **{k: np.array(right[k], copy=True) for k in
+                                         ("xyz_camera", "rotmat_camera", "gripper")}))
             act = osc_action(env, right, step % chunk).tolist()
         if len(act) != 7 or not np.isfinite(act).all():
             raise ValueError("Invalid control output, trial unscored.")
@@ -94,6 +103,10 @@ def trial(env, start, idx, query, chunk, folder, snapshot=False):
         if done:
             break
     np.savetxt(folder / f"actions-{idx}.csv", actual, delimiter=",")
+    if timing_audit:
+        # Preserve all 50 targets, including proposals the controller discarded.
+        np.savez_compressed(folder / f"plans-{idx}.npz",
+                            **{k: np.stack([p[k] for p in plans]) for k in plans[0]})
     row = dict(trial=idx, steps=len(actual), success=bool(done),
                seconds=round(time.perf_counter() - t0, 2), reference_success=reference["success"],
                reference_steps=reference["steps"])
@@ -101,6 +114,11 @@ def trial(env, start, idx, query, chunk, folder, snapshot=False):
         row["same_outcome_and_step"] = bool(done) == reference["success"] and len(actual) == reference["steps"]
     else:
         row["policy_seconds"] = history
+        if timing_audit:
+            row["first_close_step"] = next((i for i, a in enumerate(actual, 1) if a[6] > 0), None)
+            row["first_proposed_close"] = [
+                next((int(p["after_step"] + j) for j, g in enumerate(p["gripper"], 1)
+                      if float(np.asarray(g).item()) < .5), None) for p in plans]
         if os.getenv("PILOT_TRACE") == "1":
             # Keep the simulated controls replayable after the job exits.
             # Small numbered blocks fit into individual log records.
@@ -120,9 +138,15 @@ def main():
     parser.add_argument("--device", choices=["cuda:0", "mps"], default="cuda:0")
     parser.add_argument("--worker-python", type=Path, help="Separate interpreter on the GPU host")
     parser.add_argument("--adapter", type=Path, help="9B action adapter for a separate evaluation")
+    parser.add_argument("--timing-audit", action="store_true", help="Save all proposed targets and align seeds across 4/8 steps")
+    parser.add_argument("--right-only", action="store_true", help="Constrain unused left-arm channels in the sampler")
     parser.add_argument("--checkpoint", type=Path, default=ROOT / "checkpoints/versal9b")
     parser.add_argument("--label", default="default")
     args = parser.parse_args()
+    if (args.timing_audit or args.right_only) and args.mode != "versal9b":
+        parser.error("Timing and right-arm settings are for live Versal only.")
+    if args.timing_audit and args.chunk not in (4, 8):
+        parser.error("Use --chunk 4 or --chunk 8 for the matched timing test.")
     ids = list(range(50)) if args.all else args.trials
     if len(ids) != len(set(ids)) or not set(ids) <= set(range(50)):
         parser.error("Use distinct official start IDs from 0 to 49.")
@@ -143,7 +167,8 @@ def main():
         from .worker import session
         if not args.worker_python:
             parser.error("Set --worker-python to your GPU environment's Python.")
-        worker = session(args.worker_python, args.checkpoint, args.device, adapter_path=args.adapter)
+        worker = session(args.worker_python, args.checkpoint, args.device, adapter_path=args.adapter,
+                         right_only=args.right_only)
     inkling.bowl()
     report = dict(source=name, suite=inkling.SUITE, task=inkling.TASK_ID, instruction=inkling.INSTRUCTION,
                   steps_max=220, simulator=PINS, reference_revision=inkling.REVISION,
@@ -151,6 +176,9 @@ def main():
     if args.mode == "versal9b":
         from .worker import REV
         report.update(device=args.device, checkpoint_revision=REV, chunk=args.chunk, cfg=4, denoising_steps=10, seed=42, speed="baseline")
+        if args.timing_audit or args.right_only:
+            report.update(right_only=args.right_only, saved_plans=args.timing_audit,
+                          seed_interval=4 if args.timing_audit else args.chunk)
         if args.adapter is not None:
             import hashlib
             report["adapter_sha256"] = hashlib.sha256(args.adapter.read_bytes()).hexdigest()
@@ -158,7 +186,8 @@ def main():
         env, starts = make_env()
         try:
             for idx in ids:
-                row = trial(env, starts[idx], idx, query, args.chunk, folder, args.snapshot)
+                row = trial(env, starts[idx], idx, query, args.chunk, folder, args.snapshot,
+                            timing_audit=args.timing_audit)
                 report["rows"].append(row)
                 if query is not None:
                     report["paired_results"] = inkling.compare({r["trial"]: r["success"] for r in report["rows"]})

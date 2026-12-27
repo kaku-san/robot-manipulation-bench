@@ -70,11 +70,19 @@ def load(path, device):
     return engine
 
 
-def infer(engine, first, view, instruction, seed):
+def right_arm_mask():
+    """Match the active columns of one full step of the single-Panda training set."""
+    mask = np.zeros(38, dtype=bool)
+    mask[:10] = mask[20:29] = True
+    return mask
+
+
+def infer(engine, first, view, instruction, seed, *, right_only=False):
     from PIL import Image
     images = {"vit_0": Image.fromarray(first), "vit_1": Image.fromarray(view["head"]),
               "vit_2": Image.fromarray(view["wrist"])}
-    output = engine.predict_action(images=images, prompt=instruction,
+    mask = right_arm_mask() if right_only else None
+    output = engine.predict_action(images=images, prompt=instruction, action_dim_mask=mask,
                                    intrinsic=view["intrinsic"], proprio=view["proprio"],
                                    wrist_intrinsic={"right": view["wrist_intrinsic"]},
                                    wrist_extrinsic={"right": view["wrist_extrinsic"]},
@@ -82,11 +90,13 @@ def infer(engine, first, view, instruction, seed):
     chunk = output["actions_normalized"]
     if chunk.shape != (50, 38) or not np.isfinite(chunk).all():
         raise ValueError("Invalid action output.")
+    if mask is not None and np.any(chunk[:, ~mask] != 0):
+        raise ValueError("The engine did not constrain the inactive arm")
     right = engine.decode_action_chunk(chunk, proprio_camera=view["proprio"], branch="camera")["right"]
     return {k: right[k] for k in ("xyz_camera", "rotmat_camera", "gripper")}
 
 
-def serve(folder, path, device, smoke=False, adapter_path=None):
+def serve(folder, path, device, smoke=False, adapter_path=None, *, right_only=False):
     # Keep stdout reserved for the line protocol. No network listener or pickle.
     pipe = sys.stdout
     with contextlib.redirect_stdout(sys.stderr):
@@ -108,13 +118,14 @@ def serve(folder, path, device, smoke=False, adapter_path=None):
         for line in sys.stdin:
             request = json.loads(line)
             with np.load(folder / "views.npz", allow_pickle=False) as data:
-                result = infer(engine, data["first"], dict(data), request["prompt"], request["seed"])
+                result = infer(engine, data["first"], dict(data), request["prompt"], request["seed"],
+                               right_only=right_only)
             np.savez(folder / "targets.npz", **result)
             print("ok", file=pipe, flush=True)
 
 
 @contextlib.contextmanager
-def session(python, checkpoint, device="cuda:0", *, smoke=False, adapter_path=None):
+def session(python, checkpoint, device="cuda:0", *, smoke=False, adapter_path=None, right_only=False):
     with tempfile.TemporaryDirectory() as tmp:
         folder = Path(tmp)
         cmd = [str(Path(python).absolute()), "-Bu", "-m", "benchmark.worker",
@@ -122,6 +133,8 @@ def session(python, checkpoint, device="cuda:0", *, smoke=False, adapter_path=No
                "--checkpoint", str(Path(checkpoint).absolute())]
         if adapter_path is not None:
             cmd += ["--adapter", str(Path(adapter_path).absolute())]
+        if right_only:
+            cmd += ["--right-only"]
         child_env = {**os.environ, "HF_HUB_OFFLINE": "1"}
         child_env.pop("OPENAI_API_KEY", None)
         proc = subprocess.Popen(cmd, cwd=ROOT, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
@@ -162,12 +175,13 @@ if __name__ == "__main__":
     p.add_argument("--folder", type=Path)
     p.add_argument("--input", type=Path)
     p.add_argument("--adapter", type=Path)
+    p.add_argument("--right-only", action="store_true", help="Constrain unused left-arm channels")
     opts = p.parse_args()
     if opts.mode in {"download", "metadata"}:
         download(opts.checkpoint, opts.mode == "metadata")
     elif opts.mode == "probe":
         from .inkling import INSTRUCTION
-        with session(sys.executable, opts.checkpoint, opts.device, smoke=True) as query:
+        with session(sys.executable, opts.checkpoint, opts.device, smoke=True, right_only=opts.right_only) as query:
             with np.load(opts.input, allow_pickle=False) as f:
                 right = query(f["head"], dict(f), INSTRUCTION, 42)
             for key, shape in {"xyz_camera": (50, 3), "rotmat_camera": (50, 3, 3), "gripper": (50,)}.items():
@@ -175,4 +189,5 @@ if __name__ == "__main__":
                     raise ValueError(f"Invalid decoded {key}.")
         print("Passed on real LIBERO camera input with tiny random weights. No Versal-9B score.")
     else:
-        serve(opts.folder, opts.checkpoint, opts.device, opts.mode == "probe-worker", opts.adapter)
+        serve(opts.folder, opts.checkpoint, opts.device, opts.mode == "probe-worker", opts.adapter,
+              right_only=opts.right_only)

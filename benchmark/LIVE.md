@@ -1,5 +1,7 @@
 # Could live Astra supervision help Versal-9B place the bowl?
 
+[Follow the timing investigation](APPROACH.md) to see why the hand arrived so late and what happened when we copied Inkling’s grip timing.
+
 **Both versions placed 0 of 3 bowls.** With GPT-6.3 Astra supervising, the gripper switched between open and close 6 times across the three trials, down from 55. The bowl ended an average of 3.32 cm closer to the plate. All six attempts reached the 220-step limit.
 
 [Watch the 39-second comparison](../results/paired/comparison.mp4) · [Measurements and contacts](../results/paired/measurements.json) · [Training record](../results/paired/fit.json) · [Hugging Face job](https://huggingface.co/jobs/kakusanjain/6b30060db24e6835cb6d2e96)

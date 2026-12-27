@@ -1,5 +1,7 @@
 # Eleven ways to investigate a missed grasp
 
+[Follow the hand before it closes](benchmark/APPROACH.md). In the latest Versal trials, the slow approach was visible before the first grip command. The experiment connects model predictions, movement control, training labels and simulator feedback.
+
 Start with the [bowl video](results/bowl.mp4). Follow the black bowl between the plate and the small dish. Watch the wrist camera in the individual runs to see when the fingers close. If the hand closes empty, at least three things could explain it. The camera might give a misleading view. The robot might reach the wrong place. Or it could close at the wrong moment.
 
 The [coffee video](results/desk.mp4) uses a simpler MuJoCo scene where we can change one thing at a time. Its blue paddle has two motorized axes. The script can read the exact simulated positions. This gives us a way to isolate problems with the hardware, control and planning before adding a learned model.

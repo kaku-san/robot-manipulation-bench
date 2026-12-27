@@ -1,5 +1,7 @@
 # Versal simulation lab
 
+**[Why did Versal take over 100 steps to close?](benchmark/APPROACH.md)** · [Compare the three hand paths](results/approach/height.png). At step 40 the latest Versal gripper was still about 32 cm above the bowl center. We tested what happened when it closed earlier.
+
 **[Live test with GPT-6.3 Astra](benchmark/LIVE.md)** · [Watch the 39-second comparison](results/paired/comparison.mp4). We trained a new Versal-9B adapter and ran each starting scene twice. With supervision, the bowl ended closer to the plate in all three scenes. Both versions scored 0/3.
 
 [Earlier gripper-only test](benchmark/SUPERVISION.md) · See what a simple rule could reproduce when the arm commands stayed fixed.
