@@ -1,0 +1,51 @@
+{
+  "trials": 78,
+  "scenes": 6,
+  "ticks": 27155,
+  "late_by_over_50ms": 70,
+  "max_start_delay_ms": 209.25,
+  "frames_by_scene": {
+    "B0": "ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499",
+    "B1": "dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1",
+    "B2": "52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811",
+    "C0": "8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a",
+    "C1": "3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac",
+    "C2": "dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08"
+  },
+  "decisions": 53,
+  "predictions": 2343,
+  "trace": [
+    "step",
+    "tick_s",
+    "command_s",
+    "done_s",
+    "hand_x",
+    "hand_y",
+    "hand_z",
+    "object_x",
+    "object_y",
+    "object_z",
+    "any_grasp",
+    "any_lift",
+    "settled",
+    "lost",
+    "decisions",
+    "table_x"
+  ],
+  "aux": [
+    "tilt_deg",
+    "contacts",
+    "width_mm",
+    "consecutive_good_steps",
+    "prediction_index",
+    "sample_index",
+    "estimated_x",
+    "estimated_y",
+    "estimate_available",
+    "estimated_height",
+    "age_steps",
+    "pre_hand_x",
+    "pre_hand_y",
+    "pre_hand_z"
+  ]
+}

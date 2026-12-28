@@ -1,5 +1,7 @@
 # Moving tabletop · Can the hand catch up?
 
+**[Follow-up experiment · timing and local tracking](../tracking/README.md)** compares the same moving starts under five configurations. This page preserves the earlier results. For the original 16B camera interface, use the [archived worker](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/979eb8e58c7b3f5efbbb2ae59145788e75b86d04/benchmark/worker.py).
+
 A bottle or an open cup rides a sliding tabletop. The robot must pick it up, move it to the fixed blue table, let go and leave it upright. A cup starts with 28 loose beads. A clean transfer keeps all of them inside. A bead is a simple spill indicator. The simulator cannot predict the behavior of hot coffee.
 
 ## Moving tabletop results

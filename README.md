@@ -4,7 +4,29 @@ Run and compare robot controllers on virtual tabletop tasks. This repository con
 
 [Moving tabletop experiment](cafe/moving/README.md) · [Public data and videos](https://huggingface.co/kakusanjain/robot-manipulation-bench) · [Learning guide](https://github.com/kaku-san/robot-manipulation-bench-guide)
 
-## Moving café
+## Live tracking on a moving table
+
+**With tracking, both fingers reached the object in 18/18 VLA trials, up from 4/18 with timing alone. Lifts rose from 4 to 10. Only tracked π0.5 and direct Astra with tracking finished a clean delivery. Each delivered one cup after the 12-second cutoff.** Astra reached 14/18 supervised trials by 12 seconds and 15/18 by 20 seconds. In 7 of those 15, both fingers had already touched the object.
+
+Inspect the five configurations in the [interactive field guide](https://github.com/kaku-san/robot-manipulation-bench-guide/raw/main/index.html#tracking). Download the HTML file and open it in a browser. For the recorded comparisons, choose a motion model below.
+
+[π0.5-LIBERO](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/tracking/results/P.mp4) · [Versal-9B](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/tracking/results/N.mp4) · [Versal-16B](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/tracking/results/X.mp4)
+
+| Motion model | 1 · Original | 2 · Timing | 3 · + tracker | 4 · + tracker and Astra |
+|---|---:|---:|---:|---:|
+| Versal-9B | 0 lifts · 0 clean | 0 lifts · 0 clean | 3 lifts · 0 clean | 1 lift · 0 clean |
+| π0.5-LIBERO | 3 lifts · 0 clean | 3 lifts · 0 clean | 6 lifts · 1 clean | 6 lifts · 0 clean |
+| Versal-16B | 1 lift · 0 clean | 1 lift · 0 clean | 1 lift · 0 clean | 4 lifts · 0 clean |
+
+**A · Direct Astra with tracking** used no VLA. It recorded four lifts and one clean delivery by 20 seconds.
+
+Each cell counts six attempts by 20 seconds. **No attempt finished cleanly by the primary 12-second deadline.** The direct Astra comparison uses one shared group of six attempts. With the three VLA families, that makes 78 attempts in this experiment. The [complete results](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/tracking/README.md) include both deadlines, one line per configuration and a timing audit.
+
+[Every attempt](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/tracking/results/trials.csv) · [Supervision coverage](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/tracking/results/supervision.csv) · [Astra commands](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/tracking/results/decisions.csv) · [Which changes helped?](https://github.com/kaku-san/robot-manipulation-bench-guide/blob/main/lessons/tracking.md)
+
+[Local code and instructions](cafe/tracking/README.md) · [Earlier movement diagnosis](cafe/moving/diagnosis/NOTES.md)
+
+## Earlier moving café test
 
 The five VLA setups scored 0/30 clean transfers alone and 0/30 with Astra assigned. The robot received live guidance in 27 of those 30 attempts. No instruction reached the arm on the three Versal‑4B bottle trials. We kept those attempts in the score because the clock never stopped. Direct Astra placed two cups by 12 seconds and three by 20 seconds. Only the ivory cup stayed within all limits.
 

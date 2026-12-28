@@ -79,7 +79,10 @@ def right_arm_mask():
 
 def infer(engine, first, view, instruction, seed, *, right_only=False):
     from PIL import Image
-    images = {"vit_0": Image.fromarray(first), "vit_1": Image.fromarray(view["head"]),
+    # Versal's subtask reference stays fixed across calls until the goal changes.
+    # The 16B loader otherwise silently defaults this input to the live camera.
+    reference = "current_image_vae" if engine.model_name == "versal16b" else "vit_0"
+    images = {reference: Image.fromarray(first), "vit_1": Image.fromarray(view["head"]),
               "vit_2": Image.fromarray(view["wrist"])}
     mask = right_arm_mask() if right_only else None
     output = engine.predict_action(images=images, prompt=instruction, action_dim_mask=mask,
