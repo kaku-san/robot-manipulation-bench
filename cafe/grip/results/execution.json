@@ -1,0 +1,17 @@
+{
+  "date_utc": "2026-12-28",
+  "platform": "Hugging Face Jobs",
+  "hardware": "RTX PRO 6000",
+  "started_utc": "2026-12-28 13:06:58.133000+00:00",
+  "finished_utc": "2026-12-28 13:35:10.419000+00:00",
+  "price_per_gpu_hour_usd": 2.75,
+  "gpu_cost_estimate_usd": 1.29272,
+  "duration_limit_minutes": 60,
+  "previous_revision": "2ec131dc893fdbe3f94971bfb2ac60bea4ff3779",
+  "role_model": "gpt-6.3-astra",
+  "model_training": false,
+  "trials": 78,
+  "target_hz": 20,
+  "primary_s": 12,
+  "extended_s": 20
+}

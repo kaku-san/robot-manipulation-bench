@@ -1,0 +1,22 @@
+model,setup,trials,clean_12s_before,clean_12s_now,clean_20s_before,clean_20s_now,level_quarter_second_before,level_quarter_second_now,level_one_second_before,level_one_second_now,lift_before,lift_now,placed_before,placed_now,beads_lost_before,beads_lost_now,verified,rescan,reclosed,repinched,reverified,clean_after_reclose,contact_loss
+Versal-9B,Original timing,6,0,0,0,0,0,0,0,0,0,0,0,0,43,20,,,,,,,
+Versal-9B,Timing fix,6,0,0,0,0,0,0,0,0,0,0,0,0,32,57,,,,,,,
+Versal-9B,Tracker + grip checks,6,0,0,0,0,1,5,0,1,3,5,0,0,18,39,5,4,2,2,2,0,4
+Versal-9B,Tracker + checks + Astra,6,0,0,0,0,0,6,0,4,1,6,0,0,34,66,6,6,4,3,2,0,6
+π0.5-LIBERO,Original timing,6,0,0,0,0,0,0,0,0,3,3,0,0,78,78,,,,,,,
+π0.5-LIBERO,Timing fix,6,0,0,0,0,0,0,0,0,3,3,0,0,68,68,,,,,,,
+π0.5-LIBERO,Tracker + grip checks,6,0,0,1,0,5,5,3,2,6,5,1,0,56,31,5,5,1,1,1,0,5
+π0.5-LIBERO,Tracker + checks + Astra,6,0,0,0,0,5,5,3,2,6,5,0,0,53,30,5,5,2,2,2,0,5
+Versal-16B,Original timing,6,0,0,0,0,0,0,0,0,1,0,0,0,8,24,,,,,,,
+Versal-16B,Timing fix,6,0,0,0,0,0,0,0,0,1,0,1,0,0,0,,,,,,,
+Versal-16B,Tracker + grip checks,6,0,0,0,0,1,2,0,0,1,2,0,0,0,15,2,2,1,1,1,0,2
+Versal-16B,Tracker + checks + Astra,6,0,0,0,0,4,5,1,1,4,5,0,0,36,58,5,5,1,1,1,0,5
+Shared,Direct Astra + tracking,6,0,0,1,1,2,6,1,2,4,6,1,1,0,17,6,5,2,2,2,0,5
+Three VLAs,Original timing,18,0,0,0,0,0,0,0,0,4,3,0,0,129,122,,,,,,,
+Three VLAs,Timing fix,18,0,0,0,0,0,0,0,0,4,3,1,0,100,125,,,,,,,
+Three VLAs,Tracker + grip checks,18,0,0,1,0,7,12,3,3,10,12,1,0,74,85,12,11,4,4,4,0,11
+Three VLAs,Tracker + checks + Astra,18,0,0,0,0,9,16,4,7,11,16,0,0,123,154,16,16,7,6,5,0,16
+All changed rows,Includes direct Astra once,42,0,0,2,1,18,34,8,12,25,34,2,1,197,256,34,32,13,12,11,0,32
+Controls,Timing rows,36,0,0,0,0,0,0,0,0,8,6,1,0,229,247,,,,,,,
+All changed rows,Bottles,21,0,0,0,1,7,15,2,2,11,15,0,1,0,0,15,14,5,5,4,0,14
+All changed rows,Cups,21,0,0,2,0,11,19,6,10,14,19,2,0,197,256,19,18,8,7,7,0,18

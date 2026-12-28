@@ -4,6 +4,32 @@ Run and compare robot controllers on virtual tabletop tasks. This repository con
 
 [Moving tabletop experiment](cafe/moving/README.md) · [Public data and videos](https://huggingface.co/kakusanjain/robot-manipulation-bench) · [Learning guide](https://github.com/kaku-san/robot-manipulation-bench-guide)
 
+## Phase 1 · Can the hand recover after a missed grip?
+
+We built a grip check and an automatic retry on top of the earlier depth tracker. The motion models kept their released weights.
+
+The new grip checks and retries ran in **42 trials**. A level hold of at least a quarter-second went from **18/42 to 34/42**. Clean deliveries by 20 seconds went from **2/42 to 1/42**. The other 36 trials repeated the two timing controls unchanged.
+
+[Download the offline comparison](https://github.com/kaku-san/robot-manipulation-bench-guide/raw/main/grip.html) · [Side-by-side scores](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/grip/results/scoreboard.csv) · [Experiment notes](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/grip/README.md) · [See the code and run notes](cafe/grip/README.md)
+
+[![The hand closes for a third try, passes a short lift test, and loses the bottle a fraction of a second later](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/grip/results/story.jpg)](https://github.com/kaku-san/robot-manipulation-bench-guide/raw/main/grip.html)
+
+**Astra on the wide plum bottle.** The third grip passed at 14.05 seconds. It lost contact 0.40 seconds later.
+
+| Setup | Attempts | Two fingers | Lift | Level ¼ s | Level 1 s | Placed | Clean by 12 s | Clean by 20 s | Beads lost ↓ |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Original timing | 18 | 5 → 4 | 4 → 3 | 0 → 0 | 0 → 0 | 0 → 0 | 0 → 0 | 0 → 0 | 129 → 122 |
+| Revised timing | 18 | 4 → 3 | 4 → 3 | 0 → 0 | 0 → 0 | 1 → 0 | 0 → 0 | 0 → 0 | 100 → 125 |
+| VLA + tracker | 18 | 18 → 12 | 10 → 12 | 7 → 12 | 3 → 3 | 1 → 0 | 0 → 0 | 1 → 0 | 74 → 85 |
+| VLA + tracker + Astra | 18 | 18 → 16 | 11 → 16 | 9 → 16 | 4 → 7 | 0 → 0 | 0 → 0 | 0 → 0 | 123 → 154 |
+| Direct Astra + tracker | 6 | 6 → 6 | 4 → 6 | 2 → 6 | 1 → 2 | 1 → 1 | 0 → 0 | 1 → 1 | 0 → 17 |
+
+Read each arrow as **previous → Phase 1**. Counts use the same six starting scenes per setup. All columns use the 20-second window except the 12-second primary score. Beads lost are totals across cups, with up to 28 per cup. An untouched cup can lose zero beads. Rows 3 to 5 got the new checks. The 18-run rows pool three VLAs across six starts. The six direct Astra runs count once.
+
+The arm looked for the object again in 32 trials. It closed again in **13**. Both fingers held contact for three readings on a retry in **12**. A repeated lift test passed in **11**. **0** finished cleanly after a retry. Each trial counts once per stage, even if the robot retried twice.
+
+[Versal-9B film](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/grip/results/N.mp4) · [π0.5-LIBERO film](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/grip/results/P.mp4) · [Versal-16B film](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/grip/results/X.mp4)
+
 ## Live tracking on a moving table
 
 **With tracking, both fingers reached the object in 18/18 VLA trials, up from 4/18 with timing alone. Lifts rose from 4 to 10. Only tracked π0.5 and direct Astra with tracking finished a clean delivery. Each delivered one cup after the 12-second cutoff.** Astra reached 14/18 supervised trials by 12 seconds and 15/18 by 20 seconds. In 7 of those 15, both fingers had already touched the object.

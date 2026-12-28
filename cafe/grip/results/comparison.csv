@@ -1,0 +1,14 @@
+controller,model,condition,trials,requested_close,sent_close,trials_asking_before_replan,comparable_trials,entered_120mm,median_request_gap_mm,median_sent_gap_mm,modified_ticks,motion_changes,grip_changes,delayed_close_ticks,tracker_close_events,total_ticks,hold_ticks,responses,rejoins,gap_delta_mm,return_to_old_pose_mm,active_by_12,active_by_20,contact_before_first_guidance,first_guidance_s,command_count
+N0,Versal-9B,Original timing,6,6,6,6,6,6,177.84,177.84,0,0,0,0,0,2389,248,54,0,64.295,113.76,,,,,0
+N1,Versal-9B,Timing fix,6,6,6,6,6,6,177.75,177.75,0,0,0,0,0,1979,800,44,33,42.665,1.785,,,,,0
+N2,Versal-9B,Tracker + grip checks,6,6,5,6,6,6,177.585,0.97,2124,2062,664,515,8,2400,521,54,28,0.585,-9.43,,,,,0
+N3,Versal-9B,Tracker + checks + Astra,6,6,6,6,6,6,177.75,2.01,1852,1790,1295,1295,10,2129,537,48,24,-1.15,-14.88,6,6,0,3.828,14
+P0,π0.5-LIBERO,Original timing,6,6,6,0,6,6,91.32,91.32,0,0,0,0,0,1915,12,479,0,-57.14,-58.16,,,,,0
+P1,π0.5-LIBERO,Timing fix,6,6,6,0,6,6,81.725,81.725,0,0,0,0,0,2101,12,525,359,-63.645,-59.295,,,,,0
+P2,π0.5-LIBERO,Tracker + grip checks,6,6,5,0,6,6,4.42,1.84,1985,1941,483,473,7,2042,12,510,243,-69.625,-63.575,,,,,0
+P3,π0.5-LIBERO,Tracker + checks + Astra,6,6,5,0,6,6,4.42,1.84,1926,1876,1154,1147,7,1975,12,493,222,-69.625,-63.575,6,6,5,5.828,11
+X0,Versal-16B,Original timing,6,6,6,5,6,6,183.9,183.9,0,0,0,0,0,2266,250,51,0,105.36,100.91,,,,,0
+X1,Versal-16B,Timing fix,6,6,6,5,6,6,183.46,183.46,0,0,0,0,0,2211,919,50,40,14.965,-6.275,,,,,0
+X2,Versal-16B,Tracker + grip checks,6,6,2,5,6,6,184.22,1.36,1868,1790,477,418,3,2167,791,49,39,-13.58,-32.105,,,,,0
+X3,Versal-16B,Tracker + checks + Astra,6,6,5,5,6,6,183.76,1.77,1804,1533,1483,1482,6,2128,689,48,28,-0.575,-13.64,6,6,0,3.578,15
+A,Astra,Direct Astra + checks,6,6,6,0,0,6,8.645,3.075,1466,1466,439,401,10,2229,1121,0,0,,,6,6,0,6.051,8

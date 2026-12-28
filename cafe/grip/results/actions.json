@@ -1,0 +1,1248 @@
+{
+  "A-B0": [
+    {
+      "key": "5827205720479a3fd993",
+      "received_s": 6.9803,
+      "seen": 104,
+      "used": 140,
+      "command": [
+        [
+          24,
+          65.0,
+          -230.0,
+          162.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          15,
+          65.0,
+          -230.0,
+          63.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          15,
+          65.0,
+          -230.0,
+          63.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          16,
+          65.0,
+          -230.0,
+          162.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          52,
+          150.0,
+          185.0,
+          162.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          16,
+          150.0,
+          185.0,
+          63.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          10,
+          150.0,
+          185.0,
+          63.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          16,
+          150.0,
+          185.0,
+          162.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    },
+    {
+      "key": "d354ca503aa9a2bdb09c",
+      "received_s": 9.2665,
+      "seen": 152,
+      "used": 186,
+      "command": [
+        [
+          14,
+          -119.0,
+          -230.0,
+          152.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          10,
+          -119.0,
+          -230.0,
+          65.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          13,
+          -119.0,
+          -230.0,
+          65.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          12,
+          -119.0,
+          -230.0,
+          152.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          39,
+          125.0,
+          175.0,
+          152.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          12,
+          125.0,
+          175.0,
+          65.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          10,
+          125.0,
+          175.0,
+          65.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          125.0,
+          175.0,
+          152.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-B1": [
+    {
+      "key": "d56df1a1540914f21d7d",
+      "received_s": 4.0496,
+      "seen": 24,
+      "used": 81,
+      "command": [
+        [
+          16,
+          34.0,
+          -135.0,
+          230.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          14,
+          34.0,
+          -135.0,
+          147.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          33,
+          34.0,
+          -135.0,
+          147.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          18,
+          34.0,
+          -135.0,
+          230.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          51,
+          88.0,
+          185.0,
+          230.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          18,
+          88.0,
+          185.0,
+          147.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          17,
+          88.0,
+          185.0,
+          147.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          15,
+          88.0,
+          185.0,
+          230.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-B2": [
+    {
+      "key": "f4accf03934ea5c9dfe9",
+      "received_s": 4.4165,
+      "seen": 24,
+      "used": 89,
+      "command": [
+        [
+          12,
+          -89.0,
+          -105.0,
+          192.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          10,
+          -89.0,
+          -105.0,
+          130.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          24,
+          -89.0,
+          -105.0,
+          130.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          14,
+          -89.0,
+          -105.0,
+          192.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          37,
+          -80.0,
+          170.0,
+          192.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          12,
+          -80.0,
+          170.0,
+          130.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          15,
+          -80.0,
+          170.0,
+          130.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          15,
+          -80.0,
+          170.0,
+          192.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    },
+    {
+      "key": "4a6cd2961003cc603817",
+      "received_s": 14.8851,
+      "seen": 232,
+      "used": 298,
+      "command": [
+        [
+          10,
+          -87.0,
+          -115.0,
+          197.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          10,
+          -87.0,
+          -115.0,
+          133.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          23,
+          -87.0,
+          -115.0,
+          133.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          12,
+          -87.0,
+          -115.0,
+          197.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          35,
+          -90.0,
+          155.0,
+          197.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          12,
+          -90.0,
+          155.0,
+          133.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          15,
+          -90.0,
+          155.0,
+          133.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          15,
+          -90.0,
+          155.0,
+          197.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-C0": [
+    {
+      "key": "06742ae8e44ad78d4b4c",
+      "received_s": 6.6033,
+      "seen": 80,
+      "used": 132,
+      "command": [
+        [
+          20,
+          55.0,
+          -224.0,
+          131.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          55.0,
+          -224.0,
+          62.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          23,
+          55.0,
+          -224.0,
+          62.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          14,
+          55.0,
+          -224.0,
+          131.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          54,
+          60.0,
+          145.0,
+          131.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          12,
+          60.0,
+          145.0,
+          62.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          15,
+          60.0,
+          145.0,
+          62.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          15,
+          60.0,
+          145.0,
+          131.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-C1": [
+    {
+      "key": "49170900e921ad90bcce",
+      "received_s": 6.3335,
+      "seen": 72,
+      "used": 127,
+      "command": [
+        [
+          16,
+          -127.0,
+          -148.0,
+          123.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          11,
+          -127.0,
+          -148.0,
+          62.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          30,
+          -127.0,
+          -148.0,
+          62.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          16,
+          -127.0,
+          -148.0,
+          123.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          44,
+          -127.0,
+          130.0,
+          123.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          10,
+          -127.0,
+          130.0,
+          62.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          15,
+          -127.0,
+          130.0,
+          62.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          15,
+          -127.0,
+          130.0,
+          123.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-C2": [
+    {
+      "key": "4962df3307cb22b32dc2",
+      "received_s": 5.7168,
+      "seen": 64,
+      "used": 115,
+      "command": [
+        [
+          20,
+          25.0,
+          -263.0,
+          119.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          25.0,
+          -263.0,
+          51.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          46,
+          25.0,
+          -263.0,
+          51.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          18,
+          25.0,
+          -263.0,
+          119.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          25.0,
+          110.0,
+          119.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          13,
+          25.0,
+          110.0,
+          51.0,
+          0.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          15,
+          25.0,
+          110.0,
+          51.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          15,
+          25.0,
+          110.0,
+          119.0,
+          0.0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "P0-B0": [],
+  "P0-B1": [],
+  "P0-B2": [],
+  "P0-C0": [],
+  "P0-C1": [],
+  "P0-C2": [],
+  "P1-B0": [],
+  "P1-B1": [],
+  "P1-B2": [],
+  "P1-C0": [],
+  "P1-C1": [],
+  "P1-C2": [],
+  "P2-B0": [],
+  "P2-B1": [],
+  "P2-B2": [],
+  "P2-C0": [],
+  "P2-C1": [],
+  "P2-C2": [],
+  "P3-B0": [
+    {
+      "key": "c3aa538d06b0fdccc706",
+      "received_s": 8.5618,
+      "seen": 0,
+      "used": 172,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    }
+  ],
+  "P3-B1": [
+    {
+      "key": "959ab3751c09fdaa2e6c",
+      "received_s": 4.8377,
+      "seen": 32,
+      "used": 97,
+      "command": {
+        "instruction": "Track the moving object, grasp its body firmly, lift upright and carry to the blue table. Set down gently and release.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    },
+    {
+      "key": "0eb848f24e16850e74e3",
+      "received_s": 8.6085,
+      "seen": 120,
+      "used": 173,
+      "command": {
+        "instruction": "Grasp the capped bottle. Lift it straight up and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    }
+  ],
+  "P3-B2": [
+    {
+      "key": "07d8c0427eeb51bf1569",
+      "received_s": 6.8027,
+      "seen": 8,
+      "used": 136,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    }
+  ],
+  "P3-C0": [
+    {
+      "key": "97ff8e14dc784cf3b0e9",
+      "received_s": 8.3604,
+      "seen": 104,
+      "used": 168,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.75
+      }
+    }
+  ],
+  "P3-C1": [
+    {
+      "key": "6cf5bf642bf64b20bf69",
+      "received_s": 3.5968,
+      "seen": 24,
+      "used": 72,
+      "command": {
+        "instruction": "Lift the coffee cup and place it upright on the blue table to the right.",
+        "grip": "CLOSE",
+        "pace": 0.85
+      }
+    },
+    {
+      "key": "e6c083d46791f484af47",
+      "received_s": 6.9745,
+      "seen": 80,
+      "used": 140,
+      "command": {
+        "instruction": "Place the coffee cup upright on the blue table on the right.",
+        "grip": "LATCH",
+        "pace": 0.7
+      }
+    },
+    {
+      "key": "d19a8bba450bf13bf5f6",
+      "received_s": 10.4544,
+      "seen": 168,
+      "used": 210,
+      "command": {
+        "instruction": "Pick up the coffee cup and put it on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.65
+      }
+    }
+  ],
+  "P3-C2": [
+    {
+      "key": "36af151e88a2a0b4cca8",
+      "received_s": 3.2717,
+      "seen": 24,
+      "used": 66,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table to the right.",
+        "grip": "CLOSE",
+        "pace": 0.85
+      }
+    },
+    {
+      "key": "ff33fd0dd39e2382735a",
+      "received_s": 8.6115,
+      "seen": 136,
+      "used": 173,
+      "command": {
+        "instruction": "Move the coffee cup right to the blue table. Keep it upright.",
+        "grip": "LATCH",
+        "pace": 0.55
+      }
+    },
+    {
+      "key": "ab52391966ce7513a811",
+      "received_s": 11.3015,
+      "seen": 184,
+      "used": 222,
+      "command": {
+        "instruction": "Pick up the coffee cup and set it on the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.6
+      }
+    }
+  ],
+  "N0-B0": [],
+  "N0-B1": [],
+  "N0-B2": [],
+  "N0-C0": [],
+  "N0-C1": [],
+  "N0-C2": [],
+  "N1-B0": [],
+  "N1-B1": [],
+  "N1-B2": [],
+  "N1-C0": [],
+  "N1-C1": [],
+  "N1-C2": [],
+  "N2-B0": [],
+  "N2-B1": [],
+  "N2-B2": [],
+  "N2-C0": [],
+  "N2-C1": [],
+  "N2-C2": [],
+  "N3-B0": [
+    {
+      "key": "166240eda29d75e340c5",
+      "received_s": 5.7127,
+      "seen": 64,
+      "used": 115,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.7
+      }
+    },
+    {
+      "key": "075dc93930b3b375e244",
+      "received_s": 9.6996,
+      "seen": 104,
+      "used": 194,
+      "command": {
+        "instruction": "Move forward to grasp the capped bottle and place it on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    }
+  ],
+  "N3-B1": [
+    {
+      "key": "713b1af71ab816ddf67d",
+      "received_s": 7.3584,
+      "seen": 40,
+      "used": 148,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.6
+      }
+    },
+    {
+      "key": "80a76fd404c0fcdb49cb",
+      "received_s": 11.948,
+      "seen": 200,
+      "used": 239,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.85
+      }
+    }
+  ],
+  "N3-B2": [
+    {
+      "key": "9588955fcc2b1ff1bbc8",
+      "received_s": 3.5057,
+      "seen": 24,
+      "used": 71,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.75
+      }
+    },
+    {
+      "key": "dda2e56ecf97e3076d07",
+      "received_s": 8.4066,
+      "seen": 136,
+      "used": 169,
+      "command": {
+        "instruction": "Place the bottle upright on the blue table on the right.",
+        "grip": "LATCH",
+        "pace": 0.4
+      }
+    }
+  ],
+  "N3-C0": [
+    {
+      "key": "243f5613e25ebb9816f3",
+      "received_s": 3.5531,
+      "seen": 24,
+      "used": 72,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.5
+      }
+    },
+    {
+      "key": "d42c2df963480eb9f3a3",
+      "received_s": 10.6035,
+      "seen": 160,
+      "used": 212,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.35
+      }
+    }
+  ],
+  "N3-C1": [
+    {
+      "key": "d818c630ea4a8b6b786c",
+      "received_s": 4.029,
+      "seen": 0,
+      "used": 81,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.4
+      }
+    },
+    {
+      "key": "421285f713a99fc40bab",
+      "received_s": 7.4158,
+      "seen": 96,
+      "used": 134,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.6
+      }
+    },
+    {
+      "key": "b209d9696fb60916a79b",
+      "received_s": 12.1463,
+      "seen": 176,
+      "used": 238,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    }
+  ],
+  "N3-C2": [
+    {
+      "key": "c4672f8a1b18dcd9828a",
+      "received_s": 3.2968,
+      "seen": 24,
+      "used": 66,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.65
+      }
+    },
+    {
+      "key": "2960e08ff65f9e6e5ae4",
+      "received_s": 8.8513,
+      "seen": 120,
+      "used": 178,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.4
+      }
+    },
+    {
+      "key": "3041940076af31e56270",
+      "received_s": 14.4345,
+      "seen": 232,
+      "used": 289,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.85
+      }
+    }
+  ],
+  "X0-B0": [],
+  "X0-B1": [],
+  "X0-B2": [],
+  "X0-C0": [],
+  "X0-C1": [],
+  "X0-C2": [],
+  "X1-B0": [],
+  "X1-B1": [],
+  "X1-B2": [],
+  "X1-C0": [],
+  "X1-C1": [],
+  "X1-C2": [],
+  "X2-B0": [],
+  "X2-B1": [],
+  "X2-B2": [],
+  "X2-C0": [],
+  "X2-C1": [],
+  "X2-C2": [],
+  "X3-B0": [
+    {
+      "key": "4650cd1ef8c555c425e6",
+      "received_s": 6.8281,
+      "seen": 64,
+      "used": 137,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.85
+      }
+    },
+    {
+      "key": "a6104cd3125a5daa3a81",
+      "received_s": 10.6061,
+      "seen": 160,
+      "used": 213,
+      "command": {
+        "instruction": "Reach left and grasp the capped bottle. Place it on the blue table to the right.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    },
+    {
+      "key": "a7cbd0b184dbb26218ae",
+      "received_s": 16.5245,
+      "seen": 280,
+      "used": 331,
+      "command": {
+        "instruction": "Move the bottle to the blue table on the right.",
+        "grip": "LATCH",
+        "pace": 0.6
+      }
+    }
+  ],
+  "X3-B1": [
+    {
+      "key": "60b5386f90232aa15b35",
+      "received_s": 4.4302,
+      "seen": 0,
+      "used": 89,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.8
+      }
+    },
+    {
+      "key": "219a48ec383550545fb6",
+      "received_s": 9.6054,
+      "seen": 48,
+      "used": 193,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    }
+  ],
+  "X3-B2": [
+    {
+      "key": "6cf5c70bd81692401974",
+      "received_s": 3.0578,
+      "seen": 16,
+      "used": 62,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.65
+      }
+    }
+  ],
+  "X3-C0": [
+    {
+      "key": "7f6ff7c0a1497176da33",
+      "received_s": 3.7159,
+      "seen": 24,
+      "used": 75,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.7
+      }
+    },
+    {
+      "key": "1793453d15cda2d489cd",
+      "received_s": 9.216,
+      "seen": 144,
+      "used": 185,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.3
+      }
+    }
+  ],
+  "X3-C1": [
+    {
+      "key": "88e4527e5e537d9302f2",
+      "received_s": 2.5878,
+      "seen": 8,
+      "used": 52,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.85
+      }
+    },
+    {
+      "key": "e4d381e3fd58e6659223",
+      "received_s": 8.0119,
+      "seen": 96,
+      "used": 142,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.45
+      }
+    },
+    {
+      "key": "3afd8d7742bd4854a982",
+      "received_s": 13.2676,
+      "seen": 208,
+      "used": 266,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    }
+  ],
+  "X3-C2": [
+    {
+      "key": "d433880904229f1e7979",
+      "received_s": 3.3883,
+      "seen": 40,
+      "used": 68,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.75
+      }
+    },
+    {
+      "key": "2a0b67382471fe24fb05",
+      "received_s": 10.908,
+      "seen": 184,
+      "used": 219,
+      "command": {
+        "instruction": "Place the coffee cup upright on the blue table to the right.",
+        "grip": "LATCH",
+        "pace": 0.35
+      }
+    },
+    {
+      "key": "08cbe56b5ba0374dd748",
+      "received_s": 14.8448,
+      "seen": 264,
+      "used": 297,
+      "command": {
+        "instruction": "Pick up the coffee cup and place it upright on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.9
+      }
+    },
+    {
+      "key": "2ce3feb488ad07d44081",
+      "received_s": 18.8273,
+      "seen": 352,
+      "used": 377,
+      "command": {
+        "instruction": "Set the cup down upright on the blue table and release it.",
+        "grip": "FOLLOW",
+        "pace": 0.7
+      }
+    }
+  ]
+}
