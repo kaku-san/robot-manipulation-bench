@@ -1,0 +1,22 @@
+model,setup,trials,clean_12s_before,clean_12s_now,clean_20s_before,clean_20s_now,level_quarter_second_before,level_quarter_second_now,level_one_second_before,level_one_second_now,lift_before,lift_now,placed_before,placed_now,beads_lost_before,beads_lost_now,verified,rescan,reclosed,repinched,reverified,clean_after_reclose,contact_loss,p1_proof,p2_proof,p1_level_2s,p2_level_2s,p2_hand_still_2s,p2_item_still_2s,hold_pass,warned,early,cleared,lost_before_pass,slow,medium,full
+Versal-9B,Original timing,6,0,0,0,0,0,0,0,0,0,0,0,0,20,47,,,,,,,,,,,,,,,,,,,,,
+Versal-9B,Timing fix,6,0,0,0,0,0,0,0,0,0,0,0,0,57,22,,,,,,,,,,,,,,,,,,,,,
+Versal-9B,Tracker + hold,6,0,0,0,0,5,4,1,1,5,4,0,0,39,52,4,4,1,0,0,0,4,5,4,0,0,0,0,0,4,4,0,4,0,0,0
+Versal-9B,Tracker + hold + Astra,6,0,0,0,0,6,5,4,0,6,5,0,0,66,58,5,6,2,2,2,0,5,6,5,0,0,0,0,0,5,5,1,5,0,0,0
+π0.5-LIBERO,Original timing,6,0,0,0,0,0,0,0,0,3,4,0,0,78,80,,,,,,,,,,,,,,,,,,,,,
+π0.5-LIBERO,Timing fix,6,0,0,0,0,0,0,0,0,3,3,0,0,68,77,,,,,,,,,,,,,,,,,,,,,
+π0.5-LIBERO,Tracker + hold,6,0,0,0,0,5,5,2,2,5,5,0,0,31,48,5,5,2,2,2,0,5,5,5,0,0,0,0,0,5,5,0,5,0,0,0
+π0.5-LIBERO,Tracker + hold + Astra,6,0,0,0,0,5,5,2,2,5,5,0,0,30,48,5,5,2,2,2,0,5,5,5,0,0,0,0,0,5,5,0,5,0,0,0
+Versal-16B,Original timing,6,0,0,0,0,0,0,0,0,0,0,0,0,24,19,,,,,,,,,,,,,,,,,,,,,
+Versal-16B,Timing fix,6,0,0,0,0,0,0,0,0,0,0,0,0,0,44,,,,,,,,,,,,,,,,,,,,,
+Versal-16B,Tracker + hold,6,0,0,0,0,2,5,0,2,2,5,0,0,15,0,5,5,0,0,0,0,5,2,5,0,0,0,0,0,5,4,0,5,0,0,0
+Versal-16B,Tracker + hold + Astra,6,0,0,0,0,5,5,1,2,5,5,0,0,58,23,5,5,0,0,0,0,5,5,5,0,0,0,0,0,5,3,1,5,0,0,0
+Shared,Direct Astra + tracking,6,0,0,1,0,6,5,2,2,6,5,1,0,17,55,5,5,2,2,1,0,4,6,5,1,1,1,1,1,4,3,1,4,1,1,1
+Three VLAs,Original timing,18,0,0,0,0,0,0,0,0,3,4,0,0,122,146,,,,,,,,,,,,,,,,,,,,,
+Three VLAs,Timing fix,18,0,0,0,0,0,0,0,0,3,3,0,0,125,143,,,,,,,,,,,,,,,,,,,,,
+Three VLAs,Tracker + hold,18,0,0,0,0,12,14,3,5,12,14,0,0,85,100,14,14,3,2,2,0,14,12,14,0,0,0,0,0,14,13,0,14,0,0,0
+Three VLAs,Tracker + hold + Astra,18,0,0,0,0,16,15,7,4,16,15,0,0,154,129,15,16,4,4,4,0,15,16,15,0,0,0,0,0,15,13,2,15,0,0,0
+All changed rows,Includes direct Astra once,42,0,0,1,0,34,34,12,11,34,34,1,0,256,284,34,35,9,8,7,0,33,34,34,1,1,1,1,1,33,29,3,33,1,1,1
+Controls,Timing rows,36,0,0,0,0,0,0,0,0,6,7,0,0,247,289,,,,,,,,,,,,,,,,,,,,,
+All changed rows,Bottles,21,0,0,1,0,15,15,2,2,15,15,1,0,0,0,15,16,1,1,0,0,14,15,15,1,1,1,1,1,14,12,0,14,1,1,1
+All changed rows,Cups,21,0,0,0,0,19,19,10,9,19,19,0,0,256,284,19,19,8,7,7,0,19,19,19,0,0,0,0,0,19,17,3,19,0,0,0

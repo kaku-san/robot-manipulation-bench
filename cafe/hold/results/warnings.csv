@@ -1,0 +1,45 @@
+trial,attempt,time_s,during,cause,slip_mm,width_delta_mm,target_fingers,lead_to_first_gap_ms,signal_cleared,timing
+A-B2,1,6.65,hold,width,-0.3798,-4.288,2,100.0,0,before first gap
+A-C0,1,6.25,hold,width,0.0679,2.844,2,300.0,0,before first gap
+A-C1,1,6.95,hold,contact,,1.678,1,0.0,0,at or after first gap
+A-C2,1,7.9,hold,width,1.1799,2.803,2,500.0,0,before first gap
+A-C2,2,12.45,hold,contact,,-0.99,1,0.0,1,at or after first gap
+A-C2,2,13.15,hold,patch,5.2497,0.826,2,-700.0,0,at or after first gap
+P2-B0,1,3.65,hold,patch,4.0039,0.123,2,700.0,0,before first gap
+P2-B2,1,3.65,hold,width,-0.6849,-4.958,2,50.0,0,before first gap
+P2-C0,1,3.6,hold,width,-0.096,-3.67,2,100.0,0,before first gap
+P2-C0,2,6.65,hold,width,0.0943,2.058,2,100.0,0,before first gap
+P2-C1,1,3.65,hold,width,-0.6744,-2.755,2,450.0,0,before first gap
+P2-C2,1,4.15,hold,width,2.3886,2.449,2,700.0,0,before first gap
+P2-C2,2,12.3,hold,width,2.3195,2.472,2,400.0,0,before first gap
+P3-B0,1,3.65,hold,patch,4.0039,0.123,2,700.0,0,before first gap
+P3-B2,1,3.65,hold,width,-0.6849,-4.958,2,50.0,0,before first gap
+P3-C0,1,3.6,hold,width,-0.096,-3.67,2,100.0,0,before first gap
+P3-C0,2,6.65,hold,width,0.0943,2.058,2,100.0,0,before first gap
+P3-C1,1,3.65,hold,width,-0.6744,-2.755,2,450.0,0,before first gap
+P3-C2,1,4.15,hold,width,2.3886,2.449,2,700.0,0,before first gap
+P3-C2,2,12.3,hold,width,2.3195,2.472,2,400.0,0,before first gap
+N2-B0,1,10.4,hold,patch,5.9355,0.609,2,200.0,0,before first gap
+N2-B2,1,4.7,hold,width,-0.3066,-4.581,2,50.0,0,before first gap
+N2-C0,1,6.25,hold,patch,3.138,3.175,2,150.0,0,before first gap
+N2-C2,1,7.65,hold,width,-0.0045,2.567,2,200.0,0,before first gap
+N3-B0,1,10.9,hold,patch,6.5176,0.642,2,200.0,0,before first gap
+N3-B2,1,4.7,hold,width,-0.3066,-4.581,2,50.0,0,before first gap
+N3-C0,1,6.25,hold,patch,3.138,3.175,2,150.0,0,before first gap
+N3-C1,1,8.0,hold,contact,,0.589,1,0.0,1,at or after first gap
+N3-C1,1,8.7,hold,contact,,0.309,1,-700.0,1,at or after first gap
+N3-C1,1,9.5,hold,patch,5.6465,2.619,2,-1500.0,0,at or after first gap
+N3-C1,2,13.05,hold,width,1.6358,2.048,2,250.0,0,before first gap
+N3-C2,1,7.85,hold,width,1.1865,2.971,2,350.0,0,before first gap
+N3-C2,2,13.25,hold,patch,6.3441,1.052,2,200.0,0,before first gap
+X2-B0,1,12.25,hold,patch,4.5241,0.657,2,400.0,0,before first gap
+X2-B1,1,12.05,hold,contact,,-0.122,1,0.0,0,at or after first gap
+X2-B2,1,4.45,hold,width,-0.2595,-3.796,2,50.0,0,before first gap
+X2-C1,1,12.7,hold,patch,4.7982,3.179,2,250.0,0,before first gap
+X2-C2,1,12.85,hold,patch,5.965,1.392,2,400.0,0,before first gap
+X3-B0,1,10.75,hold,patch,4.52,0.331,2,150.0,0,before first gap
+X3-B2,1,4.4,hold,contact,,-2.624,1,0.0,0,at or after first gap
+X3-C0,1,6.5,hold,patch,5.9863,0.622,2,100.0,0,before first gap
+X3-C1,1,10.9,hold,width,-0.8116,-3.119,2,900.0,0,before first gap
+X3-C2,1,7.0,hold,contact,,0.899,1,0.0,1,at or after first gap
+X3-C2,1,7.4,hold,width,2.3826,2.662,2,-400.0,0,at or after first gap

@@ -1,0 +1,3519 @@
+{
+  "pairs": 78,
+  "by_group": [
+    {
+      "controller": "N0",
+      "n": 6,
+      "changed": 0,
+      "before12_grasped": 0,
+      "before12_lifted": 0,
+      "before12_stable_lift": 0,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 3,
+      "before12_dropped": 0,
+      "before12_lost": 19,
+      "now12_grasped": 0,
+      "now12_lifted": 0,
+      "now12_stable_lift": 0,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 3,
+      "now12_dropped": 0,
+      "now12_lost": 19,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 0,
+      "before20_lifted": 0,
+      "before20_stable_lift": 0,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 5,
+      "before20_dropped": 1,
+      "before20_lost": 20,
+      "now20_grasped": 0,
+      "now20_lifted": 0,
+      "now20_stable_lift": 0,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 4,
+      "now20_dropped": 1,
+      "now20_lost": 47,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 0,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 0,
+      "now_one_second": 0,
+      "first_squeeze": null,
+      "two_pad_hold": null,
+      "verified": null,
+      "contact_loss": null,
+      "no_pinch": null,
+      "probe_failed": null,
+      "rescan": null,
+      "reclosed": null,
+      "repinched": null,
+      "reverified": null,
+      "set_down": null,
+      "released": null,
+      "clean_after_reclose": null
+    },
+    {
+      "controller": "N1",
+      "n": 6,
+      "changed": 0,
+      "before12_grasped": 0,
+      "before12_lifted": 0,
+      "before12_stable_lift": 0,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 3,
+      "before12_dropped": 2,
+      "before12_lost": 27,
+      "now12_grasped": 0,
+      "now12_lifted": 0,
+      "now12_stable_lift": 0,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 3,
+      "now12_dropped": 0,
+      "now12_lost": 21,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 0,
+      "before20_lifted": 0,
+      "before20_stable_lift": 0,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 6,
+      "before20_dropped": 2,
+      "before20_lost": 57,
+      "now20_grasped": 0,
+      "now20_lifted": 0,
+      "now20_stable_lift": 0,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 4,
+      "now20_dropped": 2,
+      "now20_lost": 22,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 0,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 0,
+      "now_one_second": 0,
+      "first_squeeze": null,
+      "two_pad_hold": null,
+      "verified": null,
+      "contact_loss": null,
+      "no_pinch": null,
+      "probe_failed": null,
+      "rescan": null,
+      "reclosed": null,
+      "repinched": null,
+      "reverified": null,
+      "set_down": null,
+      "released": null,
+      "clean_after_reclose": null
+    },
+    {
+      "controller": "N2",
+      "n": 6,
+      "changed": 6,
+      "before12_grasped": 4,
+      "before12_lifted": 4,
+      "before12_stable_lift": 4,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 2,
+      "before12_dropped": 0,
+      "before12_lost": 18,
+      "now12_grasped": 4,
+      "now12_lifted": 4,
+      "now12_stable_lift": 4,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 4,
+      "now12_dropped": 0,
+      "now12_lost": 38,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 5,
+      "before20_lifted": 5,
+      "before20_stable_lift": 5,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 4,
+      "before20_dropped": 0,
+      "before20_lost": 39,
+      "now20_grasped": 5,
+      "now20_lifted": 4,
+      "now20_stable_lift": 4,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 4,
+      "now20_dropped": 1,
+      "now20_lost": 52,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 1,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 1,
+      "now_one_second": 1,
+      "first_squeeze": 5,
+      "two_pad_hold": 5,
+      "verified": 4,
+      "contact_loss": 4,
+      "no_pinch": 1,
+      "probe_failed": 0,
+      "rescan": 4,
+      "reclosed": 1,
+      "repinched": 0,
+      "reverified": 0,
+      "set_down": 0,
+      "released": 0,
+      "clean_after_reclose": 0
+    },
+    {
+      "controller": "N3",
+      "n": 6,
+      "changed": 6,
+      "before12_grasped": 5,
+      "before12_lifted": 5,
+      "before12_stable_lift": 5,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 5,
+      "before12_dropped": 0,
+      "before12_lost": 56,
+      "now12_grasped": 5,
+      "now12_lifted": 5,
+      "now12_stable_lift": 5,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 6,
+      "now12_dropped": 0,
+      "now12_lost": 16,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 6,
+      "before20_lifted": 6,
+      "before20_stable_lift": 6,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 6,
+      "before20_dropped": 3,
+      "before20_lost": 66,
+      "now20_grasped": 5,
+      "now20_lifted": 5,
+      "now20_stable_lift": 5,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 6,
+      "now20_dropped": 0,
+      "now20_lost": 58,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 1,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 4,
+      "now_one_second": 0,
+      "first_squeeze": 6,
+      "two_pad_hold": 5,
+      "verified": 5,
+      "contact_loss": 5,
+      "no_pinch": 1,
+      "probe_failed": 0,
+      "rescan": 6,
+      "reclosed": 2,
+      "repinched": 2,
+      "reverified": 2,
+      "set_down": 0,
+      "released": 0,
+      "clean_after_reclose": 0
+    },
+    {
+      "controller": "P0",
+      "n": 6,
+      "changed": 0,
+      "before12_grasped": 3,
+      "before12_lifted": 3,
+      "before12_stable_lift": 0,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 6,
+      "before12_dropped": 2,
+      "before12_lost": 75,
+      "now12_grasped": 4,
+      "now12_lifted": 4,
+      "now12_stable_lift": 0,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 6,
+      "now12_dropped": 3,
+      "now12_lost": 70,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 3,
+      "before20_lifted": 3,
+      "before20_stable_lift": 0,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 6,
+      "before20_dropped": 2,
+      "before20_lost": 78,
+      "now20_grasped": 4,
+      "now20_lifted": 4,
+      "now20_stable_lift": 0,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 6,
+      "now20_dropped": 3,
+      "now20_lost": 80,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 0,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 0,
+      "now_one_second": 0,
+      "first_squeeze": null,
+      "two_pad_hold": null,
+      "verified": null,
+      "contact_loss": null,
+      "no_pinch": null,
+      "probe_failed": null,
+      "rescan": null,
+      "reclosed": null,
+      "repinched": null,
+      "reverified": null,
+      "set_down": null,
+      "released": null,
+      "clean_after_reclose": null
+    },
+    {
+      "controller": "P1",
+      "n": 6,
+      "changed": 0,
+      "before12_grasped": 3,
+      "before12_lifted": 3,
+      "before12_stable_lift": 0,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 6,
+      "before12_dropped": 1,
+      "before12_lost": 62,
+      "now12_grasped": 3,
+      "now12_lifted": 3,
+      "now12_stable_lift": 0,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 6,
+      "now12_dropped": 1,
+      "now12_lost": 61,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 3,
+      "before20_lifted": 3,
+      "before20_stable_lift": 0,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 6,
+      "before20_dropped": 2,
+      "before20_lost": 68,
+      "now20_grasped": 3,
+      "now20_lifted": 3,
+      "now20_stable_lift": 0,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 6,
+      "now20_dropped": 1,
+      "now20_lost": 77,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 0,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 0,
+      "now_one_second": 0,
+      "first_squeeze": null,
+      "two_pad_hold": null,
+      "verified": null,
+      "contact_loss": null,
+      "no_pinch": null,
+      "probe_failed": null,
+      "rescan": null,
+      "reclosed": null,
+      "repinched": null,
+      "reverified": null,
+      "set_down": null,
+      "released": null,
+      "clean_after_reclose": null
+    },
+    {
+      "controller": "P2",
+      "n": 6,
+      "changed": 6,
+      "before12_grasped": 5,
+      "before12_lifted": 5,
+      "before12_stable_lift": 5,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 5,
+      "before12_dropped": 1,
+      "before12_lost": 16,
+      "now12_grasped": 5,
+      "now12_lifted": 5,
+      "now12_stable_lift": 5,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 5,
+      "now12_dropped": 1,
+      "now12_lost": 18,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 5,
+      "before20_lifted": 5,
+      "before20_stable_lift": 5,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 5,
+      "before20_dropped": 2,
+      "before20_lost": 31,
+      "now20_grasped": 5,
+      "now20_lifted": 5,
+      "now20_stable_lift": 5,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 5,
+      "now20_dropped": 1,
+      "now20_lost": 48,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 0,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 2,
+      "now_one_second": 2,
+      "first_squeeze": 5,
+      "two_pad_hold": 5,
+      "verified": 5,
+      "contact_loss": 5,
+      "no_pinch": 0,
+      "probe_failed": 0,
+      "rescan": 5,
+      "reclosed": 2,
+      "repinched": 2,
+      "reverified": 2,
+      "set_down": 0,
+      "released": 0,
+      "clean_after_reclose": 0
+    },
+    {
+      "controller": "P3",
+      "n": 6,
+      "changed": 6,
+      "before12_grasped": 5,
+      "before12_lifted": 5,
+      "before12_stable_lift": 5,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 5,
+      "before12_dropped": 1,
+      "before12_lost": 16,
+      "now12_grasped": 5,
+      "now12_lifted": 5,
+      "now12_stable_lift": 5,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 5,
+      "now12_dropped": 1,
+      "now12_lost": 18,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 5,
+      "before20_lifted": 5,
+      "before20_stable_lift": 5,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 6,
+      "before20_dropped": 3,
+      "before20_lost": 30,
+      "now20_grasped": 5,
+      "now20_lifted": 5,
+      "now20_stable_lift": 5,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 5,
+      "now20_dropped": 2,
+      "now20_lost": 48,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 0,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 2,
+      "now_one_second": 2,
+      "first_squeeze": 5,
+      "two_pad_hold": 5,
+      "verified": 5,
+      "contact_loss": 5,
+      "no_pinch": 0,
+      "probe_failed": 0,
+      "rescan": 5,
+      "reclosed": 2,
+      "repinched": 2,
+      "reverified": 2,
+      "set_down": 0,
+      "released": 0,
+      "clean_after_reclose": 0
+    },
+    {
+      "controller": "X0",
+      "n": 6,
+      "changed": 0,
+      "before12_grasped": 0,
+      "before12_lifted": 0,
+      "before12_stable_lift": 0,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 2,
+      "before12_dropped": 0,
+      "before12_lost": 17,
+      "now12_grasped": 2,
+      "now12_lifted": 0,
+      "now12_stable_lift": 0,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 3,
+      "now12_dropped": 0,
+      "now12_lost": 0,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 1,
+      "before20_lifted": 0,
+      "before20_stable_lift": 0,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 2,
+      "before20_dropped": 1,
+      "before20_lost": 24,
+      "now20_grasped": 3,
+      "now20_lifted": 0,
+      "now20_stable_lift": 0,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 4,
+      "now20_dropped": 1,
+      "now20_lost": 19,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 0,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 0,
+      "now_one_second": 0,
+      "first_squeeze": null,
+      "two_pad_hold": null,
+      "verified": null,
+      "contact_loss": null,
+      "no_pinch": null,
+      "probe_failed": null,
+      "rescan": null,
+      "reclosed": null,
+      "repinched": null,
+      "reverified": null,
+      "set_down": null,
+      "released": null,
+      "clean_after_reclose": null
+    },
+    {
+      "controller": "X1",
+      "n": 6,
+      "changed": 0,
+      "before12_grasped": 0,
+      "before12_lifted": 0,
+      "before12_stable_lift": 0,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 2,
+      "before12_dropped": 1,
+      "before12_lost": 0,
+      "now12_grasped": 0,
+      "now12_lifted": 0,
+      "now12_stable_lift": 0,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 2,
+      "now12_dropped": 0,
+      "now12_lost": 12,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 0,
+      "before20_lifted": 0,
+      "before20_stable_lift": 0,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 3,
+      "before20_dropped": 1,
+      "before20_lost": 0,
+      "now20_grasped": 0,
+      "now20_lifted": 0,
+      "now20_stable_lift": 0,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 3,
+      "now20_dropped": 0,
+      "now20_lost": 44,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 0,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 0,
+      "now_one_second": 0,
+      "first_squeeze": null,
+      "two_pad_hold": null,
+      "verified": null,
+      "contact_loss": null,
+      "no_pinch": null,
+      "probe_failed": null,
+      "rescan": null,
+      "reclosed": null,
+      "repinched": null,
+      "reverified": null,
+      "set_down": null,
+      "released": null,
+      "clean_after_reclose": null
+    },
+    {
+      "controller": "X2",
+      "n": 6,
+      "changed": 6,
+      "before12_grasped": 2,
+      "before12_lifted": 2,
+      "before12_stable_lift": 2,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 1,
+      "before12_dropped": 1,
+      "before12_lost": 0,
+      "now12_grasped": 5,
+      "now12_lifted": 5,
+      "now12_stable_lift": 5,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 1,
+      "now12_dropped": 0,
+      "now12_lost": 0,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 3,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 2,
+      "before20_lifted": 2,
+      "before20_stable_lift": 2,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 2,
+      "before20_dropped": 1,
+      "before20_lost": 15,
+      "now20_grasped": 5,
+      "now20_lifted": 5,
+      "now20_stable_lift": 5,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 5,
+      "now20_dropped": 2,
+      "now20_lost": 0,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 3,
+      "lost20_stable_lift": 0,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 0,
+      "now_one_second": 2,
+      "first_squeeze": 5,
+      "two_pad_hold": 5,
+      "verified": 5,
+      "contact_loss": 5,
+      "no_pinch": 0,
+      "probe_failed": 0,
+      "rescan": 5,
+      "reclosed": 0,
+      "repinched": 0,
+      "reverified": 0,
+      "set_down": 0,
+      "released": 0,
+      "clean_after_reclose": 0
+    },
+    {
+      "controller": "X3",
+      "n": 6,
+      "changed": 6,
+      "before12_grasped": 5,
+      "before12_lifted": 5,
+      "before12_stable_lift": 5,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 5,
+      "before12_dropped": 1,
+      "before12_lost": 27,
+      "now12_grasped": 5,
+      "now12_lifted": 5,
+      "now12_stable_lift": 5,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 4,
+      "now12_dropped": 1,
+      "now12_lost": 16,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 5,
+      "before20_lifted": 5,
+      "before20_stable_lift": 5,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 5,
+      "before20_dropped": 1,
+      "before20_lost": 58,
+      "now20_grasped": 5,
+      "now20_lifted": 5,
+      "now20_stable_lift": 5,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 5,
+      "now20_dropped": 2,
+      "now20_lost": 23,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 0,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 1,
+      "now_one_second": 2,
+      "first_squeeze": 5,
+      "two_pad_hold": 5,
+      "verified": 5,
+      "contact_loss": 5,
+      "no_pinch": 0,
+      "probe_failed": 0,
+      "rescan": 5,
+      "reclosed": 0,
+      "repinched": 0,
+      "reverified": 0,
+      "set_down": 0,
+      "released": 0,
+      "clean_after_reclose": 0
+    },
+    {
+      "controller": "A",
+      "n": 6,
+      "changed": 6,
+      "before12_grasped": 5,
+      "before12_lifted": 4,
+      "before12_stable_lift": 4,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 1,
+      "before12_dropped": 0,
+      "before12_lost": 0,
+      "now12_grasped": 6,
+      "now12_lifted": 5,
+      "now12_stable_lift": 5,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 4,
+      "now12_dropped": 0,
+      "now12_lost": 29,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 1,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 6,
+      "before20_lifted": 6,
+      "before20_stable_lift": 6,
+      "before20_placed": 1,
+      "before20_clean": 1,
+      "before20_tipped": 3,
+      "before20_dropped": 1,
+      "before20_lost": 17,
+      "now20_grasped": 6,
+      "now20_lifted": 5,
+      "now20_stable_lift": 5,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 5,
+      "now20_dropped": 0,
+      "now20_lost": 55,
+      "gained20_clean": 0,
+      "lost20_clean": 1,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 1,
+      "gained20_placed": 0,
+      "lost20_placed": 1,
+      "before_one_second": 2,
+      "now_one_second": 2,
+      "first_squeeze": 6,
+      "two_pad_hold": 6,
+      "verified": 5,
+      "contact_loss": 4,
+      "no_pinch": 1,
+      "probe_failed": 1,
+      "rescan": 5,
+      "reclosed": 2,
+      "repinched": 2,
+      "reverified": 1,
+      "set_down": 1,
+      "released": 1,
+      "clean_after_reclose": 0
+    },
+    {
+      "controller": "all_0",
+      "n": 18,
+      "changed": 0,
+      "before12_grasped": 3,
+      "before12_lifted": 3,
+      "before12_stable_lift": 0,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 11,
+      "before12_dropped": 2,
+      "before12_lost": 111,
+      "now12_grasped": 6,
+      "now12_lifted": 4,
+      "now12_stable_lift": 0,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 12,
+      "now12_dropped": 3,
+      "now12_lost": 89,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 4,
+      "before20_lifted": 3,
+      "before20_stable_lift": 0,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 13,
+      "before20_dropped": 4,
+      "before20_lost": 122,
+      "now20_grasped": 7,
+      "now20_lifted": 4,
+      "now20_stable_lift": 0,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 14,
+      "now20_dropped": 5,
+      "now20_lost": 146,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 0,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 0,
+      "now_one_second": 0,
+      "first_squeeze": null,
+      "two_pad_hold": null,
+      "verified": null,
+      "contact_loss": null,
+      "no_pinch": null,
+      "probe_failed": null,
+      "rescan": null,
+      "reclosed": null,
+      "repinched": null,
+      "reverified": null,
+      "set_down": null,
+      "released": null,
+      "clean_after_reclose": null
+    },
+    {
+      "controller": "all_1",
+      "n": 18,
+      "changed": 0,
+      "before12_grasped": 3,
+      "before12_lifted": 3,
+      "before12_stable_lift": 0,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 11,
+      "before12_dropped": 4,
+      "before12_lost": 89,
+      "now12_grasped": 3,
+      "now12_lifted": 3,
+      "now12_stable_lift": 0,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 11,
+      "now12_dropped": 1,
+      "now12_lost": 94,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 3,
+      "before20_lifted": 3,
+      "before20_stable_lift": 0,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 15,
+      "before20_dropped": 5,
+      "before20_lost": 125,
+      "now20_grasped": 3,
+      "now20_lifted": 3,
+      "now20_stable_lift": 0,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 13,
+      "now20_dropped": 3,
+      "now20_lost": 143,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 0,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 0,
+      "now_one_second": 0,
+      "first_squeeze": null,
+      "two_pad_hold": null,
+      "verified": null,
+      "contact_loss": null,
+      "no_pinch": null,
+      "probe_failed": null,
+      "rescan": null,
+      "reclosed": null,
+      "repinched": null,
+      "reverified": null,
+      "set_down": null,
+      "released": null,
+      "clean_after_reclose": null
+    },
+    {
+      "controller": "all_2",
+      "n": 18,
+      "changed": 18,
+      "before12_grasped": 11,
+      "before12_lifted": 11,
+      "before12_stable_lift": 11,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 8,
+      "before12_dropped": 2,
+      "before12_lost": 34,
+      "now12_grasped": 14,
+      "now12_lifted": 14,
+      "now12_stable_lift": 14,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 10,
+      "now12_dropped": 1,
+      "now12_lost": 56,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 3,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 12,
+      "before20_lifted": 12,
+      "before20_stable_lift": 12,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 11,
+      "before20_dropped": 3,
+      "before20_lost": 85,
+      "now20_grasped": 15,
+      "now20_lifted": 14,
+      "now20_stable_lift": 14,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 14,
+      "now20_dropped": 4,
+      "now20_lost": 100,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 3,
+      "lost20_stable_lift": 1,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 3,
+      "now_one_second": 5,
+      "first_squeeze": 15,
+      "two_pad_hold": 15,
+      "verified": 14,
+      "contact_loss": 14,
+      "no_pinch": 1,
+      "probe_failed": 0,
+      "rescan": 14,
+      "reclosed": 3,
+      "repinched": 2,
+      "reverified": 2,
+      "set_down": 0,
+      "released": 0,
+      "clean_after_reclose": 0
+    },
+    {
+      "controller": "all_3",
+      "n": 18,
+      "changed": 18,
+      "before12_grasped": 15,
+      "before12_lifted": 15,
+      "before12_stable_lift": 15,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 15,
+      "before12_dropped": 2,
+      "before12_lost": 99,
+      "now12_grasped": 15,
+      "now12_lifted": 15,
+      "now12_stable_lift": 15,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 15,
+      "now12_dropped": 2,
+      "now12_lost": 50,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 16,
+      "before20_lifted": 16,
+      "before20_stable_lift": 16,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 17,
+      "before20_dropped": 7,
+      "before20_lost": 154,
+      "now20_grasped": 15,
+      "now20_lifted": 15,
+      "now20_stable_lift": 15,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 16,
+      "now20_dropped": 4,
+      "now20_lost": 129,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 1,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 7,
+      "now_one_second": 4,
+      "first_squeeze": 16,
+      "two_pad_hold": 15,
+      "verified": 15,
+      "contact_loss": 15,
+      "no_pinch": 1,
+      "probe_failed": 0,
+      "rescan": 16,
+      "reclosed": 4,
+      "repinched": 4,
+      "reverified": 4,
+      "set_down": 0,
+      "released": 0,
+      "clean_after_reclose": 0
+    },
+    {
+      "controller": "guarded",
+      "n": 42,
+      "changed": 42,
+      "before12_grasped": 31,
+      "before12_lifted": 30,
+      "before12_stable_lift": 30,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 24,
+      "before12_dropped": 4,
+      "before12_lost": 133,
+      "now12_grasped": 35,
+      "now12_lifted": 34,
+      "now12_stable_lift": 34,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 29,
+      "now12_dropped": 3,
+      "now12_lost": 135,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 4,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 34,
+      "before20_lifted": 34,
+      "before20_stable_lift": 34,
+      "before20_placed": 1,
+      "before20_clean": 1,
+      "before20_tipped": 31,
+      "before20_dropped": 11,
+      "before20_lost": 256,
+      "now20_grasped": 36,
+      "now20_lifted": 34,
+      "now20_stable_lift": 34,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 35,
+      "now20_dropped": 8,
+      "now20_lost": 284,
+      "gained20_clean": 0,
+      "lost20_clean": 1,
+      "gained20_stable_lift": 3,
+      "lost20_stable_lift": 3,
+      "gained20_placed": 0,
+      "lost20_placed": 1,
+      "before_one_second": 12,
+      "now_one_second": 11,
+      "first_squeeze": 37,
+      "two_pad_hold": 36,
+      "verified": 34,
+      "contact_loss": 33,
+      "no_pinch": 3,
+      "probe_failed": 1,
+      "rescan": 35,
+      "reclosed": 9,
+      "repinched": 8,
+      "reverified": 7,
+      "set_down": 1,
+      "released": 1,
+      "clean_after_reclose": 0
+    },
+    {
+      "controller": "unchanged",
+      "n": 36,
+      "changed": 0,
+      "before12_grasped": 6,
+      "before12_lifted": 6,
+      "before12_stable_lift": 0,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 22,
+      "before12_dropped": 6,
+      "before12_lost": 200,
+      "now12_grasped": 9,
+      "now12_lifted": 7,
+      "now12_stable_lift": 0,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 23,
+      "now12_dropped": 4,
+      "now12_lost": 183,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 0,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 7,
+      "before20_lifted": 6,
+      "before20_stable_lift": 0,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 28,
+      "before20_dropped": 9,
+      "before20_lost": 247,
+      "now20_grasped": 10,
+      "now20_lifted": 7,
+      "now20_stable_lift": 0,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 27,
+      "now20_dropped": 8,
+      "now20_lost": 289,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 0,
+      "lost20_stable_lift": 0,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 0,
+      "now_one_second": 0,
+      "first_squeeze": null,
+      "two_pad_hold": null,
+      "verified": null,
+      "contact_loss": null,
+      "no_pinch": null,
+      "probe_failed": null,
+      "rescan": null,
+      "reclosed": null,
+      "repinched": null,
+      "reverified": null,
+      "set_down": null,
+      "released": null,
+      "clean_after_reclose": null
+    },
+    {
+      "controller": "bottles",
+      "n": 21,
+      "changed": 21,
+      "before12_grasped": 13,
+      "before12_lifted": 13,
+      "before12_stable_lift": 13,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 12,
+      "before12_dropped": 4,
+      "before12_lost": 0,
+      "now12_grasped": 16,
+      "now12_lifted": 15,
+      "now12_stable_lift": 15,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 15,
+      "now12_dropped": 3,
+      "now12_lost": 0,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 2,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 15,
+      "before20_lifted": 15,
+      "before20_stable_lift": 15,
+      "before20_placed": 1,
+      "before20_clean": 1,
+      "before20_tipped": 15,
+      "before20_dropped": 10,
+      "before20_lost": 0,
+      "now20_grasped": 17,
+      "now20_lifted": 15,
+      "now20_stable_lift": 15,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 18,
+      "now20_dropped": 8,
+      "now20_lost": 0,
+      "gained20_clean": 0,
+      "lost20_clean": 1,
+      "gained20_stable_lift": 2,
+      "lost20_stable_lift": 2,
+      "gained20_placed": 0,
+      "lost20_placed": 1,
+      "before_one_second": 2,
+      "now_one_second": 2,
+      "first_squeeze": 18,
+      "two_pad_hold": 17,
+      "verified": 15,
+      "contact_loss": 14,
+      "no_pinch": 2,
+      "probe_failed": 1,
+      "rescan": 16,
+      "reclosed": 1,
+      "repinched": 1,
+      "reverified": 0,
+      "set_down": 1,
+      "released": 1,
+      "clean_after_reclose": 0
+    },
+    {
+      "controller": "cups",
+      "n": 21,
+      "changed": 21,
+      "before12_grasped": 18,
+      "before12_lifted": 17,
+      "before12_stable_lift": 17,
+      "before12_placed": 0,
+      "before12_clean": 0,
+      "before12_tipped": 12,
+      "before12_dropped": 0,
+      "before12_lost": 133,
+      "now12_grasped": 19,
+      "now12_lifted": 19,
+      "now12_stable_lift": 19,
+      "now12_placed": 0,
+      "now12_clean": 0,
+      "now12_tipped": 14,
+      "now12_dropped": 0,
+      "now12_lost": 135,
+      "gained12_clean": 0,
+      "lost12_clean": 0,
+      "gained12_stable_lift": 2,
+      "lost12_stable_lift": 0,
+      "gained12_placed": 0,
+      "lost12_placed": 0,
+      "before20_grasped": 19,
+      "before20_lifted": 19,
+      "before20_stable_lift": 19,
+      "before20_placed": 0,
+      "before20_clean": 0,
+      "before20_tipped": 16,
+      "before20_dropped": 1,
+      "before20_lost": 256,
+      "now20_grasped": 19,
+      "now20_lifted": 19,
+      "now20_stable_lift": 19,
+      "now20_placed": 0,
+      "now20_clean": 0,
+      "now20_tipped": 17,
+      "now20_dropped": 0,
+      "now20_lost": 284,
+      "gained20_clean": 0,
+      "lost20_clean": 0,
+      "gained20_stable_lift": 1,
+      "lost20_stable_lift": 1,
+      "gained20_placed": 0,
+      "lost20_placed": 0,
+      "before_one_second": 10,
+      "now_one_second": 9,
+      "first_squeeze": 19,
+      "two_pad_hold": 19,
+      "verified": 19,
+      "contact_loss": 19,
+      "no_pinch": 1,
+      "probe_failed": 0,
+      "rescan": 19,
+      "reclosed": 8,
+      "repinched": 7,
+      "reverified": 7,
+      "set_down": 0,
+      "released": 0,
+      "clean_after_reclose": 0
+    }
+  ],
+  "events": {
+    "A-B0": [
+      {
+        "step": 110,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 119,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 38.41
+      },
+      {
+        "step": 128,
+        "event": "probe_failed",
+        "attempt": 1
+      },
+      {
+        "step": 143,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 145,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 167,
+        "event": "retry_started",
+        "attempt": 2
+      },
+      {
+        "step": 167,
+        "event": "close_requested",
+        "attempt": 2,
+        "retry": true
+      },
+      {
+        "step": 176,
+        "event": "two_pads",
+        "attempt": 2,
+        "opening": 38.18
+      },
+      {
+        "step": 185,
+        "event": "probe_failed",
+        "attempt": 2
+      },
+      {
+        "step": 197,
+        "event": "rescan",
+        "attempt": 2
+      },
+      {
+        "step": 199,
+        "event": "target_found",
+        "attempt": 2
+      },
+      {
+        "step": 246,
+        "event": "retry_started",
+        "attempt": 3
+      },
+      {
+        "step": 246,
+        "event": "close_requested",
+        "attempt": 3,
+        "retry": true
+      },
+      {
+        "step": 257,
+        "event": "no_pinch",
+        "attempt": 3
+      },
+      {
+        "step": 257,
+        "event": "retry_limit",
+        "attempt": 3
+      }
+    ],
+    "A-B1": [
+      {
+        "step": 126,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 136,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 30.73
+      },
+      {
+        "step": 149,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 36.28,
+        "touch_rise": 30.01
+      },
+      {
+        "step": 189,
+        "event": "hold_passed",
+        "attempt": 1
+      },
+      {
+        "step": 189,
+        "event": "speed_stage",
+        "attempt": 1,
+        "stage": 1,
+        "cap": 0.096
+      },
+      {
+        "step": 204,
+        "event": "speed_stage",
+        "attempt": 1,
+        "stage": 2,
+        "cap": 0.24
+      },
+      {
+        "step": 219,
+        "event": "speed_stage",
+        "attempt": 1,
+        "stage": 3,
+        "cap": 0.48
+      },
+      {
+        "step": 266,
+        "event": "place_requested",
+        "attempt": 1
+      },
+      {
+        "step": 280,
+        "event": "release",
+        "attempt": 1
+      }
+    ],
+    "A-B2": [
+      {
+        "step": 107,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 115,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 42.17
+      },
+      {
+        "step": 129,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.65,
+        "touch_rise": 34.92
+      },
+      {
+        "step": 134,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 138,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 151,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 153,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 206,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "A-C0": [
+      {
+        "step": 104,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 109,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 66.5
+      },
+      {
+        "step": 121,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 36.75,
+        "touch_rise": 35.94
+      },
+      {
+        "step": 126,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 146,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 158,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 194,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "A-C1": [
+      {
+        "step": 107,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 112,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 69.91
+      },
+      {
+        "step": 124,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.87,
+        "touch_rise": 39.56
+      },
+      {
+        "step": 140,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "contact",
+        "during": "hold"
+      },
+      {
+        "step": 158,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 171,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 207,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "A-C2": [
+      {
+        "step": 127,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 132,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 75.05
+      },
+      {
+        "step": 144,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 36.72,
+        "touch_rise": 39.56
+      },
+      {
+        "step": 159,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 171,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 182,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 183,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 203,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 227,
+        "event": "retry_started",
+        "attempt": 2
+      },
+      {
+        "step": 227,
+        "event": "close_requested",
+        "attempt": 2,
+        "retry": true
+      },
+      {
+        "step": 231,
+        "event": "two_pads",
+        "attempt": 2,
+        "opening": 75.37
+      },
+      {
+        "step": 243,
+        "event": "verified",
+        "attempt": 2,
+        "rise": 36.59,
+        "touch_rise": 39.25
+      },
+      {
+        "step": 250,
+        "event": "slip_warning",
+        "attempt": 2,
+        "cause": "contact",
+        "during": "hold"
+      },
+      {
+        "step": 258,
+        "event": "signal_clear",
+        "attempt": 2
+      },
+      {
+        "step": 264,
+        "event": "slip_warning",
+        "attempt": 2,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 277,
+        "event": "lost_grip",
+        "attempt": 2
+      },
+      {
+        "step": 289,
+        "event": "rescan",
+        "attempt": 2
+      },
+      {
+        "step": 291,
+        "event": "target_found",
+        "attempt": 2
+      },
+      {
+        "step": 358,
+        "event": "no_target",
+        "attempt": 2
+      }
+    ],
+    "P0-B0": [],
+    "P0-B1": [],
+    "P0-B2": [],
+    "P0-C0": [],
+    "P0-C1": [],
+    "P0-C2": [],
+    "P1-B0": [],
+    "P1-B1": [],
+    "P1-B2": [],
+    "P1-C0": [],
+    "P1-C1": [],
+    "P1-C2": [],
+    "P2-B0": [
+      {
+        "step": 50,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 59,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 38.51
+      },
+      {
+        "step": 72,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.27,
+        "touch_rise": 38.41
+      },
+      {
+        "step": 74,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 90,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 101,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 137,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "P2-B1": [],
+    "P2-B2": [
+      {
+        "step": 42,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 50,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 41.97
+      },
+      {
+        "step": 66,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 38.17,
+        "touch_rise": 37.18
+      },
+      {
+        "step": 74,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 77,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 88,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 89,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 142,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "P2-C0": [
+      {
+        "step": 46,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 52,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 66.82
+      },
+      {
+        "step": 64,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.37,
+        "touch_rise": 40.53
+      },
+      {
+        "step": 73,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 79,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 91,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 93,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 113,
+        "event": "retry_started",
+        "attempt": 2
+      },
+      {
+        "step": 113,
+        "event": "close_requested",
+        "attempt": 2,
+        "retry": true
+      },
+      {
+        "step": 118,
+        "event": "two_pads",
+        "attempt": 2,
+        "opening": 67.39
+      },
+      {
+        "step": 130,
+        "event": "verified",
+        "attempt": 2,
+        "rise": 36.63,
+        "touch_rise": 36.48
+      },
+      {
+        "step": 134,
+        "event": "slip_warning",
+        "attempt": 2,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 156,
+        "event": "lost_grip",
+        "attempt": 2
+      },
+      {
+        "step": 168,
+        "event": "rescan",
+        "attempt": 2
+      },
+      {
+        "step": 204,
+        "event": "no_target",
+        "attempt": 2
+      }
+    ],
+    "P2-C1": [
+      {
+        "step": 43,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 48,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 69.7
+      },
+      {
+        "step": 60,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.61,
+        "touch_rise": 42.2
+      },
+      {
+        "step": 74,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 85,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 98,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 99,
+        "event": "target_found",
+        "attempt": 1
+      }
+    ],
+    "P2-C2": [
+      {
+        "step": 54,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 58,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 74.42
+      },
+      {
+        "step": 70,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 36.7,
+        "touch_rise": 37.94
+      },
+      {
+        "step": 84,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 105,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 117,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 119,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 153,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 175,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 219,
+        "event": "retry_started",
+        "attempt": 2
+      },
+      {
+        "step": 219,
+        "event": "close_requested",
+        "attempt": 2,
+        "retry": true
+      },
+      {
+        "step": 223,
+        "event": "two_pads",
+        "attempt": 2,
+        "opening": 75.25
+      },
+      {
+        "step": 236,
+        "event": "verified",
+        "attempt": 2,
+        "rise": 37.51,
+        "touch_rise": 40.92
+      },
+      {
+        "step": 247,
+        "event": "slip_warning",
+        "attempt": 2,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 257,
+        "event": "lost_grip",
+        "attempt": 2
+      },
+      {
+        "step": 270,
+        "event": "rescan",
+        "attempt": 2
+      },
+      {
+        "step": 273,
+        "event": "target_found",
+        "attempt": 2
+      },
+      {
+        "step": 325,
+        "event": "target_found",
+        "attempt": 2
+      },
+      {
+        "step": 377,
+        "event": "target_found",
+        "attempt": 2
+      }
+    ],
+    "P3-B0": [
+      {
+        "step": 50,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 59,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 38.51
+      },
+      {
+        "step": 72,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.27,
+        "touch_rise": 38.41
+      },
+      {
+        "step": 74,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 90,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 101,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 137,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "P3-B1": [],
+    "P3-B2": [
+      {
+        "step": 42,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 50,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 41.97
+      },
+      {
+        "step": 66,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 38.17,
+        "touch_rise": 37.18
+      },
+      {
+        "step": 74,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 77,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 88,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 89,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 142,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "P3-C0": [
+      {
+        "step": 46,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 52,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 66.82
+      },
+      {
+        "step": 64,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.37,
+        "touch_rise": 40.53
+      },
+      {
+        "step": 73,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 79,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 91,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 93,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 113,
+        "event": "retry_started",
+        "attempt": 2
+      },
+      {
+        "step": 113,
+        "event": "close_requested",
+        "attempt": 2,
+        "retry": true
+      },
+      {
+        "step": 118,
+        "event": "two_pads",
+        "attempt": 2,
+        "opening": 67.39
+      },
+      {
+        "step": 130,
+        "event": "verified",
+        "attempt": 2,
+        "rise": 36.63,
+        "touch_rise": 36.48
+      },
+      {
+        "step": 134,
+        "event": "slip_warning",
+        "attempt": 2,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 156,
+        "event": "lost_grip",
+        "attempt": 2
+      },
+      {
+        "step": 168,
+        "event": "rescan",
+        "attempt": 2
+      },
+      {
+        "step": 204,
+        "event": "no_target",
+        "attempt": 2
+      }
+    ],
+    "P3-C1": [
+      {
+        "step": 43,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 48,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 69.7
+      },
+      {
+        "step": 60,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.61,
+        "touch_rise": 42.2
+      },
+      {
+        "step": 74,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 85,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 98,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 99,
+        "event": "target_found",
+        "attempt": 1
+      }
+    ],
+    "P3-C2": [
+      {
+        "step": 54,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 58,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 74.42
+      },
+      {
+        "step": 70,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 36.7,
+        "touch_rise": 37.94
+      },
+      {
+        "step": 84,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 105,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 117,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 119,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 153,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 175,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 219,
+        "event": "retry_started",
+        "attempt": 2
+      },
+      {
+        "step": 219,
+        "event": "close_requested",
+        "attempt": 2,
+        "retry": true
+      },
+      {
+        "step": 223,
+        "event": "two_pads",
+        "attempt": 2,
+        "opening": 75.25
+      },
+      {
+        "step": 236,
+        "event": "verified",
+        "attempt": 2,
+        "rise": 37.51,
+        "touch_rise": 40.92
+      },
+      {
+        "step": 247,
+        "event": "slip_warning",
+        "attempt": 2,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 257,
+        "event": "lost_grip",
+        "attempt": 2
+      },
+      {
+        "step": 270,
+        "event": "rescan",
+        "attempt": 2
+      },
+      {
+        "step": 273,
+        "event": "target_found",
+        "attempt": 2
+      },
+      {
+        "step": 325,
+        "event": "target_found",
+        "attempt": 2
+      },
+      {
+        "step": 377,
+        "event": "target_found",
+        "attempt": 2
+      }
+    ],
+    "N0-B0": [],
+    "N0-B1": [],
+    "N0-B2": [],
+    "N0-C0": [],
+    "N0-C1": [],
+    "N0-C2": [],
+    "N1-B0": [],
+    "N1-B1": [],
+    "N1-B2": [],
+    "N1-C0": [],
+    "N1-C1": [],
+    "N1-C2": [],
+    "N2-B0": [
+      {
+        "step": 181,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 190,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 38.54
+      },
+      {
+        "step": 202,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.05,
+        "touch_rise": 34.57
+      },
+      {
+        "step": 209,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 215,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 225,
+        "event": "rescan",
+        "attempt": 1
+      }
+    ],
+    "N2-B1": [
+      {
+        "step": 386,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 396,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 30.45
+      }
+    ],
+    "N2-B2": [
+      {
+        "step": 68,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 76,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 42.06
+      },
+      {
+        "step": 89,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.48,
+        "touch_rise": 36.58
+      },
+      {
+        "step": 95,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 98,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 109,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 111,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 164,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "N2-C0": [
+      {
+        "step": 103,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 108,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 67.44
+      },
+      {
+        "step": 119,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 36.38,
+        "touch_rise": 38.07
+      },
+      {
+        "step": 126,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 131,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 142,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 178,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "N2-C1": [],
+    "N2-C2": [
+      {
+        "step": 123,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 127,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 75.43
+      },
+      {
+        "step": 139,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 36.75,
+        "touch_rise": 39.39
+      },
+      {
+        "step": 154,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 170,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 181,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 183,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 237,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 252,
+        "event": "retry_started",
+        "attempt": 2
+      },
+      {
+        "step": 252,
+        "event": "close_requested",
+        "attempt": 2,
+        "retry": true
+      },
+      {
+        "step": 268,
+        "event": "no_pinch",
+        "attempt": 2
+      },
+      {
+        "step": 287,
+        "event": "rescan",
+        "attempt": 2
+      },
+      {
+        "step": 323,
+        "event": "no_target",
+        "attempt": 2
+      }
+    ],
+    "N3-B0": [
+      {
+        "step": 187,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 196,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 38.53
+      },
+      {
+        "step": 209,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.42,
+        "touch_rise": 34.86
+      },
+      {
+        "step": 219,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 225,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 235,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 271,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "N3-B1": [
+      {
+        "step": 130,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 141,
+        "event": "no_pinch",
+        "attempt": 1
+      },
+      {
+        "step": 160,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 196,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "N3-B2": [
+      {
+        "step": 68,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 76,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 42.06
+      },
+      {
+        "step": 89,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.48,
+        "touch_rise": 36.58
+      },
+      {
+        "step": 95,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 98,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 109,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 111,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 164,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "N3-C0": [
+      {
+        "step": 103,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 108,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 67.44
+      },
+      {
+        "step": 119,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 36.38,
+        "touch_rise": 38.07
+      },
+      {
+        "step": 126,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 131,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 142,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 178,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "N3-C1": [
+      {
+        "step": 136,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 141,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 70.05
+      },
+      {
+        "step": 154,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.84,
+        "touch_rise": 39.52
+      },
+      {
+        "step": 161,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "contact",
+        "during": "hold"
+      },
+      {
+        "step": 165,
+        "event": "signal_clear",
+        "attempt": 1
+      },
+      {
+        "step": 175,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "contact",
+        "during": "hold"
+      },
+      {
+        "step": 179,
+        "event": "signal_clear",
+        "attempt": 1
+      },
+      {
+        "step": 191,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 198,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 210,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 211,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 232,
+        "event": "retry_started",
+        "attempt": 2
+      },
+      {
+        "step": 232,
+        "event": "close_requested",
+        "attempt": 2,
+        "retry": true
+      },
+      {
+        "step": 237,
+        "event": "two_pads",
+        "attempt": 2,
+        "opening": 70.93
+      },
+      {
+        "step": 252,
+        "event": "verified",
+        "attempt": 2,
+        "rise": 39.58,
+        "touch_rise": 42.54
+      },
+      {
+        "step": 262,
+        "event": "slip_warning",
+        "attempt": 2,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 269,
+        "event": "lost_grip",
+        "attempt": 2
+      },
+      {
+        "step": 283,
+        "event": "rescan",
+        "attempt": 2
+      },
+      {
+        "step": 319,
+        "event": "no_target",
+        "attempt": 2
+      }
+    ],
+    "N3-C2": [
+      {
+        "step": 121,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 125,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 75.61
+      },
+      {
+        "step": 139,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.31,
+        "touch_rise": 36.2
+      },
+      {
+        "step": 158,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 167,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 178,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 179,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 201,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 229,
+        "event": "retry_started",
+        "attempt": 2
+      },
+      {
+        "step": 229,
+        "event": "close_requested",
+        "attempt": 2,
+        "retry": true
+      },
+      {
+        "step": 233,
+        "event": "two_pads",
+        "attempt": 2,
+        "opening": 75.35
+      },
+      {
+        "step": 245,
+        "event": "verified",
+        "attempt": 2,
+        "rise": 36.54,
+        "touch_rise": 38.56
+      },
+      {
+        "step": 266,
+        "event": "slip_warning",
+        "attempt": 2,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 304,
+        "event": "lost_grip",
+        "attempt": 2
+      },
+      {
+        "step": 317,
+        "event": "rescan",
+        "attempt": 2
+      },
+      {
+        "step": 353,
+        "event": "no_target",
+        "attempt": 2
+      }
+    ],
+    "X0-B0": [],
+    "X0-B1": [],
+    "X0-B2": [],
+    "X0-C0": [],
+    "X0-C1": [],
+    "X0-C2": [],
+    "X1-B0": [],
+    "X1-B1": [],
+    "X1-B2": [],
+    "X1-C0": [],
+    "X1-C1": [],
+    "X1-C2": [],
+    "X2-B0": [
+      {
+        "step": 210,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 219,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 38.51
+      },
+      {
+        "step": 232,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.2,
+        "touch_rise": 34.68
+      },
+      {
+        "step": 246,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 256,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 267,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 303,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "X2-B1": [
+      {
+        "step": 215,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 225,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 30.74
+      },
+      {
+        "step": 240,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.63,
+        "touch_rise": 35.42
+      },
+      {
+        "step": 242,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "contact",
+        "during": "hold"
+      },
+      {
+        "step": 249,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 261,
+        "event": "rescan",
+        "attempt": 1
+      }
+    ],
+    "X2-B2": [
+      {
+        "step": 65,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 73,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 40.8
+      },
+      {
+        "step": 86,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.5,
+        "touch_rise": 37.08
+      },
+      {
+        "step": 90,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 93,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 104,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 105,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 158,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "X2-C0": [],
+    "X2-C1": [
+      {
+        "step": 214,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 219,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 70.06
+      },
+      {
+        "step": 231,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.46,
+        "touch_rise": 39.16
+      },
+      {
+        "step": 255,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 282,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 295,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 297,
+        "event": "target_found",
+        "attempt": 1
+      }
+    ],
+    "X2-C2": [
+      {
+        "step": 215,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 219,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 75.65
+      },
+      {
+        "step": 232,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.27,
+        "touch_rise": 39.9
+      },
+      {
+        "step": 258,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 272,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 283,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 285,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 321,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 345,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 373,
+        "event": "target_found",
+        "attempt": 1
+      }
+    ],
+    "X3-B0": [
+      {
+        "step": 189,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 198,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 38.53
+      },
+      {
+        "step": 211,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.36,
+        "touch_rise": 33.87
+      },
+      {
+        "step": 216,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 223,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 233,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 269,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "X3-B1": [],
+    "X3-B2": [
+      {
+        "step": 65,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 73,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 40.91
+      },
+      {
+        "step": 86,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.5,
+        "touch_rise": 37.17
+      },
+      {
+        "step": 89,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "contact",
+        "during": "hold"
+      },
+      {
+        "step": 91,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 102,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 103,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 156,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "X3-C0": [
+      {
+        "step": 107,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 112,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 67.71
+      },
+      {
+        "step": 124,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 36.82,
+        "touch_rise": 39.73
+      },
+      {
+        "step": 131,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "patch",
+        "during": "hold"
+      },
+      {
+        "step": 150,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 161,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 197,
+        "event": "no_target",
+        "attempt": 1
+      }
+    ],
+    "X3-C1": [
+      {
+        "step": 190,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 195,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 69.67
+      },
+      {
+        "step": 207,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 37.4,
+        "touch_rise": 40.1
+      },
+      {
+        "step": 219,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 242,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 255,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 257,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 357,
+        "event": "target_found",
+        "attempt": 1
+      },
+      {
+        "step": 387,
+        "event": "target_found",
+        "attempt": 1
+      }
+    ],
+    "X3-C2": [
+      {
+        "step": 119,
+        "event": "close_requested",
+        "attempt": 1,
+        "retry": false
+      },
+      {
+        "step": 123,
+        "event": "two_pads",
+        "attempt": 1,
+        "opening": 74.99
+      },
+      {
+        "step": 135,
+        "event": "verified",
+        "attempt": 1,
+        "rise": 36.76,
+        "touch_rise": 39.22
+      },
+      {
+        "step": 141,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "contact",
+        "during": "hold"
+      },
+      {
+        "step": 145,
+        "event": "signal_clear",
+        "attempt": 1
+      },
+      {
+        "step": 149,
+        "event": "slip_warning",
+        "attempt": 1,
+        "cause": "width",
+        "during": "hold"
+      },
+      {
+        "step": 287,
+        "event": "lost_grip",
+        "attempt": 1
+      },
+      {
+        "step": 299,
+        "event": "rescan",
+        "attempt": 1
+      },
+      {
+        "step": 301,
+        "event": "target_found",
+        "attempt": 1
+      }
+    ]
+  },
+  "event_counts": {
+    "close_requested": 47,
+    "two_pads": 44,
+    "probe_failed": 2,
+    "rescan": 44,
+    "target_found": 42,
+    "retry_started": 10,
+    "no_pinch": 3,
+    "retry_limit": 1,
+    "verified": 41,
+    "hold_passed": 1,
+    "speed_stage": 3,
+    "place_requested": 1,
+    "release": 1,
+    "slip_warning": 44,
+    "lost_grip": 40,
+    "no_target": 24,
+    "signal_clear": 4
+  },
+  "conditions": [
+    "Original timing",
+    "Timing fix",
+    "Tracker + hold",
+    "Tracker + hold + Astra",
+    "Direct Astra + hold"
+  ]
+}

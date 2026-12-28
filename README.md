@@ -4,6 +4,34 @@ Run and compare robot controllers on virtual tabletop tasks. This repository con
 
 [Moving tabletop experiment](cafe/moving/README.md) · [Public data and videos](https://huggingface.co/kakusanjain/robot-manipulation-bench) · [Learning guide](https://github.com/kaku-san/robot-manipulation-bench-guide)
 
+## Phase 2 · Does the object slip before the hand moves?
+
+Of the **42 trials with the updated controller**, 34 passed the short test lift, 1 passed the two-second stationary hold and 1 reached the top movement limit. The primary 12-second score was **0/42 in both phases**. By 20 seconds clean transfers fell from **1/42 to 0/42**. The same 36 timing controls ran again, bringing the total to 78 paired starts.
+
+In 33 trials the robot lost a verified grip while trying to hold still. A slower carry cannot fix a grip that fails before travel starts.
+
+[Download the side-by-side viewer](https://github.com/kaku-san/robot-manipulation-bench-guide/raw/main/hold.html) · [Field guide](https://github.com/kaku-san/robot-manipulation-bench-guide/blob/main/lessons/hold.md) · [Scoreboard CSV](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/hold/results/scoreboard.csv) · [Phase 1](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/grip/README.md)
+
+Open the downloaded HTML in a browser. Choose an object and a setup, then select any warning or speed change. The chart shows measured hand speed, tilt or object height. Expand **See all five configurations** for both phases on a shared timeline. The two films use a shared clock. Open Astra’s input panel to see which instructions and waypoints actually arrived.
+
+**Five synchronized views** · [π0.5‑LIBERO](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/hold/results/P.mp4) · [Versal‑9B](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/hold/results/N.mp4) · [Versal‑16B](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/hold/results/X.mp4)
+
+![A lifted blue bottle, the hand opening near the edge and the bottle tipped over](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/hold/results/story.jpg)
+
+Direct Astra, tall blue bottle. Watch from 8.5 seconds through 15.5 seconds. The hold succeeded. The release failed.
+
+| Setup | Runs | Level ¼ s | Level 1 s | Hold passed | Top limit | Clean 12 s | Clean 20 s | Beads lost ↓ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Original timing | 18 | 0 → 0 | 0 → 0 | — | — | 0 → 0 | 0 → 0 | 122 → 146 |
+| Revised timing | 18 | 0 → 0 | 0 → 0 | — | — | 0 → 0 | 0 → 0 | 125 → 143 |
+| VLA + tracker | 18 | 12 → 14 | 3 → 5 | 0 | 0 | 0 → 0 | 0 → 0 | 85 → 100 |
+| VLA + tracker + Astra | 18 | 16 → 15 | 7 → 4 | 0 | 0 | 0 → 0 | 0 → 0 | 154 → 129 |
+| Direct Astra + tracker | 6 | 6 → 5 | 2 → 2 | 1 | 1 | 0 → 0 | 1 → 0 | 17 → 55 |
+
+Arrows read **Phase 1 → Phase 2**. Hold passed and Top limit are Phase 2 counts. Dashes mark controls without these checks. Level and bead totals use the 20-second window. Losing fewer beads can also mean the hand never reached the cup.
+
+The four VLA rows each pool six starts per model. Direct Astra has six shared trials. We counted it once. [Open the full comparison](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/hold/README.md) · [See the 42 hold tests](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/hold/results/retention.csv) · [Inspect the warnings](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/hold/results/warnings.csv)
+
 ## Phase 1 · Can the hand recover after a missed grip?
 
 We built a grip check and an automatic retry on top of the earlier depth tracker. The motion models kept their released weights.

@@ -1,0 +1,1200 @@
+{
+  "A-B0": [
+    {
+      "key": "27d46b31f8bd2206c759",
+      "received_s": 3.8182,
+      "seen": 32,
+      "used": 77,
+      "command": [
+        [
+          13,
+          -113.0,
+          -230.0,
+          155.0,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          11,
+          -113.0,
+          -230.0,
+          65.0,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          8,
+          -113.0,
+          -230.0,
+          65.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          42,
+          -113.0,
+          -230.0,
+          165.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          56,
+          240.0,
+          0.0,
+          165.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          11,
+          240.0,
+          0.0,
+          75.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          240.0,
+          0.0,
+          75.0,
+          0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    },
+    {
+      "key": "633b77d2d5fecdb506cf",
+      "received_s": 11.4572,
+      "seen": 216,
+      "used": 230,
+      "command": [
+        [
+          13,
+          -150.0,
+          -230.0,
+          150.0,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          11,
+          -150.0,
+          -230.0,
+          60.0,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          8,
+          -150.0,
+          -230.0,
+          60.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          42,
+          -150.0,
+          -230.0,
+          136.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          56,
+          -80.0,
+          185.0,
+          136.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          11,
+          -80.0,
+          185.0,
+          70.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          -80.0,
+          185.0,
+          70.0,
+          0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-B1": [
+    {
+      "key": "73ff54afa7c23f5ecbfc",
+      "received_s": 4.558,
+      "seen": 72,
+      "used": 92,
+      "command": [
+        [
+          10,
+          34.0,
+          -135.0,
+          202.0,
+          90.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          34.0,
+          -135.0,
+          112.0,
+          90.0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          10,
+          34.0,
+          -135.0,
+          112.0,
+          90.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          42,
+          34.0,
+          -135.0,
+          182.0,
+          90.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          52,
+          -55.0,
+          165.0,
+          182.0,
+          90.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          13,
+          -55.0,
+          165.0,
+          122.0,
+          90.0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          -55.0,
+          165.0,
+          122.0,
+          90.0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-B2": [
+    {
+      "key": "9db2b9543508cbd63803",
+      "received_s": 3.8844,
+      "seen": 32,
+      "used": 78,
+      "command": [
+        [
+          8,
+          -60.0,
+          -105.0,
+          205.0,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          10,
+          -60.0,
+          -105.0,
+          115.0,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          10,
+          -60.0,
+          -105.0,
+          115.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          44,
+          -60.0,
+          -105.0,
+          210.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          80,
+          -55.0,
+          150.0,
+          210.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          16,
+          -55.0,
+          150.0,
+          125.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          -55.0,
+          150.0,
+          125.0,
+          0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-C0": [
+    {
+      "key": "9d38f69785d75fda8526",
+      "received_s": 3.475,
+      "seen": 40,
+      "used": 70,
+      "command": [
+        [
+          11,
+          55.0,
+          -224.0,
+          138.0,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          8,
+          55.0,
+          -224.0,
+          48.0,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          10,
+          55.0,
+          -224.0,
+          48.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          45,
+          55.0,
+          -224.0,
+          118.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          90,
+          40.0,
+          140.0,
+          118.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          15,
+          40.0,
+          140.0,
+          58.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          40.0,
+          140.0,
+          58.0,
+          0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-C1": [
+    {
+      "key": "356def68b95b3b5c0fb5",
+      "received_s": 3.6186,
+      "seen": 0,
+      "used": 73,
+      "command": [
+        [
+          13,
+          -127.0,
+          -148.0,
+          137.0,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          15,
+          -127.0,
+          -148.0,
+          47.0,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          9,
+          -127.0,
+          -148.0,
+          47.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          49,
+          -127.0,
+          -148.0,
+          105.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          85,
+          -110.0,
+          135.0,
+          105.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          15,
+          -110.0,
+          135.0,
+          57.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          -110.0,
+          135.0,
+          57.0,
+          0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-C2": [
+    {
+      "key": "0138cb7613caa22a8850",
+      "received_s": 4.0028,
+      "seen": 0,
+      "used": 80,
+      "command": [
+        [
+          25,
+          25.0,
+          -263.0,
+          135.0,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          16,
+          25.0,
+          -263.0,
+          45.0,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          8,
+          25.0,
+          -263.0,
+          45.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          44,
+          25.0,
+          -263.0,
+          100.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          93,
+          30.0,
+          145.0,
+          100.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          14,
+          30.0,
+          145.0,
+          55.0,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          30.0,
+          145.0,
+          55.0,
+          0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "P0-B0": [],
+  "P0-B1": [],
+  "P0-B2": [],
+  "P0-C0": [],
+  "P0-C1": [],
+  "P0-C2": [],
+  "P1-B0": [],
+  "P1-B1": [],
+  "P1-B2": [],
+  "P1-C0": [],
+  "P1-C1": [],
+  "P1-C2": [],
+  "P2-B0": [],
+  "P2-B1": [],
+  "P2-B2": [],
+  "P2-C0": [],
+  "P2-C1": [],
+  "P2-C2": [],
+  "P3-B0": [
+    {
+      "key": "c3aa538d06b0fdccc706",
+      "received_s": 7.6862,
+      "seen": 0,
+      "used": 154,
+      "command": {
+        "instruction": "Track the moving vessel, grasp its body firmly, lift upright and carry smoothly to the blue table. Set down upright and release.",
+        "grip": "CLOSE",
+        "pace": 0.85
+      }
+    }
+  ],
+  "P3-B1": [
+    {
+      "key": "1f7776e9b1a54ac045a3",
+      "received_s": 4.1808,
+      "seen": 8,
+      "used": 84,
+      "command": {
+        "instruction": "Track the moving vessel, grasp its body firmly, lift upright and carry smoothly to the blue table. Set down upright and release.",
+        "grip": "CLOSE",
+        "pace": 0.85
+      }
+    },
+    {
+      "key": "1114f8380d2026ea14e2",
+      "received_s": 7.6516,
+      "seen": 104,
+      "used": 154,
+      "command": {
+        "instruction": "Track the moving vessel, grasp its body firmly, lift upright and carry smoothly to the blue table. Set down upright and release.",
+        "grip": "CLOSE",
+        "pace": 0.65
+      }
+    },
+    {
+      "key": "0cf23cc472fbc2183946",
+      "received_s": 11.2828,
+      "seen": 168,
+      "used": 226,
+      "command": {
+        "instruction": "Reach back to the capped bottle. Pick up the bottle and place it on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    }
+  ],
+  "P3-B2": [
+    {
+      "key": "252f1cea1f2bbf54fea6",
+      "received_s": 4.6285,
+      "seen": 48,
+      "used": 93,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.75
+      }
+    },
+    {
+      "key": "d8b1bf4d1357eadcc22a",
+      "received_s": 8.1347,
+      "seen": 120,
+      "used": 163,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.45
+      }
+    }
+  ],
+  "P3-C0": [
+    {
+      "key": "bdf57828053df84660d4",
+      "received_s": 2.9834,
+      "seen": 24,
+      "used": 60,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.55
+      }
+    },
+    {
+      "key": "1d962cce5468a61b474d",
+      "received_s": 8.2404,
+      "seen": 136,
+      "used": 165,
+      "command": {
+        "instruction": "Carry the held object upright to the blue table on the right and gently lower it onto the table.",
+        "grip": "LATCH",
+        "pace": 0.9
+      }
+    },
+    {
+      "key": "e9073ac109fb1dffae6f",
+      "received_s": 12.1439,
+      "seen": 160,
+      "used": 243,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.35
+      }
+    }
+  ],
+  "P3-C1": [
+    {
+      "key": "4a217aee0b8b88d6b48c",
+      "received_s": 4.1439,
+      "seen": 8,
+      "used": 83,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.55
+      }
+    },
+    {
+      "key": "4dbfde27ed59b6df70dd",
+      "received_s": 10.1816,
+      "seen": 80,
+      "used": 204,
+      "command": {
+        "instruction": "Carry the held object upright to the blue table on the right and gently lower it onto the table.",
+        "grip": "LATCH",
+        "pace": 0.32
+      }
+    },
+    {
+      "key": "a08b35c63faa7ea9a9a2",
+      "received_s": 13.0249,
+      "seen": 128,
+      "used": 261,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.45
+      }
+    }
+  ],
+  "P3-C2": [
+    {
+      "key": "c77b8a5523efc605595d",
+      "received_s": 5.8459,
+      "seen": 72,
+      "used": 117,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.6
+      }
+    },
+    {
+      "key": "ec0e47a6b569f070731b",
+      "received_s": 9.0354,
+      "seen": 136,
+      "used": 181,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.28
+      }
+    },
+    {
+      "key": "707379bcc0d44f759e85",
+      "received_s": 13.9055,
+      "seen": 200,
+      "used": 279,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.8
+      }
+    },
+    {
+      "key": "461963a0296364b6a763",
+      "received_s": 19.1645,
+      "seen": 344,
+      "used": 384,
+      "command": {
+        "instruction": "Carry the held object upright to the blue table on the right and gently lower it onto the table.",
+        "grip": "LATCH",
+        "pace": 0.5
+      }
+    }
+  ],
+  "N0-B0": [],
+  "N0-B1": [],
+  "N0-B2": [],
+  "N0-C0": [],
+  "N0-C1": [],
+  "N0-C2": [],
+  "N1-B0": [],
+  "N1-B1": [],
+  "N1-B2": [],
+  "N1-C0": [],
+  "N1-C1": [],
+  "N1-C2": [],
+  "N2-B0": [],
+  "N2-B1": [],
+  "N2-B2": [],
+  "N2-C0": [],
+  "N2-C1": [],
+  "N2-C2": [],
+  "N3-B0": [
+    {
+      "key": "37342fd4efb3396cadf7",
+      "received_s": 8.0276,
+      "seen": 0,
+      "used": 161,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.7
+      }
+    },
+    {
+      "key": "e544a6c773748daa89bc",
+      "received_s": 11.0959,
+      "seen": 168,
+      "used": 222,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    },
+    {
+      "key": "d4b6aafdf32b727e28b8",
+      "received_s": 14.4175,
+      "seen": 248,
+      "used": 289,
+      "command": {
+        "instruction": "Carry the held object upright to the blue table on the right and gently lower it onto the table.",
+        "grip": "LATCH",
+        "pace": 0.7
+      }
+    },
+    {
+      "key": "88e12ac0f12be60093ea",
+      "received_s": 16.1483,
+      "seen": 280,
+      "used": 323,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.75
+      }
+    }
+  ],
+  "N3-B1": [
+    {
+      "key": "bee17d663944b57c5396",
+      "received_s": 3.2522,
+      "seen": 0,
+      "used": 66,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.55
+      }
+    },
+    {
+      "key": "785dde09cadf3b5ff3c4",
+      "received_s": 7.3189,
+      "seen": 104,
+      "used": 147,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    },
+    {
+      "key": "4ec304e321ff91cc4f57",
+      "received_s": 14.2431,
+      "seen": 240,
+      "used": 285,
+      "command": {
+        "instruction": "Gently grasp the tall bottle near its neck, lift straight up and place upright on the blue table to the right.",
+        "grip": "CLOSE",
+        "pace": 0.4
+      }
+    }
+  ],
+  "N3-B2": [
+    {
+      "key": "3d4d05cb3085230a83c9",
+      "received_s": 3.8667,
+      "seen": 32,
+      "used": 78,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    },
+    {
+      "key": "c88028431f19751e972e",
+      "received_s": 11.4547,
+      "seen": 176,
+      "used": 230,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.55
+      }
+    }
+  ],
+  "N3-C0": [
+    {
+      "key": "4360a67741a9e6136e3d",
+      "received_s": 4.8714,
+      "seen": 40,
+      "used": 98,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.95
+      }
+    },
+    {
+      "key": "b6c9ec0251bd9ac8e109",
+      "received_s": 11.6096,
+      "seen": 176,
+      "used": 233,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.45
+      }
+    }
+  ],
+  "N3-C1": [
+    {
+      "key": "ad17243821fdcc57c232",
+      "received_s": 6.2109,
+      "seen": 88,
+      "used": 125,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    },
+    {
+      "key": "07d901bb4574e0ff023c",
+      "received_s": 13.1357,
+      "seen": 224,
+      "used": 263,
+      "command": {
+        "instruction": "Carry the held object upright to the blue table on the right and gently lower it onto the table.",
+        "grip": "LATCH",
+        "pace": 0.6
+      }
+    },
+    {
+      "key": "51d9102602f15da3aff2",
+      "received_s": 15.228,
+      "seen": 272,
+      "used": 305,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.6
+      }
+    }
+  ],
+  "N3-C2": [
+    {
+      "key": "828c544599b0fef9aeb1",
+      "received_s": 5.4453,
+      "seen": 64,
+      "used": 109,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    },
+    {
+      "key": "6c0486988ba886b633a5",
+      "received_s": 12.3287,
+      "seen": 208,
+      "used": 247,
+      "command": {
+        "instruction": "Carry the held object upright to the blue table on the right and gently lower it onto the table.",
+        "grip": "LATCH",
+        "pace": 0.5
+      }
+    },
+    {
+      "key": "e3d49683df95e6e04892",
+      "received_s": 14.1588,
+      "seen": 232,
+      "used": 284,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.6
+      }
+    }
+  ],
+  "X0-B0": [],
+  "X0-B1": [],
+  "X0-B2": [],
+  "X0-C0": [],
+  "X0-C1": [],
+  "X0-C2": [],
+  "X1-B0": [],
+  "X1-B1": [],
+  "X1-B2": [],
+  "X1-C0": [],
+  "X1-C1": [],
+  "X1-C2": [],
+  "X2-B0": [],
+  "X2-B1": [],
+  "X2-B2": [],
+  "X2-C0": [],
+  "X2-C1": [],
+  "X2-C2": [],
+  "X3-B0": [
+    {
+      "key": "013ece054288c5f003a7",
+      "received_s": 9.2131,
+      "seen": 0,
+      "used": 185,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    },
+    {
+      "key": "5c9404160a550413fba3",
+      "received_s": 13.9286,
+      "seen": 200,
+      "used": 279,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.7
+      }
+    }
+  ],
+  "X3-B1": [
+    {
+      "key": "08df0380815093eaa1b0",
+      "received_s": 2.6721,
+      "seen": 16,
+      "used": 54,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.45
+      }
+    },
+    {
+      "key": "403ccf511b42b01f7536",
+      "received_s": 9.1553,
+      "seen": 136,
+      "used": 184,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.3
+      }
+    },
+    {
+      "key": "ced17745235d96ed00f4",
+      "received_s": 15.0227,
+      "seen": 272,
+      "used": 301,
+      "command": {
+        "instruction": "Reach toward the tall capped bottle and grasp it from above. Lift the bottle and place on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    }
+  ],
+  "X3-B2": [
+    {
+      "key": "ccb6a0126da00ba45c93",
+      "received_s": 3.3083,
+      "seen": 24,
+      "used": 67,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.65
+      }
+    },
+    {
+      "key": "d377dfabec063101d28a",
+      "received_s": 7.7369,
+      "seen": 112,
+      "used": 155,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 0.4
+      }
+    }
+  ],
+  "X3-C0": [
+    {
+      "key": "be262b845aa5c5d8c069",
+      "received_s": 2.6593,
+      "seen": 16,
+      "used": 54,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.8
+      }
+    },
+    {
+      "key": "06a703e7784697260811",
+      "received_s": 9.587,
+      "seen": 144,
+      "used": 192,
+      "command": {
+        "instruction": "Carry the held object upright to the blue table on the right and gently lower it onto the table.",
+        "grip": "LATCH",
+        "pace": 0.5
+      }
+    },
+    {
+      "key": "05d6facb9693ff1acc15",
+      "received_s": 12.9726,
+      "seen": 216,
+      "used": 260,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.6
+      }
+    }
+  ],
+  "X3-C1": [
+    {
+      "key": "4dc6715e7bb5ada52019",
+      "received_s": 3.3632,
+      "seen": 24,
+      "used": 68,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    },
+    {
+      "key": "b397ce3b0161422da461",
+      "received_s": 10.2207,
+      "seen": 152,
+      "used": 184,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.6
+      }
+    },
+    {
+      "key": "4749ad9cb55fed22ec1c",
+      "received_s": 17.6962,
+      "seen": 320,
+      "used": 354,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.9
+      }
+    }
+  ],
+  "X3-C2": [
+    {
+      "key": "ca1102f3e50f21a32afa",
+      "received_s": 2.8789,
+      "seen": 16,
+      "used": 58,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    },
+    {
+      "key": "3831713f44483de33a8b",
+      "received_s": 11.4388,
+      "seen": 184,
+      "used": 229,
+      "command": {
+        "instruction": "Carry the held object upright to the blue table on the right and gently lower it onto the table.",
+        "grip": "LATCH",
+        "pace": 0.45
+      }
+    },
+    {
+      "key": "2d8d7fe8c6121ba7dad0",
+      "received_s": 16.4687,
+      "seen": 288,
+      "used": 330,
+      "command": {
+        "instruction": "Carry the held object upright to the blue table on the right and gently lower it onto the table.",
+        "grip": "LATCH",
+        "pace": 1
+      }
+    },
+    {
+      "key": "e831565d0016ef62c4b3",
+      "received_s": 18.3479,
+      "seen": 328,
+      "used": 367,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.7
+      }
+    }
+  ]
+}
