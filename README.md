@@ -1,4 +1,10 @@
-# Versal simulation lab
+# Robot manipulation benchmark
+
+Run and compare robot controllers on virtual tabletop tasks. This repository contains the original bowl experiments and the moving café benchmark for GPT‑6.3 Astra, π0.5‑LIBERO, Versal and two specialized routines.
+
+[Moving tabletop experiment](cafe/moving/README.md) · [Public data and videos](https://huggingface.co/kakusanjain/robot-manipulation-bench) · [Learning guide](https://github.com/kaku-san/robot-manipulation-bench-guide)
+
+## Earlier bowl experiments
 
 **[Why did Versal take over 100 steps to close?](benchmark/APPROACH.md)** · [Compare the three hand paths](results/approach/height.png). At step 40 the latest Versal gripper was still about 32 cm above the bowl center. We tested what happened when it closed earlier.
 

@@ -1,0 +1,46 @@
+{
+  "model": "LatentVerseTech/versal16b",
+  "revision": "9e9dfdaaa3db08f17129a3e9cc352ba6981c9c10",
+  "files": {
+    "ae.safetensors": [
+      335304388,
+      "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38"
+    ],
+    "model-00001-of-00009.safetensors": [
+      4178301752,
+      "54507858b0e9f241ba2e6a02c046d66b6ae1cef19628052a5ea18349cf89785e"
+    ],
+    "model-00002-of-00009.safetensors": [
+      4250319360,
+      "9df34ac60de3590d706fe81370cab99c9dbce9fe5b3aa89c0d675b5a6028b358"
+    ],
+    "model-00003-of-00009.safetensors": [
+      4279647256,
+      "40487e72742b13b83e1d2d81f2c9f1529ef4bf5d24a724fece749d1a6c2af2e8"
+    ],
+    "model-00004-of-00009.safetensors": [
+      4276009640,
+      "382b10dd4cb93e38c6b2e88c0e67d0da155140bb376a3a574988bad08c48f20b"
+    ],
+    "model-00005-of-00009.safetensors": [
+      4279647208,
+      "482c0d3066e1a5a6c4446fa41ef11ee6360bc5d01f10158bd844fc881ad35412"
+    ],
+    "model-00006-of-00009.safetensors": [
+      4276009640,
+      "5de578be10cdadcddf03deb7d88000eea0e236dd3a94547f01ca50a904de1536"
+    ],
+    "model-00007-of-00009.safetensors": [
+      4279647200,
+      "b1790852d5186427b1708b5a9ead5892198adc4ab19d6b9d3e132707af507f32"
+    ],
+    "model-00008-of-00009.safetensors": [
+      4276009464,
+      "727b2c84f0a178d4a6cb068f4452d17f62b2b74eb4f8d7053a6fafd80855c752"
+    ],
+    "model-00009-of-00009.safetensors": [
+      3321124476,
+      "91f85f9a5504da7fffff635689a402fdcec79836b5c0f8e7cd498f3f5f4504bf"
+    ]
+  }
+}

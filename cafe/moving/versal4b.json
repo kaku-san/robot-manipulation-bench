@@ -1,0 +1,18 @@
+{
+  "model": "LatentVerseTech/versal4b",
+  "revision": "6416545fcd93e8f1521ac8f63e90aee86e26e3d1",
+  "files": {
+    "model-00001-of-00003.safetensors": [
+      4260913488,
+      "8dc9671e95e6d2593627e85f7a07e4887bcbf7f49caf4e61fdcefdcd93e77dde"
+    ],
+    "model-00002-of-00003.safetensors": [
+      4277795832,
+      "1a46d28b86776b6af8ed0463c9da911f15edddf57a3b0f633e336a7aeee08c6a"
+    ],
+    "model-00003-of-00003.safetensors": [
+      2802154252,
+      "3e2adf6e39d9f6e2ab0586751e29130368bd033182817396062b8091a36a1cf7"
+    ]
+  }
+}

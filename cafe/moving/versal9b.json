@@ -1,0 +1,10 @@
+{
+  "model": "LatentVerseTech/versal9b",
+  "revision": "ddce17e3543c4ed3877619afc312e7bdc8b34474",
+  "files": {
+    "model.safetensors": [
+      38095276920,
+      "3d50e95df4010e2c9b187ec509a17c74e4ba71726204ae38ed6e257285e2a570"
+    ]
+  }
+}

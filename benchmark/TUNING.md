@@ -92,4 +92,4 @@ Keep `runs/versal/trained/adapter.safetensors` alongside the local lab. To recre
   --trials 0 1 2 --label tuned-check
 ```
 
-This command runs live inference. A paid host bills for that time. The [training source](https://github.com/kaku-san/versal-sim-lab/tree/121d6e517c5d226c88df2df3e26d7dd23daa3e9a/benchmark) pins the single-GPU job configuration. See [LatentVerse's terms](https://github.com/LatentVerseTech/Versal/blob/44f5aa877339f0c2ee2d52819af3cdaae50f8e04/LICENSE) for the upstream release.
+This command runs live inference. A paid host bills for that time. The [training source](https://github.com/kaku-san/robot-manipulation-bench/tree/121d6e517c5d226c88df2df3e26d7dd23daa3e9a/benchmark) pins the single-GPU job configuration. See [LatentVerse's terms](https://github.com/LatentVerseTech/Versal/blob/44f5aa877339f0c2ee2d52819af3cdaae50f8e04/LICENSE) for the upstream release.

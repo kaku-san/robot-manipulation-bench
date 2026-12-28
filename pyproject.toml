@@ -1,7 +1,7 @@
 [project]
-name = "versal-sim-lab"
+name = "robot-manipulation-bench"
 version = "0.1.0"
-description = "Mac desk simulation and a local protocol check for LatentVerse VersalScope"
+description = "MuJoCo robot manipulation benchmarks for Astra, π0.5, Versal and specialized controllers"
 requires-python = ">=3.11,<3.14"
 dependencies = [
     "mujoco>=3.3,<4",
