@@ -1,0 +1,1264 @@
+{
+  "A-B0": [
+    {
+      "key": "2291b900aca09ae6fbff",
+      "received_s": 5.381,
+      "seen": 64,
+      "used": 108,
+      "command": [
+        [
+          17,
+          -113,
+          -230,
+          150,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          -113,
+          -230,
+          98,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          -113,
+          -230,
+          98,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          40,
+          -113,
+          -230,
+          143,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          22,
+          -113,
+          -230,
+          168,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          63,
+          230,
+          0,
+          168,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          17,
+          230,
+          0,
+          108,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          230,
+          0,
+          108,
+          0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    },
+    {
+      "key": "4d514a7f89032aea414a",
+      "received_s": 15.8943,
+      "seen": 248,
+      "used": 318,
+      "command": [
+        [
+          60,
+          180,
+          175,
+          150,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          12,
+          180,
+          175,
+          113,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          90,
+          180,
+          175,
+          113,
+          0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-B1": [
+    {
+      "key": "0f179865aff8131f435a",
+      "received_s": 5.4575,
+      "seen": 0,
+      "used": 110,
+      "command": [
+        [
+          14,
+          34,
+          -135,
+          231,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          34,
+          -135,
+          177,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          34,
+          -135,
+          177,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          23,
+          34,
+          -135,
+          222,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          10,
+          34,
+          -135,
+          247,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          57,
+          90,
+          145,
+          247,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          10,
+          90,
+          145,
+          187,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          90,
+          145,
+          187,
+          0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-B2": [
+    {
+      "key": "12f8fde13e608ce2b764",
+      "received_s": 4.5701,
+      "seen": 8,
+      "used": 92,
+      "command": [
+        [
+          14,
+          -60,
+          -105,
+          188,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          -60,
+          -105,
+          134,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          -60,
+          -105,
+          134,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          23,
+          -60,
+          -105,
+          179,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          10,
+          -60,
+          -105,
+          204,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          57,
+          90,
+          145,
+          204,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          10,
+          90,
+          145,
+          144,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          90,
+          145,
+          144,
+          0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-C0": [
+    {
+      "key": "66a21cd752ce629e63c3",
+      "received_s": 4.4268,
+      "seen": 24,
+      "used": 89,
+      "command": [
+        [
+          12,
+          55,
+          -224,
+          113,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          55,
+          -224,
+          59,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          55,
+          -224,
+          59,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          36,
+          55,
+          -224,
+          104,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          13,
+          55,
+          -224,
+          97,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          88,
+          55,
+          91,
+          97,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          10,
+          55,
+          91,
+          69,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          55,
+          91,
+          69,
+          0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-C1": [
+    {
+      "key": "451d1b4b07ee713181be",
+      "received_s": 5.743,
+      "seen": 0,
+      "used": 115,
+      "command": [
+        [
+          12,
+          -127,
+          -148,
+          115,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          -127,
+          -148,
+          61,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          -127,
+          -148,
+          61,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          36,
+          -127,
+          -148,
+          106,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          13,
+          -127,
+          -148,
+          99,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          88,
+          -127,
+          91,
+          99,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          10,
+          -127,
+          91,
+          71,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          -127,
+          91,
+          71,
+          0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "A-C2": [
+    {
+      "key": "2d7238f289460a8c5ce8",
+      "received_s": 5.5456,
+      "seen": 48,
+      "used": 111,
+      "command": [
+        [
+          12,
+          25,
+          -263,
+          111,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          25,
+          -263,
+          57,
+          0,
+          0,
+          0,
+          "open"
+        ],
+        [
+          12,
+          25,
+          -263,
+          57,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          36,
+          25,
+          -263,
+          102,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          13,
+          25,
+          -263,
+          89,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          62,
+          25,
+          91,
+          89,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          10,
+          25,
+          91,
+          67,
+          0,
+          0,
+          0,
+          "close"
+        ],
+        [
+          60,
+          25,
+          91,
+          67,
+          0,
+          0,
+          0,
+          "open"
+        ]
+      ]
+    }
+  ],
+  "P0-B0": [],
+  "P0-B1": [],
+  "P0-B2": [],
+  "P0-C0": [],
+  "P0-C1": [],
+  "P0-C2": [],
+  "P1-B0": [],
+  "P1-B1": [],
+  "P1-B2": [],
+  "P1-C0": [],
+  "P1-C1": [],
+  "P1-C2": [],
+  "P2-B0": [],
+  "P2-B1": [],
+  "P2-B2": [],
+  "P2-C0": [],
+  "P2-C1": [],
+  "P2-C2": [],
+  "P3-B0": [
+    {
+      "key": "3e984f4d0cfffabca185",
+      "received_s": 8.461,
+      "seen": 0,
+      "used": 170,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.68
+      }
+    },
+    {
+      "key": "3a9ca6ba5b19b485adad",
+      "received_s": 11.8924,
+      "seen": 184,
+      "used": 238,
+      "command": {
+        "instruction": "Carry upright to the blue table on the right, lower gently and release once supported.",
+        "grip": "OPEN",
+        "pace": 0.95
+      }
+    },
+    {
+      "key": "15bf17bc15469faf7cd4",
+      "received_s": 15.1204,
+      "seen": 232,
+      "used": 303,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.68
+      }
+    }
+  ],
+  "P3-B1": [
+    {
+      "key": "d4e45d3dfaca6f582d87",
+      "received_s": 5.0755,
+      "seen": 24,
+      "used": 102,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.68
+      }
+    },
+    {
+      "key": "0685922535b8f78e90b0",
+      "received_s": 8.9075,
+      "seen": 104,
+      "used": 179,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.68
+      }
+    },
+    {
+      "key": "6654d702332e374aa623",
+      "received_s": 12.8069,
+      "seen": 176,
+      "used": 257,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    },
+    {
+      "key": "619a6747965a9f1934b8",
+      "received_s": 18.5241,
+      "seen": 304,
+      "used": 371,
+      "command": {
+        "instruction": "Carry upright to the blue table on the right, lower gently and release once supported.",
+        "grip": "OPEN",
+        "pace": 0.95
+      }
+    }
+  ],
+  "P3-B2": [
+    {
+      "key": "51e0dd570266c3109a02",
+      "received_s": 4.1814,
+      "seen": 40,
+      "used": 84,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.68
+      }
+    },
+    {
+      "key": "c49bf3f3ced4ae98db66",
+      "received_s": 7.4908,
+      "seen": 72,
+      "used": 150,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    }
+  ],
+  "P3-C0": [
+    {
+      "key": "dd8c4523809e5b39295a",
+      "received_s": 6.0618,
+      "seen": 8,
+      "used": 122,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.5
+      }
+    },
+    {
+      "key": "30ed1b855efb7b84d050",
+      "received_s": 9.8482,
+      "seen": 136,
+      "used": 197,
+      "command": {
+        "instruction": "Carry the cup smoothly to the blue table on the right, keeping it level. Lower gently without spilling.",
+        "grip": "LATCH",
+        "pace": 0.47
+      }
+    },
+    {
+      "key": "5204cd2dbc0cdaa01ec6",
+      "received_s": 14.7892,
+      "seen": 216,
+      "used": 296,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.35
+      }
+    }
+  ],
+  "P3-C1": [
+    {
+      "key": "28b7ee10926bf5cc209d",
+      "received_s": 3.8977,
+      "seen": 32,
+      "used": 78,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.39
+      }
+    },
+    {
+      "key": "a0c90e48d9585cf2aa6f",
+      "received_s": 9.0825,
+      "seen": 72,
+      "used": 182,
+      "command": {
+        "instruction": "Carry the cup smoothly to the blue table on the right, keeping it level. Lower gently without spilling.",
+        "grip": "LATCH",
+        "pace": 0.47
+      }
+    },
+    {
+      "key": "0cb8629fd0e95235f27e",
+      "received_s": 17.7438,
+      "seen": 280,
+      "used": 355,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    }
+  ],
+  "P3-C2": [
+    {
+      "key": "5dbeb6bbc8258956640c",
+      "received_s": 4.2858,
+      "seen": 0,
+      "used": 86,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.55
+      }
+    },
+    {
+      "key": "9e6314e3cce0d2b07b05",
+      "received_s": 12.1315,
+      "seen": 176,
+      "used": 243,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    },
+    {
+      "key": "070a6383ff5661864f88",
+      "received_s": 19.6482,
+      "seen": 320,
+      "used": 393,
+      "command": {
+        "instruction": "Carry the cup smoothly to the blue table on the right, keeping it level. Lower gently without spilling.",
+        "grip": "LATCH",
+        "pace": 0.47
+      }
+    }
+  ],
+  "N0-B0": [],
+  "N0-B1": [],
+  "N0-B2": [],
+  "N0-C0": [],
+  "N0-C1": [],
+  "N0-C2": [],
+  "N1-B0": [],
+  "N1-B1": [],
+  "N1-B2": [],
+  "N1-C0": [],
+  "N1-C1": [],
+  "N1-C2": [],
+  "N2-B0": [],
+  "N2-B1": [],
+  "N2-B2": [],
+  "N2-C0": [],
+  "N2-C1": [],
+  "N2-C2": [],
+  "N3-B0": [
+    {
+      "key": "8999c3db695fbc4c3814",
+      "received_s": 8.911,
+      "seen": 0,
+      "used": 179,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.53
+      }
+    },
+    {
+      "key": "c5960d48e70d31f84e15",
+      "received_s": 13.5793,
+      "seen": 120,
+      "used": 272,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.68
+      }
+    },
+    {
+      "key": "b68918f1d0a66a99384c",
+      "received_s": 16.649,
+      "seen": 280,
+      "used": 333,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    }
+  ],
+  "N3-B1": [
+    {
+      "key": "ffbcfa48ed2dfddc1b72",
+      "received_s": 3.4838,
+      "seen": 0,
+      "used": 70,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.68
+      }
+    },
+    {
+      "key": "aafc056593f572929f2c",
+      "received_s": 9.2764,
+      "seen": 32,
+      "used": 186,
+      "command": {
+        "instruction": "Reach toward the bottle and grasp its sides. Lift and move right to the blue table.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    },
+    {
+      "key": "047a083008140f055487",
+      "received_s": 17.91,
+      "seen": 272,
+      "used": 359,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    }
+  ],
+  "N3-B2": [
+    {
+      "key": "f6f09ff2c186fa0b3bb3",
+      "received_s": 7.1123,
+      "seen": 16,
+      "used": 143,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.68
+      }
+    },
+    {
+      "key": "06a01976e261ed48d341",
+      "received_s": 10.0243,
+      "seen": 152,
+      "used": 201,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    }
+  ],
+  "N3-C0": [
+    {
+      "key": "33a8cff7dc1c5fcb6e88",
+      "received_s": 3.8164,
+      "seen": 0,
+      "used": 77,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.45
+      }
+    },
+    {
+      "key": "6582bc5975c7afe5ed20",
+      "received_s": 7.3461,
+      "seen": 88,
+      "used": 147,
+      "command": {
+        "instruction": "Pick up the cup of coffee. Keep it upright and place it on the blue table on the right without spilling.",
+        "grip": "CLOSE",
+        "pace": 0.74
+      }
+    },
+    {
+      "key": "0f7602ad231f853ab7d2",
+      "received_s": 10.6742,
+      "seen": 168,
+      "used": 214,
+      "command": {
+        "instruction": "Carry the cup smoothly to the blue table on the right, keeping it level. Lower gently without spilling.",
+        "grip": "LATCH",
+        "pace": 0.47
+      }
+    },
+    {
+      "key": "c6ca1baa35ddfae54416",
+      "received_s": 15.8049,
+      "seen": 248,
+      "used": 316,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.4
+      }
+    },
+    {
+      "key": "82c82312b280ff4d69c6",
+      "received_s": 19.5065,
+      "seen": 320,
+      "used": 391,
+      "command": {
+        "instruction": "Carry the cup smoothly to the blue table on the right, keeping it level. Lower gently without spilling.",
+        "grip": "LATCH",
+        "pace": 0.47
+      }
+    }
+  ],
+  "N3-C1": [
+    {
+      "key": "2bc8f8b1e3393a9a96fe",
+      "received_s": 4.122,
+      "seen": 32,
+      "used": 83,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.69
+      }
+    },
+    {
+      "key": "db932c5b3284a3671485",
+      "received_s": 9.9308,
+      "seen": 152,
+      "used": 199,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    },
+    {
+      "key": "3deec5aeafaf582a4826",
+      "received_s": 15.0999,
+      "seen": 256,
+      "used": 302,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.45
+      }
+    },
+    {
+      "key": "d69836f713e5a47fff0d",
+      "received_s": 18.9229,
+      "seen": 328,
+      "used": 379,
+      "command": {
+        "instruction": "Carry the cup smoothly to the blue table on the right, keeping it level. Lower gently without spilling.",
+        "grip": "LATCH",
+        "pace": 0.47
+      }
+    }
+  ],
+  "N3-C2": [
+    {
+      "key": "70a962b4a76baba0c2c8",
+      "received_s": 3.9708,
+      "seen": 32,
+      "used": 80,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.72
+      }
+    },
+    {
+      "key": "4ad96d1c9ede518130b5",
+      "received_s": 12.1792,
+      "seen": 168,
+      "used": 244,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    },
+    {
+      "key": "b23a44ec6b85ac08f349",
+      "received_s": 18.6091,
+      "seen": 312,
+      "used": 373,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.55
+      }
+    }
+  ],
+  "X0-B0": [],
+  "X0-B1": [],
+  "X0-B2": [],
+  "X0-C0": [],
+  "X0-C1": [],
+  "X0-C2": [],
+  "X1-B0": [],
+  "X1-B1": [],
+  "X1-B2": [],
+  "X1-C0": [],
+  "X1-C1": [],
+  "X1-C2": [],
+  "X2-B0": [],
+  "X2-B1": [],
+  "X2-B2": [],
+  "X2-C0": [],
+  "X2-C1": [],
+  "X2-C2": [],
+  "X3-B0": [
+    {
+      "key": "dc73ae4fc34cc5218eaf",
+      "received_s": 8.3631,
+      "seen": 0,
+      "used": 168,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.68
+      }
+    },
+    {
+      "key": "b3b7b289f6ab6da65158",
+      "received_s": 12.2112,
+      "seen": 176,
+      "used": 245,
+      "command": {
+        "instruction": "Pick up the capped bottle and place it upright on the blue table on the right.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    },
+    {
+      "key": "26d66bfd55e7f4920688",
+      "received_s": 16.2009,
+      "seen": 256,
+      "used": 324,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    }
+  ],
+  "X3-B1": [
+    {
+      "key": "2cc2d2e8a133d405cb67",
+      "received_s": 4.1985,
+      "seen": 0,
+      "used": 84,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.92
+      }
+    },
+    {
+      "key": "213131675f5d9732d9da",
+      "received_s": 15.2322,
+      "seen": 232,
+      "used": 305,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    }
+  ],
+  "X3-B2": [
+    {
+      "key": "0999019d856cd10864ab",
+      "received_s": 4.1294,
+      "seen": 8,
+      "used": 83,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.5
+      }
+    },
+    {
+      "key": "b5f5cd94223bec798749",
+      "received_s": 8.5085,
+      "seen": 80,
+      "used": 171,
+      "command": {
+        "instruction": "Keep the bottle upright and move smoothly toward the blue table on the right.",
+        "grip": "LATCH",
+        "pace": 0.37
+      }
+    },
+    {
+      "key": "bbf485177c490ffbd266",
+      "received_s": 15.5905,
+      "seen": 248,
+      "used": 312,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.39
+      }
+    }
+  ],
+  "X3-C0": [
+    {
+      "key": "86f678c8d65df6506aaa",
+      "received_s": 3.862,
+      "seen": 32,
+      "used": 78,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.7
+      }
+    },
+    {
+      "key": "d860d8537efafe62377e",
+      "received_s": 10.7053,
+      "seen": 160,
+      "used": 215,
+      "command": {
+        "instruction": "Carry the cup smoothly to the blue table on the right, keeping it level. Lower gently without spilling.",
+        "grip": "LATCH",
+        "pace": 0.47
+      }
+    },
+    {
+      "key": "d71324383da6512b7b02",
+      "received_s": 14.1167,
+      "seen": 240,
+      "used": 283,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.6
+      }
+    },
+    {
+      "key": "3431e0c3753707793db9",
+      "received_s": 18.1785,
+      "seen": 304,
+      "used": 364,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    }
+  ],
+  "X3-C1": [
+    {
+      "key": "67ee454784fb391c571f",
+      "received_s": 4.1754,
+      "seen": 0,
+      "used": 84,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 0.78
+      }
+    },
+    {
+      "key": "1a1c918922c604c05850",
+      "received_s": 12.7209,
+      "seen": 200,
+      "used": 255,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    }
+  ],
+  "X3-C2": [
+    {
+      "key": "d9769d791f586f32bd7e",
+      "received_s": 14.2861,
+      "seen": 144,
+      "used": 286,
+      "command": {
+        "instruction": "Track the moving container, center jaws around its middle and grasp. Lift upright and carry to the blue table.",
+        "grip": "CLOSE",
+        "pace": 1
+      }
+    },
+    {
+      "key": "7360d06d0bc1ba347157",
+      "received_s": 17.6292,
+      "seen": 296,
+      "used": 353,
+      "command": {
+        "instruction": "Move right to the blue table holding upright, lower to the surface and set down gently.",
+        "grip": "LATCH",
+        "pace": 0.85
+      }
+    }
+  ]
+}

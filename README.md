@@ -4,6 +4,24 @@ Run and compare robot controllers on virtual tabletop tasks. This repository con
 
 [Moving tabletop experiment](cafe/moving/README.md) · [Public data and videos](https://huggingface.co/kakusanjain/robot-manipulation-bench) · [Learning guide](https://github.com/kaku-san/robot-manipulation-bench-guide)
 
+## Phase 3 · Can a lighter grip help?
+
+**0/78 clean transfers at 12 seconds and 0/78 at 20 seconds.** The 42 runs with local grip control held the object level for two seconds after the lift check in **1 → 1 → 28** trials. Clean transfers in those runs went **1 → 0 → 0**. The other 36 repeated the unchanged control setups.
+
+Read each cell as **Phase 1 → Phase 2 → Phase 3**. Each VLA row pools π0.5-LIBERO, Versal-9B and Versal-16B over the same six moving scenes. Direct Astra uses the local controller without a VLA and runs only once per scene. The 12 s and 20 s deadlines score the same attempt. A low bead count alone can mean the cup never moved. The tracked setups lost 256 → 284 → 2 beads across 21 cups per phase.
+
+| Setup | Runs per phase | Level 1 s | Level 2 s after check | Clean 12 s | Clean 20 s | Beads lost ↓ |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Original timing | 18 | 0 → 0 → 0 | — | 0 → 0 → 0 | 0 → 0 → 0 | 122 → 146 → 107 |
+| Timing fix | 18 | 0 → 0 → 0 | — | 0 → 0 → 0 | 0 → 0 → 0 | 125 → 143 → 103 |
+| Local controller | 18 | 3 → 5 → 13 | 0 → 0 → 9 | 0 → 0 → 0 | 0 → 0 → 0 | 85 → 100 → 2 |
+| Controller + Astra | 18 | 7 → 4 → 17 | 0 → 0 → 15 | 0 → 0 → 0 | 0 → 0 → 0 | 154 → 129 → 0 |
+| Direct Astra + local controller | 6 | 2 → 2 → 6 | 1 → 1 → 4 | 0 → 0 → 0 | 1 → 0 → 0 | 17 → 55 → 0 |
+
+**A close call.** Direct Astra · Jade cup. The final open request ended at 17.90 s. The hand reached the release zone at 18.15 s and continued holding the cup. The supervisor read tracker and force data. The direct planner also used front-camera color and depth to locate the table. Live commands reached 18 of 18 supervised trials. In 10 of 18 that closed, a command arrived by the first close tick.
+
+[Compare the three recordings offline](https://github.com/kaku-san/robot-manipulation-bench-guide/raw/main/force.html) · [Learn the method](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/force/README.md) · [All model scores](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/force/results/three.csv) · [Each matched start](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/force/results/triples.csv) · [Force requests and measurements](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/force/results/effort.csv)
+
 ## Phase 2 · Does the object slip before the hand moves?
 
 Of the **42 trials with the updated controller**, 34 passed the short test lift, 1 passed the two-second stationary hold and 1 reached the top movement limit. The primary 12-second score was **0/42 in both phases**. By 20 seconds clean transfers fell from **1/42 to 0/42**. The same 36 timing controls ran again, bringing the total to 78 paired starts.

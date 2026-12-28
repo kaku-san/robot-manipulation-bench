@@ -1,0 +1,43 @@
+trial,outcome,initial_contact,commanded_close,executed_close,fine_align_steps,unseen_steps,longest_level_s,verified_checks,loss_events,rescans,repeat_closures,verified_retries,last_event,early_stop,steps,clean_12,clean_20
+A-B0,lost a verified grip,193,138,187,10,0,3.65,1,1,1,0,0,no_target,0,400,0,0
+A-B1,verified but no set-down,208,137,201,49,0,4.3,1,0,0,0,0,slip_warning,0,400,0,0
+A-B2,lost a verified grip,129,119,124,3,0,5.7,1,1,1,0,0,no_target,1,326,0,0
+A-C0,lost a verified grip,187,114,183,60,0,1.5,2,2,2,1,1,target_found,0,400,0,0
+A-C1,verified but no set-down,202,140,199,19,0,9.45,1,0,0,0,0,slip_warning,0,400,0,0
+A-C2,lost a verified grip,220,136,219,64,0,1.55,2,1,1,1,1,verified,0,400,0,0
+P2-B0,lost a verified grip,56,48,50,2,0,4.0,1,1,1,0,0,no_target,0,400,0,0
+P2-B1,no close executed,,74,,2,0,0.0,0,0,0,0,0,,0,400,0,0
+P2-B2,lost a verified grip,47,28,42,5,0,5.3,1,1,1,0,0,no_target,1,320,0,0
+P2-C0,lost a verified grip,48,41,45,43,0,2.0,3,3,2,2,2,retry_limit,0,400,0,0
+P2-C1,verified but no set-down,49,34,47,10,0,17.1,1,0,0,0,0,slip_warning,0,400,0,0
+P2-C2,lost a verified grip,55,47,54,6,0,5.15,2,2,2,2,1,close_requested,0,400,0,0
+P3-B0,lost a verified grip,56,48,50,2,0,4.0,1,1,1,0,0,no_target,0,400,0,0
+P3-B1,lost a verified grip,122,74,115,13,0,13.0,1,1,0,0,0,lost_grip,0,400,0,0
+P3-B2,lost a verified grip,47,28,42,5,0,5.3,1,1,1,0,0,no_target,1,244,0,0
+P3-C0,lost a verified grip,48,41,45,43,0,2.0,3,3,2,2,2,retry_limit,0,400,0,0
+P3-C1,verified but no set-down,49,34,47,10,0,17.1,1,0,0,0,0,slip_warning,0,400,0,0
+P3-C2,lost a verified grip,55,47,54,13,0,5.15,2,1,1,1,1,speed_stage,0,400,0,0
+N2-B0,lost a verified grip,187,48,181,2,0,3.2,1,1,1,0,0,no_target,0,400,0,0
+N2-B1,no close executed,,67,,18,0,0.0,0,0,0,0,0,,0,400,0,0
+N2-B2,lost a verified grip,73,52,68,2,0,5.4,1,1,1,0,0,rescan,1,253,0,0
+N2-C0,lost a verified grip,108,49,105,38,0,0.8,3,3,2,2,2,retry_limit,0,400,0,0
+N2-C1,verified but no set-down,258,50,256,3,0,3.95,1,0,0,0,0,slip_warning,0,400,0,0
+N2-C2,lost a verified grip,124,45,123,6,0,3.0,2,1,1,1,1,slip_warning,0,400,0,0
+N3-B0,lost a verified grip,187,48,181,2,0,3.15,1,1,1,0,0,no_target,1,398,0,0
+N3-B1,lost a verified grip,122,66,115,30,0,12.85,1,1,0,0,0,lost_grip,0,400,0,0
+N3-B2,lost a verified grip,73,52,68,2,0,5.4,1,1,1,0,0,no_target,1,259,0,0
+N3-C0,lost a verified grip,108,49,105,38,0,0.8,3,3,2,2,2,retry_limit,0,400,0,0
+N3-C1,lost a verified grip,90,50,88,8,0,6.75,2,2,1,1,1,lost_grip,0,400,0,0
+N3-C2,lost a verified grip,120,45,119,18,0,3.7,2,1,1,1,1,slip_warning,0,400,0,0
+X2-B0,no close executed,,50,,5,0,0.0,0,0,0,0,0,,0,400,0,0
+X2-B1,lost a verified grip,133,52,126,7,0,12.65,1,1,0,0,0,lost_grip,0,400,0,0
+X2-B2,lost a verified grip,72,47,67,2,0,5.3,1,1,1,0,0,no_target,0,400,0,0
+X2-C0,no close executed,,50,,2,0,0.0,0,0,0,0,0,,0,400,0,0
+X2-C1,lost a verified grip,135,83,133,2,0,1.2,1,1,1,0,0,target_found,1,208,0,0
+X2-C2,lowering unfinished,222,54,221,2,0,5.35,1,0,0,0,0,place_requested,0,400,0,0
+X3-B0,lost a verified grip,197,49,191,8,0,4.0,1,1,1,0,0,no_target,0,400,0,0
+X3-B1,lost a verified grip,124,50,117,25,0,13.1,1,1,0,0,0,lost_grip,0,400,0,0
+X3-B2,lost a verified grip,70,45,65,2,0,5.3,1,1,1,0,0,no_target,1,383,0,0
+X3-C0,lost a verified grip,113,51,109,52,0,1.55,2,2,2,1,1,target_found,0,400,0,0
+X3-C1,lost a verified grip,112,53,109,6,0,7.15,2,1,1,1,1,signal_clear,0,400,0,0
+X3-C2,verified but no set-down,229,71,228,2,0,8.1,1,0,0,0,0,speed_stage,0,400,0,0

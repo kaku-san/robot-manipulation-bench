@@ -1,0 +1,9 @@
+{
+  "lower": 1,
+  "isolated": "From 26 matched pickups, a gentle fixed squeeze kept 24 level for two seconds. Adaptive force kept 19 level and the original close command kept 5 level. We excluded 12 of 38 pickups that missed the starting checks. All exclusions were cups.",
+  "caption": "Direct Astra · Jade cup. The final open request ended at 17.90 s. The hand reached the release zone at 18.15 s and continued holding the cup.",
+  "live": "The supervisor read tracker and force data. The direct planner also used front-camera color and depth to locate the table. Live commands reached 18 of 18 supervised trials. In 10 of 18 that closed, a command arrived by the first close tick.",
+  "cost": "One RTX PRO 6000 job used approximately USD 1.32 in compute.",
+  "release": "1 of 42 trials began lowering. 0 commanded opening and 0 confirmed finger clearance. On the jade cup, a 350 ms extension would have let lowering begin on the recorded readings. It cannot prove a clean release.",
+  "next": "Next, test keeping an open request pending for up to 400 ms while the hand finishes aligning. Cancel it on a slip, lost grip or a new plan. Compare that change with the current behavior on identical starts."
+}
