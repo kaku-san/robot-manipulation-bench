@@ -8,7 +8,9 @@ apt-get -o Acquire::Retries=3 update -qq
 apt-get -o Acquire::Retries=3 install -y -qq --no-install-recommends git gcc g++ libosmesa6 libgl1 libegl1 libglib2.0-0 libglfw3 libgomp1 ca-certificates curl >/dev/null
 python -m pip install --quiet uv
 # These are independent pinned packages. Do not give the job a Hub token.
-(bash standard/pi05_setup.sh && touch pi05.verified || touch pi05.failed) &
+if [[ ${VERSAL_RESUME:-0} != 1 ]]; then
+    (bash standard/pi05_setup.sh && touch pi05.verified || touch pi05.failed) &
+fi
 python -u -m benchmark.setup --cuda
 SIM=.vendor/benchmark-venv/bin/python
 GPU=.vendor/port-venv/bin/python

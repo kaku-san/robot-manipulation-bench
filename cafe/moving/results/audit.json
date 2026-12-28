@@ -1,0 +1,38 @@
+{
+  "attempts": 78,
+  "ticks": 29039,
+  "late_ticks_over_50ms": 0,
+  "max_tick_delay_ms": 44.49,
+  "distinct_starts": 6,
+  "initial_rgb_sha256": {
+    "B0": "ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499",
+    "B1": "dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1",
+    "B2": "52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811",
+    "C0": "8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a",
+    "C1": "3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac",
+    "C2": "dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08"
+  },
+  "trace_columns": [
+    "step",
+    "tick_s",
+    "action_s",
+    "complete_s",
+    "hand_x_mm",
+    "hand_y_mm",
+    "hand_z_mm",
+    "item_x_mm",
+    "item_y_mm",
+    "item_z_mm",
+    "grasp_ever",
+    "lift_ever",
+    "settled_steps",
+    "lost_beads",
+    "agent_commands",
+    "table_x_mm"
+  ],
+  "agent_decisions": 90,
+  "accepted_frames": 90,
+  "conditions": 13,
+  "transmitted": 94,
+  "not_applied": 4
+}

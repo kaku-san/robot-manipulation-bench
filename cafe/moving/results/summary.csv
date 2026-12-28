@@ -1,0 +1,14 @@
+code,controller,attempts,12s_grasped,12s_lifted,12s_placed,12s_clean,12s_lost,12s_bottles,12s_cups,12s_agent_decisions,20s_grasped,20s_lifted,20s_placed,20s_clean,20s_lost,20s_bottles,20s_cups,20s_agent_decisions,vla_guidance_commands_with_outputs,changed_grip_steps,detections_missed,trials_with_decision_by_12s,trials_with_decision_by_20s,first_motion_command_median_s,first_agent_decision_median_s,median_prediction_ms
+A,Fixed depth routine,6,3,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0.007,,
+B,Astra direct,6,3,2,2,1,0,0,1,6,3,3,3,1,1,0,1,8,0,0,0,6,6,6.226,6.207,
+K,Specialized routine,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0.002,,
+C,π0.5-LIBERO,6,2,2,0,0,80,0,0,0,4,4,0,0,83,0,0,0,0,0,0,0,0,0.1,,67.69
+D,π0.5 + Astra,6,2,2,0,0,75,0,0,15,2,2,0,0,78,0,0,15,15,68,0,6,6,0.1,2.869,67.75
+E,Versal-9B,6,1,1,0,0,20,0,0,0,2,2,0,0,48,0,0,0,0,0,0,0,0,2.002,,1994.85
+F,Versal-9B + Astra,6,1,0,0,0,0,0,0,18,3,2,0,0,14,0,0,22,22,392,0,6,6,2.051,2.787,2002.25
+G,Tuned Versal-9B,6,0,0,0,0,0,0,0,0,0,0,0,0,44,0,0,0,0,0,0,0,0,2.051,,2021.345
+H,Tuned 9B + Astra,6,2,2,0,0,27,0,0,13,2,2,0,0,35,0,0,19,19,163,0,6,6,2.051,2.907,2031.385
+I,Versal-16B,6,0,0,0,0,1,0,0,0,2,2,0,0,48,0,0,0,0,0,0,0,0,2.001,,1975.72
+J,Versal-16B + Astra,6,1,0,0,0,24,0,0,13,1,1,0,0,78,0,0,18,17,396,0,6,6,2.005,3.413,1967.53
+L,Versal-4B,6,3,3,0,0,27,0,0,0,3,3,0,0,38,0,0,0,0,0,0,0,0,2.002,,1991.885
+M,Versal-4B + Astra,6,1,1,0,0,17,0,0,6,3,3,0,0,46,0,0,8,8,112,0,3,3,2.029,3.812,1995.6

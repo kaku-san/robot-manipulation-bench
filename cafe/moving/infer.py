@@ -29,7 +29,7 @@ def load(name):
         siglip_navit.flash_attn_varlen_func=packed
         qwen2_navit.flash_attn_varlen_func=packed
     with patch("inference.loader.configure_speed",eager):
-        m=Engine(str(Path("checkpoints",name).resolve()),device="cuda",speed_mode="standard")
+        m=Engine(str(Path("checkpoints",name).resolve()),device="cuda:0",speed_mode="standard")
     assert m.model_name==name and m.codec is not None
     return m
 

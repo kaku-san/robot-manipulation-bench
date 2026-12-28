@@ -1,5 +1,5 @@
 """A latest-frame mailbox on the authenticated HF Jobs network. No external code execution."""
-import io,json,time,threading,hashlib,math
+import os,io,json,time,threading,hashlib,math
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from queue import SimpleQueue
 from types import SimpleNamespace
@@ -33,7 +33,7 @@ class Mail:
         self.ready=set()
         self.finish=threading.Event()
     def start(self,role):
-        q=SimpleNamespace(role=role,seq=len(self.results)+1,latest=None,received=SimpleQueue(),frames={},used=set())
+        q=SimpleNamespace(role=role,seq=len(self.results)+1+(30 if os.getenv('VERSAL_RESUME')=='1' else 0),latest=None,received=SimpleQueue(),frames={},used=set())
         self.active=q
         return q
     def save(self,report,payload):

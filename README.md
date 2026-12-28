@@ -4,6 +4,28 @@ Run and compare robot controllers on virtual tabletop tasks. This repository con
 
 [Moving tabletop experiment](cafe/moving/README.md) · [Public data and videos](https://huggingface.co/kakusanjain/robot-manipulation-bench) · [Learning guide](https://github.com/kaku-san/robot-manipulation-bench-guide)
 
+## Moving café
+
+The five VLA setups scored 0/30 clean transfers alone and 0/30 with Astra assigned. The robot received live guidance in 27 of those 30 attempts. No instruction reached the arm on the three Versal‑4B bottle trials. We kept those attempts in the score because the clock never stopped. Direct Astra placed two cups by 12 seconds and three by 20 seconds. Only the ivory cup stayed within all limits.
+
+| Controller | Grasp | Lift | Place | Clean | Lost | Place at 20 s | Clean at 20 s | Lost at 20 s |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| A · Fixed depth routine | 3 | 0 | 0 | **0** | 0 | 0 | **0** | 0 |
+| B · Astra direct | 3 | 2 | 2 | **1** | 0 | 3 | **1** | 1 |
+| K · Specialized routine | 0 | 0 | 0 | **0** | 0 | 0 | **0** | 0 |
+| C · π0.5-LIBERO | 2 | 2 | 0 | **0** | 80 | 0 | **0** | 83 |
+| D · π0.5 + Astra | 2 | 2 | 0 | **0** | 75 | 0 | **0** | 78 |
+| E · Versal-9B | 1 | 1 | 0 | **0** | 20 | 0 | **0** | 48 |
+| F · Versal-9B + Astra | 1 | 0 | 0 | **0** | 0 | 0 | **0** | 14 |
+| G · Tuned Versal-9B | 0 | 0 | 0 | **0** | 0 | 0 | **0** | 44 |
+| H · Tuned 9B + Astra | 2 | 2 | 0 | **0** | 27 | 0 | **0** | 35 |
+| I · Versal-16B | 0 | 0 | 0 | **0** | 1 | 0 | **0** | 48 |
+| J · Versal-16B + Astra | 1 | 0 | 0 | **0** | 24 | 0 | **0** | 78 |
+| L · Versal-4B | 3 | 3 | 0 | **0** | 27 | 0 | **0** | 38 |
+| M · Versal-4B + Astra | 1 | 1 | 0 | **0** | 17 | 0 | **0** | 46 |
+
+[Full method](cafe/moving/README.md) · [Public recordings and checks](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/moving/README.md) · [Per-attempt timings](cafe/moving/results/scores.csv)
+
 ## Earlier bowl experiments
 
 **[Why did Versal take over 100 steps to close?](benchmark/APPROACH.md)** · [Compare the three hand paths](results/approach/height.png). At step 40 the latest Versal gripper was still about 32 cm above the bowl center. We tested what happened when it closed earlier.

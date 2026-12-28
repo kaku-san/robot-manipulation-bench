@@ -25,7 +25,9 @@ class Client:
 import io,zlib,threading
 from PIL import Image
 from .bridge import validate
-root=Path("../work/motion")
+base=Path("../work/motion")
+offset=30 if '--versal' in sys.argv else 0
+root=base/'phase2' if offset else base
 stop=threading.Event()
 roles=("hand","supervise")
 def atomic(path,data):
@@ -97,7 +99,7 @@ def run():
                 last=state['stage'];print(time.strftime("%H:%M:%S"),last,state['count'])
             atomic(root/"status.json",json.dumps(state).encode())
             for n in range(1,state['count']+1):
-                p=root/"runs"/f"{n:02}.npz"
+                p=base/"runs"/f"{n+offset:02}.npz"
                 if p.exists():continue
                 data=call(c,f"/result/{n}")
                 with np.load(io.BytesIO(data),allow_pickle=False) as z:

@@ -1,0 +1,13 @@
+case,moving,item,steps,grasped,first_close,lifted,peak_lift_cm,final_table_center_gap_cm,peak_tilt_deg,tipped,dropped,lost,contents,shift_cm,placed,clean,agent_commands,changed_grip,policy_ticks,hold_ticks,elapsed,gap_mm,initial,late_ticks
+B0,0,bottle,240,False,69,False,0.0,42.24,0.05,False,False,0,0,0.0,False,False,0,0,240,0,11.9575,7.6,0ed33f0d078ad7ea8e54ef14c923e353a5ce47aaa01e32a60529282b4db35021,0
+B0,1,bottle,240,False,69,False,0.0,42.74,0.03,False,False,0,0,0.0,False,False,0,0,240,0,11.9586,9.9,0ed33f0d078ad7ea8e54ef14c923e353a5ce47aaa01e32a60529282b4db35021,0
+B1,0,bottle,240,False,69,False,0.33,34.37,6.87,False,False,0,0,0.0,False,False,0,0,240,0,11.9602,27.2,65c168172212df157f4203f50f6de4ef551f51d6ae09175fd97b51d6eca786f7,0
+B1,1,bottle,240,False,69,False,2.65,35.36,91.81,True,False,0,0,0.0,False,False,0,0,240,0,11.9581,13.7,65c168172212df157f4203f50f6de4ef551f51d6ae09175fd97b51d6eca786f7,0
+B2,0,bottle,240,True,69,True,5.6,20.59,94.5,True,False,0,0,0.0,False,False,0,0,240,0,11.9602,7.7,d69b08e0aac124f303e38aeb66f63d98489edaa59894b3a60f66707a79fb7a6f,0
+B2,1,bottle,240,True,69,False,0.81,28.49,13.44,False,False,0,0,0.0,False,False,0,0,240,0,11.9586,31.8,d69b08e0aac124f303e38aeb66f63d98489edaa59894b3a60f66707a79fb7a6f,0
+C0,0,coffee,240,True,69,True,5.56,37.17,93.05,True,False,19,28,199.49,False,False,0,0,240,0,11.9643,3.0,efccad132e68b0548eafd784af2d3ad62f3d28b8449aed94618af7b7e398f5a2,0
+C0,1,coffee,240,True,69,False,1.62,41.83,29.28,False,False,0,28,3.61,False,False,0,0,240,0,11.9696,20.6,efccad132e68b0548eafd784af2d3ad62f3d28b8449aed94618af7b7e398f5a2,0
+C1,0,coffee,240,True,69,True,6.25,23.01,32.41,False,False,0,28,2.87,False,False,0,0,240,0,11.9672,6.7,b564ac4e5754ab63abf0dadef3a5ff0a0261028655f57da648f22e4ce184e2e0,0
+C1,1,coffee,240,False,69,False,0.53,27.94,8.94,False,False,0,28,2.62,False,False,0,0,240,0,11.9671,74.1,b564ac4e5754ab63abf0dadef3a5ff0a0261028655f57da648f22e4ce184e2e0,0
+C2,0,coffee,240,False,69,False,3.26,37.48,65.26,True,False,0,28,4.94,False,False,0,0,240,0,11.9671,83.5,f2a5cfa6b9b3e32d00edebdd12e12fa22e448f1c81d7d54a97715a842bb3e0e0,0
+C2,1,coffee,240,True,69,False,1.56,44.41,25.08,False,False,0,28,1.66,False,False,0,0,240,0,11.9697,41.4,f2a5cfa6b9b3e32d00edebdd12e12fa22e448f1c81d7d54a97715a842bb3e0e0,0

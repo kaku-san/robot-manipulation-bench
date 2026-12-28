@@ -1,6 +1,6 @@
 """Sequential, no-pause trials. Waiting for a human or a model is allowed only between scenes."""
 from pathlib import Path
-import traceback, time
+import traceback, time, os
 from .bridge import Mail
 from .policy import Policy
 from .race import test,SUPERVISED
@@ -35,10 +35,14 @@ def run():
                 traceback.print_exc()
                 if policy and policy.proc.poll() is not None:raise
         print("COMPLETE",code,flush=True)
-    series('A')
-    if ready('assets'):series('K')
-    series('B')
-    for name,pairs in [('pi05','CD'),('versal9b','EFGH'),('versal16b','IJ'),('versal4b','LM')]:
+    groups=[('pi05','CD'),('versal9b','EFGH'),('versal16b','IJ'),('versal4b','LM')]
+    if os.getenv('VERSAL_RESUME')=='1':
+        groups=groups[1:]
+    else:
+        series('A')
+        if ready('assets'):series('K')
+        series('B')
+    for name,pairs in groups:
         mail.stage="loading "+name
         if not ready(name):continue
         policy=None
