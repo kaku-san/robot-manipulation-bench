@@ -1,0 +1,15 @@
+{
+  "start": "P3-C2",
+  "at": 260,
+  "focus": "1",
+  "lead": "No run finished cleanly by 12 seconds. By 20 seconds, the 42 matched starts produced <b>0 clean scores in Phase 3, 3 with fixed grip and 2 with adaptive grip</b>. Each grip setting had one verified clean release.",
+  "caption": "Ivory cup · π0.5-LIBERO with Astra at 13 s. With fixed grip the hand has withdrawn. With adaptive grip the fingers are opening. Both cups finished upright with all 28 beads.",
+  "finding": "π0.5-LIBERO with Astra made both deliberate releases on the ivory cup. The other three clean scores followed grip loss. No bottle reached the landing zone.",
+  "memory": "One run used the extra window. It never reached the zone. Both verified deliveries used an open request that was still active.",
+  "match": "Fixed and adaptive grip each achieved one verified clean release in 42 live attempts. In a separate local check, both finished the same two of 25 eligible pickups cleanly.",
+  "next": "Keep the fingers open as the hand rises. For bottles, test a slower sideways start. Of 42 attempts, 35 passed the stationary hold. All 35 triggered a slip warning during travel and 27 later lost their grip.",
+  "diagnostic": "The two grip settings each finished 2 of 25 eligible tests cleanly with verified clearance. Both successes used the jade cup, once from each π0.5 configuration with tracking. Neither finished by 12 seconds. The eligible set included 18 bottle and seven cup pickups. Six starts had no verified lift and 11 local replays differed too much from the original. The check cannot identify a better grip law from these few successes.",
+  "live": "Both GPT-6.3 Astra agents used camera-derived tracking and robot feedback. Neither inspected raw RGB images. Live plans reached all 12 direct attempts and 35 of 36 supervised attempts.",
+  "cost": "The RTX PRO 6000 job ran for 43 min 22 s, about USD 1.99 at USD 2.75 per hour.",
+  "withdrawal": "In both verified transfers, the fingers touched the cup again for four ticks during withdrawal. Both cups then settled upright without losing a bead. Requiring zero recontact would leave zero successes."
+}

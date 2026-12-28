@@ -4,6 +4,24 @@ Run and compare robot controllers on virtual tabletop tasks. This repository con
 
 [Moving tabletop experiment](cafe/moving/README.md) · [Public data and videos](https://huggingface.co/kakusanjain/robot-manipulation-bench) · [Learning guide](https://github.com/kaku-san/robot-manipulation-bench-guide)
 
+## Phase 4 · Clean transfers
+
+No run finished cleanly by 12 seconds. By 20 seconds, the 42 matched starts produced **0 clean scores in Phase 3, 3 with fixed grip and 2 with adaptive grip**. Each grip setting had one verified clean release.
+
+Read the counts as **Phase 3 → Phase 4 fixed → Phase 4 adaptive**. The first two setups have no grip controller, so they show **Phase 3 → one fresh control**. Lift and placement use 20 seconds. The three VLA families each have six starts per setting. Direct Astra is counted once per setting.
+
+| Setup | Starts | Lift | Placed | Clean 12 s | Clean 20 s | Verified clean 20 s |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Original timing | 18 | 7 → 4 | 1 → 0 | 0 → 0 | 0 → 0 | — |
+| Corrected timing | 18 | 5 → 4 | 0 → 0 | 0 → 0 | 0 → 0 | — |
+| VLA + local | 18 | 14 → 12 → 13 | 0 → 1 → 1 | 0 → 0 → 0 | 0 → 1 → 1 | 0 → 0 → 0 |
+| VLA + local + Astra | 18 | 18 → 18 → 18 | 0 → 2 → 1 | 0 → 0 → 0 | 0 → 2 → 1 | 0 → 1 → 1 |
+| Direct Astra + local | 6 | 6 → 6 → 4 | 0 → 0 → 0 | 0 → 0 → 0 | 0 → 0 → 0 | 0 → 0 → 0 |
+
+On the ivory cup, π0.5 with local control and Astra completed verified clean transfers in **13.18 s fixed** and **16.08 s adaptive**. Without supervision neither setting produced a verified release. An upright landing after a slip can earn the original clean score. The extra check requires a deliberate release and verified finger clearance. Both successful runs had brief recontact during withdrawal before settling.
+
+[Watch the ivory cup](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/land/results/ivory-cup.mp4) · [Download the interactive comparison](https://github.com/kaku-san/robot-manipulation-bench-guide/raw/main/land.html) · [Scores](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/land/results/scoreboard.csv) · [Raw trials](https://huggingface.co/kakusanjain/robot-manipulation-bench/tree/main/land/results) · [Full Phase 4 lesson](cafe/land/README.md)
+
 ## Phase 3 · Can a lighter grip help?
 
 **0/78 clean transfers at 12 seconds and 0/78 at 20 seconds.** The 42 runs with local grip control held the object level for two seconds after the lift check in **1 → 1 → 28** trials. Clean transfers in those runs went **1 → 0 → 0**. The other 36 repeated the unchanged control setups.

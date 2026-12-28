@@ -1,0 +1,17 @@
+{
+  "trials": 120,
+  "matched_pairs": 42,
+  "training": false,
+  "predictions": 3878,
+  "decisions": 125,
+  "trials_with_decisions": 47,
+  "ticks": 45309,
+  "late_ticks": 1,
+  "max_lag_ms": 53.85,
+  "carry_in_both": 34,
+  "counts": {
+    "fixed": 42,
+    "adaptive": 42,
+    "control": 36
+  }
+}

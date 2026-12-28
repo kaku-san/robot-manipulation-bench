@@ -1,0 +1,4 @@
+model,used_batches,compute_p50_ms,compute_p95_ms,age_p50_ms,age_p95_ms
+pi05,3259,67.71,71.18,100.0,100.0
+versal9b,305,2018.51,2084.66,2050.0,2100.0
+versal16b,314,1974.61,2068.43,2000.0,2100.0

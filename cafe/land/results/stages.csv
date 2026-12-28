@@ -1,0 +1,10 @@
+outcome,control,fixed,adaptive
+"Clean score, unverified release",0,2,1
+Clean transfer,0,1,1
+Did not enter landing zone,0,28,26
+Did not pass stationary hold,0,2,7
+"Entered zone, no set-down",0,1,0
+"Lift only, no controller",8,0,0
+No lift,28,6,7
+"Opened, clearance unconfirmed",0,1,0
+"Set-down, no opening",0,1,0
