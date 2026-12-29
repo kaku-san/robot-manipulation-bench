@@ -4,6 +4,27 @@ Run and compare robot controllers on virtual tabletop tasks. This repository con
 
 [Moving tabletop experiment](cafe/moving/README.md) · [Public data and videos](https://huggingface.co/kakusanjain/robot-manipulation-bench) · [Learning guide](https://github.com/kaku-san/robot-manipulation-bench-guide)
 
+## Phase 5 · Verified transfers
+
+Clean transfers rose from **5 to 29 of 120** by 20 seconds. At 12 seconds, clean transfers rose from 0 to 2. Verified releases rose from 2 to 16. Of these, 14 had no later contact in Phase 5, up from zero.
+
+[Replay the matched trials](https://github.com/kaku-san/robot-manipulation-bench-guide/raw/main/carry.html) · [Watch the coral cup](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/carry/results/coral-cup.mp4) · [120 paired scores](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/carry/results/phase45.csv) · [240 local checks](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/carry/results/local.csv)
+
+Read each cell as **Phase 4 → Phase 5**. The first two setups use 18 trials each. The two tracked VLA setups use 36 each, including both grip settings. Direct Astra runs 12 times and is counted once. Verification requires the local controller.
+
+| Setup | Per phase | Lifts | Clean 12 s | Clean 20 s | Verified | No retouch |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| VLA · original timing | 18 | 4 → 3 | 0 → 0 | 0 → 0 | — | — |
+| VLA · corrected timing | 18 | 4 → 6 | 0 → 0 | 0 → 0 | — | — |
+| VLA + local | 36 | 25 → 23 | 0 → 0 | 2 → 11 | 0 → 4 | 0 → 2 |
+| VLA + local + Astra | 36 | 36 → 35 | 0 → 2 | 3 → 13 | 2 → 7 | 0 → 7 |
+| Direct Astra + local | 12 | 10 → 12 | 0 → 0 | 0 → 5 | 0 → 5 | 0 → 5 |
+| **All attempts** | 120 | 79 → 79 | 0 → 2 | 5 → 29 | 2 → 16 | 0 → 14 |
+
+With local tracking, 13 of 42 cups and 1 of 42 bottles finished cleanly with verified release and no later touch. Focus next on keeping bottles secure during travel. With tracking, the robot lifted 35 of 42 bottles but reached the landing zone only 10 times. Test a slower carry against the current motion on fresh starts.
+
+[Read the full experiment](cafe/carry/README.md)
+
 ## Phase 4 · Clean transfers
 
 No run finished cleanly by 12 seconds. By 20 seconds, the 42 matched starts produced **0 clean scores in Phase 3, 3 with fixed grip and 2 with adaptive grip**. Each grip setting had one verified clean release.

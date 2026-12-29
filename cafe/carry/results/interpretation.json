@@ -1,0 +1,12 @@
+{
+  "lead": "Clean transfers rose from <b>5 to 29 of 120</b> by 20 seconds. At 12 seconds, clean transfers rose from 0 to 2. Verified releases rose from 2 to 16. Of these, 14 had no later contact in Phase 5, up from zero.",
+  "caption": "Tall blue bottle · Direct Astra at 17.5 seconds. Both Phase 4 attempts were still over the starting side. Phase 5 with adaptive grip had already delivered the bottle. Last frames are held.",
+  "finding": "With local tracking, 13 of 42 cups and 1 of 42 bottles finished cleanly with verified release and no later touch.",
+  "match": "Fixed grip had 8 verified transfers without another touch in 42 attempts. Adaptive grip had 6 in 42. Each scene and setup ran once per grip.",
+  "next": "Focus next on keeping bottles secure during travel. With tracking, the robot lifted 35 of 42 bottles but reached the landing zone only 10 times. Test a slower carry against the current motion on fresh starts.",
+  "live": "Astra used live camera-derived tracking and robot feedback. Decisions were asynchronous. One camera timeout limited trial 48 to a single applied command. A fresh supervisor session took over at trial 78 after the first job stopped. That agent selected from six instruction templates in real time. Of 145 submissions, 127 were applied across all 48 assigned attempts. The other 18 were late or invalid.",
+  "cost": "The recovery run used about $0.84 in compute. The canceled job has no reported finish time, so its charge is unknown. The two time limits cap combined GPU usage at $3.95.",
+  "start": "A-B1",
+  "at": 350,
+  "focus": "3"
+}
