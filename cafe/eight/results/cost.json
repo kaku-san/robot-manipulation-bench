@@ -1,0 +1,28 @@
+{
+  "workers": {
+    "P": {
+      "stage": "COMPLETED",
+      "start_utc": "2026-12-29 13:45:28.646000+00:00",
+      "finish_utc": "2026-12-29 14:02:57.446000+00:00",
+      "rate_usd_per_hour": 2.75,
+      "estimated_usd": 0.801167
+    },
+    "N": {
+      "stage": "COMPLETED",
+      "start_utc": "2026-12-29 13:45:28.916000+00:00",
+      "finish_utc": "2026-12-29 14:04:39.313000+00:00",
+      "rate_usd_per_hour": 2.75,
+      "estimated_usd": 0.878775
+    },
+    "X": {
+      "stage": "COMPLETED",
+      "start_utc": "2026-12-29 13:45:28.660000+00:00",
+      "finish_utc": "2026-12-29 14:06:41.723000+00:00",
+      "rate_usd_per_hour": 2.75,
+      "estimated_usd": 0.972479
+    }
+  },
+  "gpu": "RTX PRO 6000",
+  "estimated_usd": 2.6524,
+  "basis": "Elapsed time from the provider at the launch rate. Includes setup and evaluation. Excludes subscription, local work and tax. Estimate only."
+}

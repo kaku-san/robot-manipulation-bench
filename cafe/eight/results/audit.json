@@ -1,0 +1,15 @@
+{
+ "trials": 162,
+ "archived": 72,
+ "fresh_trials": 78,
+ "commands": 132,
+ "assigned": 72,
+ "received": 71,
+ "load_commands": 61,
+ "inferences": 6856,
+ "local_repeated": 12,
+ "ticks": 56147,
+ "late": 186,
+ "late_model_ticks": 0,
+ "files": 294
+}

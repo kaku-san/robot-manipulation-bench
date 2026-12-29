@@ -4,6 +4,24 @@ Run and compare robot controllers on virtual tabletop tasks. This repository con
 
 [Moving tabletop experiment](cafe/moving/README.md) · [Public data and videos](https://huggingface.co/kakusanjain/robot-manipulation-bench) · [Learning guide](https://github.com/kaku-san/robot-manipulation-bench-guide)
 
+## Phase 8 · Fine-tuning on successful transfers
+
+Tuned Versal-9B with Astra verified 4 of 6 releases on new starts. Local control alone verified 3. Both landed 4 items cleanly. Only the rose cup passed the stricter check in both setups. All configurations used the same Phase 7 tracking and release rules with fixed grip force.
+
+**Six new scenes.** Each cell gives verified releases out of six. Parentheses show the broader clean landing count. Local control alone scored **3/6 (4 clean)**.
+
+| Motion model | Base | Base + Astra | Tuned | Tuned + Astra |
+| --- | ---: | ---: | ---: | ---: |
+| π0.5-LIBERO | 0/6 (2 clean) | 3/6 (4 clean) | 0/6 (3 clean) | 2/6 (4 clean) |
+| Versal-9B | 2/6 (2 clean) | 3/6 (3 clean) | 2/6 (2 clean) | 4/6 (4 clean) |
+| Versal-16B | 2/6 (2 clean) | 1/6 (3 clean) | 1/6 (2 clean) | 1/6 (3 clean) |
+
+On the new scenes, tuning gained 2 verified releases, lost 3 and left 31 outcomes unchanged across 36 matched pairs. On the 12 repeat scenes, it gained 4 and lost 4 across 72 pairs. Each comparison holds the model family and supervision setting fixed.
+
+The best setup depended on the object. Tuned 9B with Astra verified all three cups and one bottle. Local control alone verified two bottles and one cup. One run per scene leaves real uncertainty. The next useful test is to repeat those six starts with different seeds and compare the same live instructions against a fixed pick-and-release request.
+
+[Method, all 18 starts and replays](cafe/eight/README.md) · [Trial matrix](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/eight/results/matrix.csv) · [Astra decisions](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/eight/results/decisions.csv)
+
 ## Phase 7 · Live Astra and a fixed instruction
 
 **Across the same 300 conditions, Phase 6 finished 63 clean transfers and Phase 7 finished 72. The stricter count changed from 44 to 48 out of 192 eligible trials. At the 12-second deadline clean scores fell from 11 to 6.** On the 120 attempts shared with Phase 5, the clean counts were **29 → 18 → 25**.
