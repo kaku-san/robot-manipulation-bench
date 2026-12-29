@@ -1,0 +1,121 @@
+run,setup,configuration,scene,kind,grip,model,initial,p5_lift,p6_lift,p5_arrived,p6_arrived,p5_clean12,p6_clean12,p5_clean20,p6_clean20,p5_verified,p6_verified,p5_strict,p6_strict
+P001,P3,VLA + local + Astra,B0,bottle,adaptive,pi05,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,0,0,0,0,0,0,0,0,0
+P002,P3,VLA + local + Astra,B0,bottle,fixed,pi05,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,0,0,0,0,0,0,0,0,0
+P003,P3,VLA + local + Astra,B1,bottle,fixed,pi05,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,0,0,0,0,0,0,0,0,0,0
+P004,P3,VLA + local + Astra,B1,bottle,adaptive,pi05,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,0,0,0,0,0,0,0,0,0,0
+P005,P3,VLA + local + Astra,B2,bottle,adaptive,pi05,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,0,0,0,0,0,0,0,0,0,0
+P006,P3,VLA + local + Astra,B2,bottle,fixed,pi05,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,1,0,0,1,0,0,0,0,0
+P007,P3,VLA + local + Astra,C0,cup,fixed,pi05,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,0,1,0,1,0,1,0,1,0
+P008,P3,VLA + local + Astra,C0,cup,adaptive,pi05,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,0,0,0,0,0,0,0,0,0,0
+P009,P3,VLA + local + Astra,C1,cup,adaptive,pi05,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,0,1,1,1,1,1,1,1
+P010,P3,VLA + local + Astra,C1,cup,fixed,pi05,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,1,1,1,1,1,1,1,1
+P011,P3,VLA + local + Astra,C2,cup,fixed,pi05,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,0,0,1,1,0,1,0,0
+P012,P3,VLA + local + Astra,C2,cup,adaptive,pi05,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,0,0,1,1,0,1,0,1
+P037,A,Astra + local,B0,bottle,fixed,direct,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,0,0,0,0,0,0,0,0,0,0,0
+P038,A,Astra + local,B0,bottle,adaptive,direct,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,0,0,0,0,0,0,0,0,0
+P039,A,Astra + local,C0,cup,adaptive,direct,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,0,0,0,0,0,0,0,0,0,0,0
+P040,A,Astra + local,C0,cup,fixed,direct,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,1,0,0,1,1,1,1,1,1
+P053,P0,VLA original,B0,bottle,control,pi05,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,,,0,0,0,0,,,,
+P054,P0,VLA original,B1,bottle,control,pi05,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,,,0,0,0,0,,,,
+P055,P0,VLA original,B2,bottle,control,pi05,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,,,0,0,0,0,,,,
+P056,P0,VLA original,C0,cup,control,pi05,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,1,,,0,0,0,0,,,,
+P057,P0,VLA original,C1,cup,control,pi05,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,,,0,0,0,0,,,,
+P058,P0,VLA original,C2,cup,control,pi05,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,1,,,0,0,0,0,,,,
+P065,P1,VLA timing fix,B0,bottle,control,pi05,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,,,0,0,0,0,,,,
+P066,P1,VLA timing fix,B1,bottle,control,pi05,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,,,0,0,0,0,,,,
+P067,P1,VLA timing fix,B2,bottle,control,pi05,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,,,0,0,0,0,,,,
+P068,P1,VLA timing fix,C0,cup,control,pi05,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,,,0,0,0,0,,,,
+P069,P1,VLA timing fix,C1,cup,control,pi05,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,,,0,0,0,0,,,,
+P070,P1,VLA timing fix,C2,cup,control,pi05,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,0,,,0,0,0,0,,,,
+P077,P2,VLA + local,B0,bottle,fixed,pi05,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,0,0,0,0,0,0,0,0,0
+P078,P2,VLA + local,B0,bottle,adaptive,pi05,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,0,0,0,0,0,0,0,0,0
+P079,P2,VLA + local,B1,bottle,adaptive,pi05,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,0,0,0,0,0,0,0,0,0,0
+P080,P2,VLA + local,B1,bottle,fixed,pi05,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,0,0,0,0,0,0,0,0,0,0
+P081,P2,VLA + local,B2,bottle,fixed,pi05,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,1,0,0,1,0,0,0,0,0
+P082,P2,VLA + local,B2,bottle,adaptive,pi05,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,0,0,0,0,0,0,0,0,0,0
+P083,P2,VLA + local,C0,cup,adaptive,pi05,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,0,0,0,0,0,0,0,0,0,0
+P084,P2,VLA + local,C0,cup,fixed,pi05,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,0,0,0,1,0,0,0,0,0
+P085,P2,VLA + local,C1,cup,fixed,pi05,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,0,0,1,0,0,0,0,0
+P086,P2,VLA + local,C1,cup,adaptive,pi05,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,0,0,1,0,0,0,0,0
+P087,P2,VLA + local,C2,cup,adaptive,pi05,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,0,0,1,1,0,0,0,0
+P088,P2,VLA + local,C2,cup,fixed,pi05,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,0,0,1,1,0,0,0,0
+N001,N0,VLA original,B0,bottle,control,versal9b,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,,,0,0,0,0,,,,
+N002,N0,VLA original,B1,bottle,control,versal9b,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,,,0,0,0,0,,,,
+N003,N0,VLA original,B2,bottle,control,versal9b,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,0,,,0,0,0,0,,,,
+N004,N0,VLA original,C0,cup,control,versal9b,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,0,,,0,0,0,0,,,,
+N005,N0,VLA original,C1,cup,control,versal9b,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,0,0,,,0,0,0,0,,,,
+N006,N0,VLA original,C2,cup,control,versal9b,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,0,,,0,0,0,0,,,,
+N021,A,Astra + local,B1,bottle,adaptive,direct,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,0,1,0,0,0,1,0,1,0,1,0
+N022,A,Astra + local,B1,bottle,fixed,direct,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,0,0,0,0,0,0,0,0,0,0
+N023,A,Astra + local,C1,cup,fixed,direct,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,0,0,1,1,1,1,1,1
+N024,A,Astra + local,C1,cup,adaptive,direct,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,0,1,0,0,0,0,0,0,0,0
+N029,N1,VLA timing fix,B0,bottle,control,versal9b,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,,,0,0,0,0,,,,
+N030,N1,VLA timing fix,B1,bottle,control,versal9b,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,,,0,0,0,0,,,,
+N031,N1,VLA timing fix,B2,bottle,control,versal9b,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,0,,,0,0,0,0,,,,
+N032,N1,VLA timing fix,C0,cup,control,versal9b,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,0,,,0,0,0,0,,,,
+N033,N1,VLA timing fix,C1,cup,control,versal9b,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,0,0,,,0,0,0,0,,,,
+N034,N1,VLA timing fix,C2,cup,control,versal9b,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,0,,,0,0,0,0,,,,
+N041,N3,VLA + local + Astra,B0,bottle,fixed,versal9b,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,0,0,0,0,0,0,0,0,0
+N042,N3,VLA + local + Astra,B0,bottle,adaptive,versal9b,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,1,0,0,0,0,0,0,0,0
+N043,N3,VLA + local + Astra,B1,bottle,adaptive,versal9b,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,1,0,0,0,0,0,0,0,0,0
+N044,N3,VLA + local + Astra,B1,bottle,fixed,versal9b,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,1,1,0,0,0,0,0,0,0,0
+N045,N3,VLA + local + Astra,B2,bottle,fixed,versal9b,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,0,0,0,0,0,0,0,0,0
+N046,N3,VLA + local + Astra,B2,bottle,adaptive,versal9b,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,0,0,0,0,0,0,0,0,0,0
+N047,N3,VLA + local + Astra,C0,cup,adaptive,versal9b,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,0,0,0,0,1,0,0,0,0,0
+N048,N3,VLA + local + Astra,C0,cup,fixed,versal9b,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,0,0,0,1,0,1,0,1,0
+N049,N3,VLA + local + Astra,C1,cup,fixed,versal9b,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,0,0,1,1,1,1,1,1
+N050,N3,VLA + local + Astra,C1,cup,adaptive,versal9b,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,0,0,1,1,1,1,1,1
+N051,N3,VLA + local + Astra,C2,cup,adaptive,versal9b,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,0,0,1,0,1,0,1,0
+N052,N3,VLA + local + Astra,C2,cup,fixed,versal9b,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,0,0,1,1,0,1,0,1
+N077,N2,VLA + local,B0,bottle,adaptive,versal9b,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,0,0,0,0,0,0,0,0,0,0,0
+N078,N2,VLA + local,B0,bottle,fixed,versal9b,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,0,0,0,0,0,0,0,0,0
+N079,N2,VLA + local,B1,bottle,fixed,versal9b,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,0,0,0,0,0,0,0,0,0,0
+N080,N2,VLA + local,B1,bottle,adaptive,versal9b,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,0,0,0,0,0,0,0,0,0,0
+N081,N2,VLA + local,B2,bottle,adaptive,versal9b,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,0,0,0,0,0,0,0,0,0,0,0
+N082,N2,VLA + local,B2,bottle,fixed,versal9b,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,0,1,0,0,0,0,0,0,0,0,0
+N083,N2,VLA + local,C0,cup,fixed,versal9b,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,0,1,0,0,0,1,0,1,0,1,0
+N084,N2,VLA + local,C0,cup,adaptive,versal9b,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,0,0,0,0,0,1,0,0,0,0,0
+N085,N2,VLA + local,C1,cup,adaptive,versal9b,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,0,0,0,0,0,0,0,0,0,0,0,0
+N086,N2,VLA + local,C1,cup,fixed,versal9b,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,0,0,0,0,0,0,0,0,0,0,0,0
+N087,N2,VLA + local,C2,cup,fixed,versal9b,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,0,1,0,0,0,1,0,1,0,0,0
+N088,N2,VLA + local,C2,cup,adaptive,versal9b,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,0,1,0,0,0,1,0,1,0,0,0
+X001,A,Astra + local,B2,bottle,fixed,direct,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,0,0,0,0,0,0,0,0,0,0,0
+X002,A,Astra + local,B2,bottle,adaptive,direct,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,0,0,0,0,0,0,0,0,0,0,0
+X003,A,Astra + local,C2,cup,adaptive,direct,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,0,1,0,0,0,1,0,1,0,1,0
+X004,A,Astra + local,C2,cup,fixed,direct,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,0,1,0,0,0,1,0,1,0,1,0
+X009,X0,VLA original,B0,bottle,control,versal16b,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,,,0,0,0,0,,,,
+X010,X0,VLA original,B1,bottle,control,versal16b,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,,,0,0,0,0,,,,
+X011,X0,VLA original,B2,bottle,control,versal16b,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,0,,,0,0,0,0,,,,
+X012,X0,VLA original,C0,cup,control,versal16b,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,0,,,0,0,0,0,,,,
+X013,X0,VLA original,C1,cup,control,versal16b,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,,,0,0,0,0,,,,
+X014,X0,VLA original,C2,cup,control,versal16b,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,0,,,0,0,0,0,,,,
+X021,X1,VLA timing fix,B0,bottle,control,versal16b,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,,,0,0,0,0,,,,
+X022,X1,VLA timing fix,B1,bottle,control,versal16b,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,,,0,0,0,0,,,,
+X023,X1,VLA timing fix,B2,bottle,control,versal16b,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,0,,,0,0,0,0,,,,
+X024,X1,VLA timing fix,C0,cup,control,versal16b,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,0,,,0,0,0,0,,,,
+X025,X1,VLA timing fix,C1,cup,control,versal16b,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,0,0,,,0,0,0,0,,,,
+X026,X1,VLA timing fix,C2,cup,control,versal16b,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,0,,,0,0,0,0,,,,
+X033,X2,VLA + local,B0,bottle,fixed,versal16b,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,0,0,0,0,0,0,0,0,0,0
+X034,X2,VLA + local,B0,bottle,adaptive,versal16b,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,0,0,0,0,0,0,0,0,0,0
+X035,X2,VLA + local,B1,bottle,adaptive,versal16b,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,0,0,0,0,0,0,0,0,0,0,0
+X036,X2,VLA + local,B1,bottle,fixed,versal16b,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,0,0,0,0,0,0,0,0,0,0
+X037,X2,VLA + local,B2,bottle,fixed,versal16b,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,0,0,0,0,0,0,0,0,0
+X038,X2,VLA + local,B2,bottle,adaptive,versal16b,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,0,0,0,0,0,0,0,0,0,0
+X039,X2,VLA + local,C0,cup,adaptive,versal16b,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,0,0,0,0,0,0,0,0,0,0,0
+X040,X2,VLA + local,C0,cup,fixed,versal16b,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,0,0,0,0,0,0,0,0,0,0,0
+X041,X2,VLA + local,C1,cup,fixed,versal16b,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,0,1,0,1,0,0,0,1,0,1,0,1
+X042,X2,VLA + local,C1,cup,adaptive,versal16b,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,0,0,1,1,1,1,1,1
+X043,X2,VLA + local,C2,cup,adaptive,versal16b,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,1,0,1,0,0,0,0,0,0,0,0
+X044,X2,VLA + local,C2,cup,fixed,versal16b,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,1,0,1,0,0,0,0,0,0,0,0
+X065,X3,VLA + local + Astra,B0,bottle,adaptive,versal16b,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,0,0,0,0,0,0,0,0,0
+X066,X3,VLA + local + Astra,B0,bottle,fixed,versal16b,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,1,0,0,0,0,0,0,0,0,0,0
+X067,X3,VLA + local + Astra,B1,bottle,fixed,versal16b,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,0,1,0,0,0,0,0,0,0,0,0
+X068,X3,VLA + local + Astra,B1,bottle,adaptive,versal16b,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,0,0,0,0,0,0,0,0,0,0
+X069,X3,VLA + local + Astra,B2,bottle,adaptive,versal16b,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,0,0,0,0,0,0,0,0,0,0
+X070,X3,VLA + local + Astra,B2,bottle,fixed,versal16b,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,0,0,0,1,0,0,0,0,0
+X071,X3,VLA + local + Astra,C0,cup,fixed,versal16b,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,0,1,0,0,0,1,0,1,0,1
+X072,X3,VLA + local + Astra,C0,cup,adaptive,versal16b,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,0,1,0,0,0,1,0,1,0,1
+X073,X3,VLA + local + Astra,C1,cup,adaptive,versal16b,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,0,1,0,0,0,0,0,0,0,0,0
+X074,X3,VLA + local + Astra,C1,cup,fixed,versal16b,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,0,1,0,0,0,1,0,1,0,1
+X075,X3,VLA + local + Astra,C2,cup,fixed,versal16b,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,0,0,0,1,0,1,0,0
+X076,X3,VLA + local + Astra,C2,cup,adaptive,versal16b,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,0,1,0,0,0,1,0,0,0,0

@@ -4,6 +4,28 @@ Run and compare robot controllers on virtual tabletop tasks. This repository con
 
 [Moving tabletop experiment](cafe/moving/README.md) · [Public data and videos](https://huggingface.co/kakusanjain/robot-manipulation-bench) · [Learning guide](https://github.com/kaku-san/robot-manipulation-bench-guide)
 
+## Phase 6 · Can the hand adapt to hidden weight?
+
+**Phase 5 remains the stronger baseline.** On 120 matched attempts, **2 → 2** finished cleanly by 12 seconds and **29 → 18** by 20. Verified releases with no later finger contact changed from **14 to 13 of 84** eligible attempts.
+
+[Download the replay viewer](https://github.com/kaku-san/robot-manipulation-bench-guide/raw/main/adapt.html) · [Three hidden weights on video](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/adapt/results/weights.mp4) · [300 trials](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/adapt/results/trials.csv) · [120 pairs](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/adapt/results/pairs.csv) · [258 local checks](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/adapt/results/local.csv)
+
+| Controller | P5 original | P6 original | P6 unseen | P6 strict · both |
+| --- | ---: | ---: | ---: | ---: |
+| VLA · original timing | 0/18 | 0/18 | 1/18 | — |
+| VLA · corrected timing | 0/18 | 0/18 | 0/18 | — |
+| VLA + local | 11/36 | 4/36 | 4/36 | 3/72 |
+| VLA + local + Astra | 13/36 | 12/36 | 18/36 | 23/72 |
+| Direct Astra + local | 5/12 | 2/12 | 3/12 | 5/24 |
+| Local controller alone | — | 7/12 | 12/12 | 13/24 |
+| VLA + Astra · minimal | — | 0/18 | 0/18 | — |
+
+The first three columns count clean landings by 20 seconds. The strict column adds a deliberate release and no later touch through the last recorded step. A dash means unavailable. VLA rows pool three models. Direct Astra and local-only have one run per grip and scene. Only the first five rows repeat Phase 5.
+
+**Where did the decisions happen?** Across all 12 scenes, adding Astra to VLA + local coincided with 30/72 clean transfers versus 8/72 without it. All 68 replies used the same conditional pickup and release instruction with varying pace. None used an observation containing a wrist weight estimate. Local code handles weight and can slow the arm. Treat this as a test of the whole system, including its delays. The cups use 28 beads each as a spill proxy.
+
+[Full Phase 6 report](cafe/adapt/README.md)
+
 ## Phase 5 · Verified transfers
 
 Clean transfers rose from **5 to 29 of 120** by 20 seconds. At 12 seconds, clean transfers rose from 0 to 2. Verified releases rose from 2 to 16. Of these, 14 had no later contact in Phase 5, up from zero.

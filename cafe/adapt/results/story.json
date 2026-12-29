@@ -1,0 +1,13 @@
+{
+ "lead": "On the 120 matched attempts, clean transfers by 20 seconds went from 29 to 18. Of 84 eligible attempts, 14 passed the strict release check in Phase 5 and 13 in Phase 6. At the 12-second deadline, clean transfers went from 2 to 2.",
+ "mass": "The wrist produced 135 first estimates in 192 tracked attempts, with a median absolute error of 13.3 g. The estimate comes from controller code. We cannot tell from an accurate reading alone whether Astra used it.",
+ "speed": "Versal-9B used a CUDA graph for the action decoder, reducing median batch time by a factor of 6.1. In a single preflight check the largest position difference was 4.0 mm. Versal-16B could not capture its decoder graph. Its second option differed by 11.1 mm, above our 6 mm tolerance, so we kept its original path. π0.5 kept the same inference engine.",
+ "planner": "At least one decision reached 123 of 132 assigned trials. Of 118 trials with both a decision and a closing command, 67 received a decision before the first close. The median age of the first command’s source frame was 3.45 seconds. In 0 assigned trials, an applied command used an observation that included a wrist estimate. The controller could use that estimate independently.",
+ "network": "Astra reviewed live camera-derived positions and hand feedback. The simulation ran while it responded. After early delays, a second reader forwarded the measurement at the front of a camera packet before the remaining images finished downloading. It provided the first command’s source frame in 82 trials. This changed network timing during the experiment. Every assigned attempt is counted, including those without a reply.",
+ "brief": "0 of 72 supervised VLA attempts with local control applied a command using an observation that included a weight estimate. Across all roles, 9 of 132 attempts received no reply.",
+ "brief_mass": "The wrist estimated 168, 361, 558 g for the 150, 350 and 550 g bottles (medians). A reading requires sustained contact, even if the grip later fails.",
+ "caption": "At eight seconds, each hand is using π0.5 with Astra, local tracking and fixed grip. The labels show final outcomes and the first wrist estimates. Each recording holds its last frame after stopping.",
+ "start": "B4",
+ "at": 32,
+ "next": "Keep Phase 5 for the original scenes. Next, test a short-lived close request that expires if the fingers drift off center. To test whether Astra responds to weight, ask for a new decision after the wrist measurement and compare it with the local speed rule."
+}

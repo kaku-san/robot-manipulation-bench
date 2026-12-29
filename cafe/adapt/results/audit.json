@@ -1,0 +1,14 @@
+{
+ "trials": 300,
+ "pairs": 120,
+ "inferences": 12173,
+ "assigned": 132,
+ "received": 123,
+ "commands": 228,
+ "early": 67,
+ "ticks": 108887,
+ "late": 14,
+ "clean12": 11,
+ "clean20": 63,
+ "strict": 44
+}

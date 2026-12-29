@@ -1,0 +1,109 @@
+model,split,scene,grip,pair,solo,astra,received,solo_clean,astra_clean,solo_strict,astra_strict
+pi05,familiar,B0,adaptive,VLA + local + Astra,P078,P001,0,0,0,0,0
+pi05,familiar,B0,fixed,VLA + local + Astra,P077,P002,0,0,0,0,0
+pi05,familiar,B1,fixed,VLA + local + Astra,P080,P003,1,0,0,0,0
+pi05,familiar,B1,adaptive,VLA + local + Astra,P079,P004,1,0,0,0,0
+pi05,familiar,B2,adaptive,VLA + local + Astra,P082,P005,1,0,0,0,0
+pi05,familiar,B2,fixed,VLA + local + Astra,P081,P006,1,0,0,0,0
+pi05,familiar,C0,fixed,VLA + local + Astra,P084,P007,1,0,0,0,0
+pi05,familiar,C0,adaptive,VLA + local + Astra,P083,P008,1,0,0,0,0
+pi05,familiar,C1,adaptive,VLA + local + Astra,P086,P009,1,0,1,0,1
+pi05,familiar,C1,fixed,VLA + local + Astra,P085,P010,1,0,1,0,1
+pi05,familiar,C2,fixed,VLA + local + Astra,P088,P011,1,1,1,0,0
+pi05,familiar,C2,adaptive,VLA + local + Astra,P087,P012,1,1,1,0,1
+pi05,unseen,B3,adaptive,VLA + local + Astra,P090,P013,1,0,0,0,0
+pi05,unseen,B3,fixed,VLA + local + Astra,P089,P014,1,0,0,0,0
+pi05,unseen,B4,fixed,VLA + local + Astra,P092,P015,1,0,1,0,1
+pi05,unseen,B4,adaptive,VLA + local + Astra,P091,P016,1,0,1,0,1
+pi05,unseen,B5,adaptive,VLA + local + Astra,P094,P017,1,0,0,0,0
+pi05,unseen,B5,fixed,VLA + local + Astra,P093,P018,1,0,0,0,0
+pi05,unseen,C3,fixed,VLA + local + Astra,P096,P019,1,0,0,0,0
+pi05,unseen,C3,adaptive,VLA + local + Astra,P095,P020,1,0,1,0,1
+pi05,unseen,C4,adaptive,VLA + local + Astra,P098,P021,1,1,1,0,0
+pi05,unseen,C4,fixed,VLA + local + Astra,P097,P022,1,1,1,0,0
+pi05,unseen,C5,fixed,VLA + local + Astra,P100,P023,1,1,1,0,0
+pi05,unseen,C5,adaptive,VLA + local + Astra,P099,P024,1,0,1,0,1
+pi05,familiar,B0,control,VLA + Astra minimal,P065,P025,1,0,0,,
+pi05,familiar,B1,control,VLA + Astra minimal,P066,P026,1,0,0,,
+pi05,familiar,B2,control,VLA + Astra minimal,P067,P027,1,0,0,,
+pi05,familiar,C0,control,VLA + Astra minimal,P068,P028,1,0,0,,
+pi05,familiar,C1,control,VLA + Astra minimal,P069,P029,1,0,0,,
+pi05,familiar,C2,control,VLA + Astra minimal,P070,P030,1,0,0,,
+pi05,unseen,B3,control,VLA + Astra minimal,P071,P031,1,0,0,,
+pi05,unseen,B4,control,VLA + Astra minimal,P072,P032,1,0,0,,
+pi05,unseen,B5,control,VLA + Astra minimal,P073,P033,1,0,0,,
+pi05,unseen,C3,control,VLA + Astra minimal,P074,P034,1,0,0,,
+pi05,unseen,C4,control,VLA + Astra minimal,P075,P035,1,0,0,,
+pi05,unseen,C5,control,VLA + Astra minimal,P076,P036,1,0,0,,
+versal9b,familiar,B0,fixed,VLA + local + Astra,N078,N041,1,0,0,0,0
+versal9b,familiar,B0,adaptive,VLA + local + Astra,N077,N042,1,0,0,0,0
+versal9b,familiar,B1,adaptive,VLA + local + Astra,N080,N043,1,0,0,0,0
+versal9b,familiar,B1,fixed,VLA + local + Astra,N079,N044,1,0,0,0,0
+versal9b,familiar,B2,fixed,VLA + local + Astra,N082,N045,1,0,0,0,0
+versal9b,familiar,B2,adaptive,VLA + local + Astra,N081,N046,1,0,0,0,0
+versal9b,familiar,C0,adaptive,VLA + local + Astra,N084,N047,1,0,0,0,0
+versal9b,familiar,C0,fixed,VLA + local + Astra,N083,N048,1,0,0,0,0
+versal9b,familiar,C1,fixed,VLA + local + Astra,N086,N049,1,0,1,0,1
+versal9b,familiar,C1,adaptive,VLA + local + Astra,N085,N050,1,0,1,0,1
+versal9b,familiar,C2,adaptive,VLA + local + Astra,N088,N051,1,0,0,0,0
+versal9b,familiar,C2,fixed,VLA + local + Astra,N087,N052,1,0,1,0,1
+versal9b,unseen,B3,fixed,VLA + local + Astra,N090,N053,1,0,0,0,0
+versal9b,unseen,B3,adaptive,VLA + local + Astra,N089,N054,1,0,0,0,0
+versal9b,unseen,B4,adaptive,VLA + local + Astra,N092,N055,1,0,0,0,0
+versal9b,unseen,B4,fixed,VLA + local + Astra,N091,N056,1,0,0,0,0
+versal9b,unseen,B5,fixed,VLA + local + Astra,N094,N057,1,0,0,0,0
+versal9b,unseen,B5,adaptive,VLA + local + Astra,N093,N058,1,0,0,0,0
+versal9b,unseen,C3,adaptive,VLA + local + Astra,N096,N059,1,0,0,0,0
+versal9b,unseen,C3,fixed,VLA + local + Astra,N095,N060,1,0,1,0,1
+versal9b,unseen,C4,fixed,VLA + local + Astra,N098,N061,1,0,1,0,0
+versal9b,unseen,C4,adaptive,VLA + local + Astra,N097,N062,1,0,1,0,1
+versal9b,unseen,C5,adaptive,VLA + local + Astra,N100,N063,1,0,1,0,1
+versal9b,unseen,C5,fixed,VLA + local + Astra,N099,N064,1,0,1,0,1
+versal9b,familiar,B0,control,VLA + Astra minimal,N029,N065,1,0,0,,
+versal9b,familiar,B1,control,VLA + Astra minimal,N030,N066,1,0,0,,
+versal9b,familiar,B2,control,VLA + Astra minimal,N031,N067,1,0,0,,
+versal9b,familiar,C0,control,VLA + Astra minimal,N032,N068,1,0,0,,
+versal9b,familiar,C1,control,VLA + Astra minimal,N033,N069,1,0,0,,
+versal9b,familiar,C2,control,VLA + Astra minimal,N034,N070,1,0,0,,
+versal9b,unseen,B3,control,VLA + Astra minimal,N035,N071,1,0,0,,
+versal9b,unseen,B4,control,VLA + Astra minimal,N036,N072,1,0,0,,
+versal9b,unseen,B5,control,VLA + Astra minimal,N037,N073,1,0,0,,
+versal9b,unseen,C3,control,VLA + Astra minimal,N038,N074,1,0,0,,
+versal9b,unseen,C4,control,VLA + Astra minimal,N039,N075,1,0,0,,
+versal9b,unseen,C5,control,VLA + Astra minimal,N040,N076,1,0,0,,
+versal16b,familiar,B0,adaptive,VLA + local + Astra,X034,X065,1,0,0,0,0
+versal16b,familiar,B0,fixed,VLA + local + Astra,X033,X066,1,0,0,0,0
+versal16b,familiar,B1,fixed,VLA + local + Astra,X036,X067,0,0,0,0,0
+versal16b,familiar,B1,adaptive,VLA + local + Astra,X035,X068,1,0,0,0,0
+versal16b,familiar,B2,adaptive,VLA + local + Astra,X038,X069,1,0,0,0,0
+versal16b,familiar,B2,fixed,VLA + local + Astra,X037,X070,1,0,0,0,0
+versal16b,familiar,C0,fixed,VLA + local + Astra,X040,X071,1,0,1,0,1
+versal16b,familiar,C0,adaptive,VLA + local + Astra,X039,X072,1,0,1,0,1
+versal16b,familiar,C1,adaptive,VLA + local + Astra,X042,X073,0,1,0,1,0
+versal16b,familiar,C1,fixed,VLA + local + Astra,X041,X074,1,1,1,1,1
+versal16b,familiar,C2,fixed,VLA + local + Astra,X044,X075,1,0,1,0,0
+versal16b,familiar,C2,adaptive,VLA + local + Astra,X043,X076,1,0,1,0,0
+versal16b,unseen,B3,adaptive,VLA + local + Astra,X046,X077,1,0,0,0,0
+versal16b,unseen,B3,fixed,VLA + local + Astra,X045,X078,1,0,0,0,0
+versal16b,unseen,B4,fixed,VLA + local + Astra,X048,X079,1,0,0,0,0
+versal16b,unseen,B4,adaptive,VLA + local + Astra,X047,X080,1,0,0,0,0
+versal16b,unseen,B5,adaptive,VLA + local + Astra,X050,X081,1,0,0,0,0
+versal16b,unseen,B5,fixed,VLA + local + Astra,X049,X082,1,0,0,0,0
+versal16b,unseen,C3,fixed,VLA + local + Astra,X052,X083,1,0,1,0,1
+versal16b,unseen,C3,adaptive,VLA + local + Astra,X051,X084,1,0,1,0,1
+versal16b,unseen,C4,adaptive,VLA + local + Astra,X054,X085,1,0,1,0,1
+versal16b,unseen,C4,fixed,VLA + local + Astra,X053,X086,1,0,1,0,1
+versal16b,unseen,C5,fixed,VLA + local + Astra,X056,X087,1,1,1,1,1
+versal16b,unseen,C5,adaptive,VLA + local + Astra,X055,X088,1,0,1,0,1
+versal16b,familiar,B0,control,VLA + Astra minimal,X021,X089,1,0,0,,
+versal16b,familiar,B1,control,VLA + Astra minimal,X022,X090,1,0,0,,
+versal16b,familiar,B2,control,VLA + Astra minimal,X023,X091,1,0,0,,
+versal16b,familiar,C0,control,VLA + Astra minimal,X024,X092,1,0,0,,
+versal16b,familiar,C1,control,VLA + Astra minimal,X025,X093,1,0,0,,
+versal16b,familiar,C2,control,VLA + Astra minimal,X026,X094,1,0,0,,
+versal16b,unseen,B3,control,VLA + Astra minimal,X027,X095,1,0,0,,
+versal16b,unseen,B4,control,VLA + Astra minimal,X028,X096,1,0,0,,
+versal16b,unseen,B5,control,VLA + Astra minimal,X029,X097,1,0,0,,
+versal16b,unseen,C3,control,VLA + Astra minimal,X030,X098,1,0,0,,
+versal16b,unseen,C4,control,VLA + Astra minimal,X031,X099,1,0,0,,
+versal16b,unseen,C5,control,VLA + Astra minimal,X032,X100,1,0,0,,
