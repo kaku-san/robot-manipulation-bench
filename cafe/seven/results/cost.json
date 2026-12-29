@@ -1,0 +1,70 @@
+{
+  "workers": {
+    "P initial": {
+      "stage": "COMPLETED",
+      "start_utc": "2026-12-29 03:17:43.424000+00:00",
+      "finish_utc": "2026-12-29 04:00:05.248000+00:00",
+      "rate_usd_per_hour": 2.75,
+      "estimated_usd": 1.94167
+    },
+    "N initial": {
+      "stage": "ERROR",
+      "start_utc": "2026-12-29 03:17:50.051000+00:00",
+      "finish_utc": "2026-12-29 03:44:00.175000+00:00",
+      "rate_usd_per_hour": 2.75,
+      "estimated_usd": 1.1994
+    },
+    "X initial": {
+      "stage": "ERROR",
+      "start_utc": "2026-12-29 03:21:20.341000+00:00",
+      "finish_utc": "2026-12-29 03:49:29.996000+00:00",
+      "rate_usd_per_hour": 2.75,
+      "estimated_usd": 1.29071
+    },
+    "P recovery 1": {
+      "stage": "COMPLETED",
+      "start_utc": "2026-12-29 11:47:17.032000+00:00",
+      "finish_utc": "2026-12-29 12:10:54.773000+00:00",
+      "rate_usd_per_hour": 2.75,
+      "estimated_usd": 1.083
+    },
+    "N recovery 1": {
+      "stage": "ERROR",
+      "start_utc": "2026-12-29 11:47:09.116000+00:00",
+      "finish_utc": "2026-12-29 11:58:24.801000+00:00",
+      "rate_usd_per_hour": 2.75,
+      "estimated_usd": 0.51615
+    },
+    "X recovery 1": {
+      "stage": "ERROR",
+      "start_utc": "2026-12-29 11:47:51.495000+00:00",
+      "finish_utc": "2026-12-29 12:01:33.784000+00:00",
+      "rate_usd_per_hour": 2.75,
+      "estimated_usd": 0.62814
+    },
+    "P recovery 2": {
+      "stage": "COMPLETED",
+      "start_utc": "2026-12-29 12:51:44.454000+00:00",
+      "finish_utc": "2026-12-29 13:09:12.442000+00:00",
+      "rate_usd_per_hour": 2.75,
+      "estimated_usd": 0.80055
+    },
+    "N recovery 2": {
+      "stage": "COMPLETED",
+      "start_utc": "2026-12-29 12:50:17.680000+00:00",
+      "finish_utc": "2026-12-29 13:12:35.769000+00:00",
+      "rate_usd_per_hour": 2.75,
+      "estimated_usd": 1.02215
+    },
+    "X recovery 2": {
+      "stage": "COMPLETED",
+      "start_utc": "2026-12-29 12:51:41.414000+00:00",
+      "finish_utc": "2026-12-29 13:17:27.712000+00:00",
+      "rate_usd_per_hour": 2.75,
+      "estimated_usd": 1.1812
+    }
+  },
+  "gpu": "RTX PRO 6000",
+  "estimated_usd": 9.663,
+  "basis": "Reported GPU job start and finish time at the launch rate, including interrupted jobs. Excludes subscription, local computation and tax. Not an invoice."
+}

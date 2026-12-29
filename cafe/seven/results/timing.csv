@@ -1,0 +1,4 @@
+model,engine,trials,queries,median_ms,p95_ms,median_apply_ms,p95_apply_ms,late_ticks,ticks
+pi05,JAX,108,9498,67.28,70.59,100.0,100.0,0,38017
+versal9b,decoder_graph,108,5381,328.09,333.61,350.0,350.0,0,40534
+versal16b,baseline,108,927,1966.73,2019.76,2000.0,2050.0,28,40255

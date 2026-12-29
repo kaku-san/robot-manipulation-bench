@@ -1,0 +1,21 @@
+subset,metric,n,left,right,both,neither,only_left,only_right
+assigned,clean20,72,30,34,30,38,0,4
+assigned,strict,72,21,20,17,48,4,3
+assigned,clean12,72,2,0,0,70,2,0
+assigned,lift,72,72,72,72,0,0,0
+both applied,clean20,72,30,34,30,38,0,4
+both applied,strict,72,21,20,17,48,4,3
+both applied,clean12,72,2,0,0,70,2,0
+both applied,lift,72,72,72,72,0,0,0
+identical instruction and pace,clean20,12,0,1,0,11,0,1
+identical instruction and pace,strict,12,0,0,0,12,0,0
+identical instruction and pace,clean12,12,0,0,0,12,0,0
+identical instruction and pace,lift,12,12,12,12,0,0,0
+different instruction or pace,clean20,60,30,33,30,27,0,3
+different instruction or pace,strict,60,21,20,17,36,4,3
+different instruction or pace,clean12,60,2,0,0,58,2,0
+different instruction or pace,lift,60,60,60,60,0,0,0
+unmatched,clean20,0,0,0,0,0,0,0
+unmatched,strict,0,0,0,0,0,0,0
+unmatched,clean12,0,0,0,0,0,0,0
+unmatched,lift,0,0,0,0,0,0,0

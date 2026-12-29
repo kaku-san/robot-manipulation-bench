@@ -1,0 +1,143 @@
+run,setup,model,scene,split,kind,grip,clean20,strict,attempt,loss_s,stage,weighed,warning,prediction,verified_s,load_s,hold_passed_s,first_speed_stage_s,first_brake_s,first_forecast_s,ms_after_weigh,forecast_lead_ms,brake_lead_ms
+P001,P3,pi05,B0,familiar,bottle,adaptive,0,0,1,11.35,after hold before zone,1,1,0,3.55,3.9,5.95,5.95,4.1,,7450,,7250
+P002,P3,pi05,B0,familiar,bottle,fixed,0,0,1,13.45,after hold before zone,1,1,0,3.55,3.9,6.15,6.15,4.9,,9550,,8550
+P003,P3,pi05,B1,familiar,bottle,fixed,0,0,1,8.8,before hold passed,1,1,0,6.85,7.2,,,8.45,,1600,,350
+P004,P3,pi05,B1,familiar,bottle,adaptive,0,0,1,8.25,before hold passed,1,1,0,6.85,7.2,,,8.15,,1050,,100
+P004,P3,pi05,B1,familiar,bottle,adaptive,0,0,2,19.8,after hold before zone,1,1,0,10.9,11.25,13.05,13.05,12.4,,8550,,7400
+P005,P3,pi05,B2,familiar,bottle,adaptive,0,0,1,5.7,before hold passed,1,1,0,2.95,3.3,,,4.45,,2400,,1250
+P005,P3,pi05,B2,familiar,bottle,adaptive,0,0,2,15.0,after hold before zone,1,1,0,7.95,8.3,9.95,9.95,11.55,,6700,,3450
+P006,P3,pi05,B2,familiar,bottle,fixed,1,0,1,5.9,before hold passed,1,1,0,2.95,3.3,,,3.4,,2600,,2500
+P006,P3,pi05,B2,familiar,bottle,fixed,1,0,2,17.95,after hold before zone,1,1,0,8.2,8.55,10.2,10.2,12.6,,9400,,5350
+P007,P3,pi05,C0,familiar,cup,fixed,0,0,1,10.05,after hold before zone,1,1,0,3.15,3.5,5.15,5.15,6.65,,6550,,3400
+P008,P3,pi05,C0,familiar,cup,adaptive,0,0,1,8.2,after hold before zone,1,1,1,3.15,3.5,5.15,5.15,5.85,5.6,4700,2600,2350
+P009,P3,pi05,C1,familiar,cup,adaptive,0,0,1,16.95,after hold before zone,1,1,0,3.3,3.65,14.15,14.15,4.05,,13300,,12900
+P013,P3,pi05,B3,unseen,bottle,adaptive,0,0,1,8.5,before hold passed,1,1,0,6.6,6.95,,,7.85,,1550,,650
+P014,P3,pi05,B3,unseen,bottle,fixed,0,0,1,9.55,before hold passed,1,1,0,6.6,6.95,,,8.2,,2600,,1350
+P014,P3,pi05,B3,unseen,bottle,fixed,0,0,2,15.8,after hold before zone,1,1,0,12.05,14.05,14.05,14.05,12.35,,1750,,3450
+P014,P3,pi05,B3,unseen,bottle,fixed,0,0,3,19.7,before hold passed,0,1,0,18.8,,,,18.95,,,,750
+P020,P3,pi05,C3,unseen,cup,adaptive,0,0,1,14.5,after hold before zone,1,1,1,3.3,3.65,12.1,12.1,3.75,12.65,10850,1850,10750
+P024,P3,pi05,C5,unseen,cup,adaptive,1,0,1,11.4,after hold before zone,1,1,0,4.2,4.55,6.2,6.2,8.4,,6850,,3000
+P038,A,direct,B0,familiar,bottle,adaptive,0,0,1,16.85,after hold before zone,1,1,0,11.3,11.65,13.55,13.55,12.4,,5200,,4450
+P039,A,direct,C0,familiar,cup,adaptive,0,0,1,18.3,after hold before zone,1,1,0,10.55,10.9,12.55,12.55,15.75,,7400,,2550
+P042,A,direct,B3,unseen,bottle,adaptive,0,0,1,15.8,before hold passed,1,1,0,14.05,14.4,,,15.4,,1400,,400
+P045,L,local,B0,familiar,bottle,fixed,0,0,1,12.1,after hold before zone,1,1,0,3.15,3.5,5.15,5.15,3.9,,8600,,8200
+P046,L,local,B0,familiar,bottle,adaptive,0,0,1,10.7,after hold before zone,1,1,0,3.15,3.5,5.3,5.3,4.2,,7200,,6500
+P047,L,local,C0,familiar,cup,adaptive,0,0,1,9.2,after hold before zone,1,1,1,3.0,3.35,5.0,5.0,6.6,8.5,5850,700,2600
+P048,L,local,C0,familiar,cup,fixed,0,0,1,8.25,after hold before zone,1,1,0,3.0,3.35,5.0,5.0,7.65,,4900,,600
+P051,L,local,C3,unseen,cup,adaptive,1,0,1,11.6,after hold before zone,1,1,1,2.9,3.25,4.9,4.9,8.7,8.6,8350,3000,2900
+P077,P2,pi05,B0,familiar,bottle,fixed,0,0,1,13.4,after hold before zone,1,1,0,3.55,3.9,5.8,5.8,4.75,,9500,,8650
+P078,P2,pi05,B0,familiar,bottle,adaptive,0,0,1,11.45,after hold before zone,1,1,0,3.55,3.9,6.15,6.15,4.35,,7550,,7100
+P081,P2,pi05,B2,familiar,bottle,fixed,1,0,1,5.75,before hold passed,1,1,0,2.95,3.3,,,3.3,,2450,,2450
+P081,P2,pi05,B2,familiar,bottle,fixed,1,0,2,17.6,after hold before zone,1,1,0,8.05,8.4,10.05,10.05,12.35,,9200,,5250
+P082,P2,pi05,B2,familiar,bottle,adaptive,1,0,1,5.5,before hold passed,1,1,0,2.95,3.3,,,4.25,,2200,,1250
+P082,P2,pi05,B2,familiar,bottle,adaptive,1,0,2,15.3,after hold before zone,1,1,0,7.75,8.1,9.75,9.75,11.4,,7200,,3900
+P083,P2,pi05,C0,familiar,cup,adaptive,0,0,1,8.2,after hold before zone,1,1,0,3.15,3.5,5.15,5.15,6.25,,4700,,1950
+P084,P2,pi05,C0,familiar,cup,fixed,0,0,1,10.4,after hold before zone,1,1,0,3.15,3.5,5.15,5.15,7.65,,6900,,2750
+P089,P2,pi05,B3,unseen,bottle,fixed,0,0,1,9.65,after hold before zone,1,1,0,6.6,6.95,8.6,8.6,8.95,,2700,,700
+P090,P2,pi05,B3,unseen,bottle,adaptive,0,0,1,8.5,before hold passed,1,1,0,6.6,6.95,,,7.6,,1550,,900
+P091,P2,pi05,B4,unseen,bottle,adaptive,0,0,1,12.0,before hold passed,1,1,0,6.65,7.65,,,6.9,,4350,,5100
+P095,P2,pi05,C3,unseen,cup,adaptive,0,0,1,14.9,after hold before zone,1,1,0,3.3,3.65,12.35,12.35,3.8,,11250,,11100
+P098,P2,pi05,C4,unseen,cup,adaptive,1,0,1,12.9,after entering zone,1,1,0,3.05,3.4,5.05,5.05,6.95,,9500,,5950
+P099,P2,pi05,C5,unseen,cup,adaptive,1,0,1,12.25,after hold before zone,1,1,0,4.2,4.55,6.2,6.2,8.3,,7700,,3950
+P100,P2,pi05,C5,unseen,cup,fixed,1,0,1,15.1,after entering zone,1,1,0,4.2,4.55,6.2,6.2,8.85,,10550,,6250
+P101,P7,pi05,B0,familiar,bottle,adaptive,0,0,1,11.45,after hold before zone,1,1,0,3.55,3.9,6.15,6.15,4.35,,7550,,7100
+P102,P7,pi05,B0,familiar,bottle,fixed,0,0,1,13.4,after hold before zone,1,1,0,3.55,3.9,5.8,5.8,4.75,,9500,,8650
+P103,P7,pi05,B1,familiar,bottle,fixed,0,0,1,8.85,before hold passed,1,1,0,6.85,7.2,,,8.1,,1650,,750
+P104,P7,pi05,B1,familiar,bottle,adaptive,0,0,1,8.25,before hold passed,1,1,0,6.85,7.2,,,8.15,,1050,,100
+P105,P7,pi05,B2,familiar,bottle,adaptive,1,0,1,5.5,before hold passed,1,1,0,2.95,3.3,,,4.25,,2200,,1250
+P105,P7,pi05,B2,familiar,bottle,adaptive,1,0,2,15.3,after hold before zone,1,1,0,7.75,8.1,9.75,9.75,11.4,,7200,,3900
+P106,P7,pi05,B2,familiar,bottle,fixed,1,0,1,5.75,before hold passed,1,1,0,2.95,3.3,,,3.3,,2450,,2450
+P106,P7,pi05,B2,familiar,bottle,fixed,1,0,2,17.6,after hold before zone,1,1,0,8.05,8.4,10.05,10.05,12.35,,9200,,5250
+P107,P7,pi05,C0,familiar,cup,fixed,0,0,1,10.4,after hold before zone,1,1,0,3.15,3.5,5.15,5.15,7.65,,6900,,2750
+P108,P7,pi05,C0,familiar,cup,adaptive,0,0,1,8.2,after hold before zone,1,1,0,3.15,3.5,5.15,5.15,6.25,,4700,,1950
+P113,P7,pi05,B3,unseen,bottle,adaptive,0,0,1,8.5,before hold passed,1,1,0,6.6,6.95,,,7.6,,1550,,900
+P114,P7,pi05,B3,unseen,bottle,fixed,0,0,1,9.65,after hold before zone,1,1,0,6.6,6.95,8.6,8.6,8.95,,2700,,700
+P116,P7,pi05,B4,unseen,bottle,adaptive,0,0,1,12.0,before hold passed,1,1,0,6.65,7.65,,,6.9,,4350,,5100
+P120,P7,pi05,C3,unseen,cup,adaptive,0,0,1,14.9,after hold before zone,1,1,0,3.3,3.65,12.35,12.35,3.8,,11250,,11100
+P124,P7,pi05,C5,unseen,cup,adaptive,1,0,1,12.25,after hold before zone,1,1,0,4.2,4.55,6.2,6.2,8.3,,7700,,3950
+N013,L,local,B1,familiar,bottle,adaptive,1,0,1,13.55,after hold before zone,1,1,0,2.65,3.0,4.65,4.65,6.5,,10550,,7050
+N017,L,local,B4,unseen,bottle,adaptive,0,0,1,11.15,after hold before zone,1,1,0,2.8,3.15,4.8,4.8,7.8,,8000,,3350
+N021,A,direct,B1,familiar,bottle,adaptive,0,0,1,19.05,after hold before zone,1,1,0,12.1,12.45,14.1,14.1,15.9,,6600,,3150
+N041,N3,versal9b,B0,familiar,bottle,fixed,0,0,1,7.35,before hold passed,1,1,0,4.75,5.1,,,5.8,,2250,,1550
+N041,N3,versal9b,B0,familiar,bottle,fixed,0,0,2,16.55,after hold before zone,1,1,0,10.1,10.45,12.1,12.1,12.65,,6100,,3900
+N042,N3,versal9b,B0,familiar,bottle,adaptive,0,0,1,7.45,before hold passed,1,1,0,4.75,5.1,,,6.35,,2350,,1100
+N042,N3,versal9b,B0,familiar,bottle,adaptive,0,0,2,16.25,after hold before zone,1,1,0,10.2,10.55,12.35,12.35,11.5,,5700,,4750
+N043,N3,versal9b,B1,familiar,bottle,adaptive,0,0,1,12.45,after hold before zone,1,1,0,3.15,3.5,5.15,5.15,7.0,,8950,,5450
+N045,N3,versal9b,B2,familiar,bottle,fixed,1,0,1,6.25,before hold passed,1,1,0,3.15,3.5,,,3.55,,2750,,2700
+N045,N3,versal9b,B2,familiar,bottle,fixed,1,0,2,17.4,after hold before zone,1,1,0,8.5,8.85,10.5,10.5,12.7,,8550,,4700
+N046,N3,versal9b,B2,familiar,bottle,adaptive,0,0,1,5.7,before hold passed,1,1,0,3.15,3.5,,,3.7,,2200,,2000
+N046,N3,versal9b,B2,familiar,bottle,adaptive,0,0,2,15.15,after hold before zone,1,1,0,7.95,8.3,9.95,9.95,11.8,,6850,,3350
+N048,N3,versal9b,C0,familiar,cup,fixed,0,0,1,12.35,after hold before zone,1,1,0,6.0,6.35,8.0,8.0,10.95,,6000,,1400
+N050,N3,versal9b,C1,familiar,cup,adaptive,0,0,1,15.1,after hold before zone,1,1,0,3.8,4.15,12.25,12.25,4.25,,10950,,10850
+N053,N3,versal9b,B3,unseen,bottle,fixed,0,0,1,12.95,before hold passed,1,1,0,10.25,10.6,,,10.65,,2350,,2300
+N054,N3,versal9b,B3,unseen,bottle,adaptive,0,0,1,8.5,before hold passed,1,1,0,6.45,6.8,,,7.95,,1700,,550
+N055,N3,versal9b,B4,unseen,bottle,adaptive,0,0,1,8.75,before hold passed,1,1,0,6.45,6.8,,,7.25,,1950,,1500
+N062,N3,versal9b,C4,unseen,cup,adaptive,1,0,1,15.35,after hold before zone,1,1,0,7.55,7.9,9.55,9.55,12.0,,7450,,3350
+N063,N3,versal9b,C5,unseen,cup,adaptive,1,0,1,14.4,after hold before zone,1,1,0,6.85,7.2,8.85,8.85,11.3,,7200,,3100
+N078,N2,versal9b,B0,familiar,bottle,fixed,0,0,1,7.35,before hold passed,1,1,0,4.75,5.1,,,5.8,,2250,,1550
+N078,N2,versal9b,B0,familiar,bottle,fixed,0,0,2,16.55,after hold before zone,1,1,0,10.1,10.45,12.1,12.1,12.65,,6100,,3900
+N080,N2,versal9b,B1,familiar,bottle,adaptive,0,0,1,12.45,after hold before zone,1,1,0,3.15,3.5,5.15,5.15,7.0,,8950,,5450
+N081,N2,versal9b,B2,familiar,bottle,adaptive,0,0,1,5.7,before hold passed,1,1,0,3.15,3.5,,,3.7,,2200,,2000
+N081,N2,versal9b,B2,familiar,bottle,adaptive,0,0,2,15.15,after hold before zone,1,1,0,7.95,8.3,9.95,9.95,11.8,,6850,,3350
+N082,N2,versal9b,B2,familiar,bottle,fixed,1,0,1,6.25,before hold passed,1,1,0,3.15,3.5,,,3.55,,2750,,2700
+N082,N2,versal9b,B2,familiar,bottle,fixed,1,0,2,17.4,after hold before zone,1,1,0,8.5,8.85,10.5,10.5,12.7,,8550,,4700
+N085,N2,versal9b,C1,familiar,cup,adaptive,0,0,1,17.1,after hold before zone,1,1,0,3.6,3.95,14.5,14.5,4.25,,13150,,12850
+N101,N7,versal9b,B0,familiar,bottle,fixed,0,0,1,7.35,before hold passed,1,1,0,4.75,5.1,,,5.8,,2250,,1550
+N101,N7,versal9b,B0,familiar,bottle,fixed,0,0,2,16.55,after hold before zone,1,1,0,10.1,10.45,12.1,12.1,12.65,,6100,,3900
+N102,N7,versal9b,B0,familiar,bottle,adaptive,0,0,1,7.45,before hold passed,1,1,0,4.75,5.1,,,6.35,,2350,,1100
+N102,N7,versal9b,B0,familiar,bottle,adaptive,0,0,2,16.25,after hold before zone,1,1,0,10.2,10.55,12.35,12.35,11.5,,5700,,4750
+N103,N7,versal9b,B1,familiar,bottle,adaptive,0,0,1,12.45,after hold before zone,1,1,0,3.15,3.5,5.15,5.15,7.0,,8950,,5450
+N105,N7,versal9b,B2,familiar,bottle,fixed,1,0,1,6.25,before hold passed,1,1,0,3.15,3.5,,,3.55,,2750,,2700
+N105,N7,versal9b,B2,familiar,bottle,fixed,1,0,2,17.4,after hold before zone,1,1,0,8.5,8.85,10.5,10.5,12.7,,8550,,4700
+N106,N7,versal9b,B2,familiar,bottle,adaptive,0,0,1,5.7,before hold passed,1,1,0,3.15,3.5,,,3.7,,2200,,2000
+N106,N7,versal9b,B2,familiar,bottle,adaptive,0,0,2,15.15,after hold before zone,1,1,0,7.95,8.3,9.95,9.95,11.8,,6850,,3350
+N107,N7,versal9b,C0,familiar,cup,adaptive,1,0,1,16.9,after hold before zone,1,1,0,10.0,10.35,12.0,12.0,15.8,,6550,,1100
+N108,N7,versal9b,C0,familiar,cup,fixed,0,0,1,12.35,after hold before zone,1,1,0,6.0,6.35,8.0,8.0,10.95,,6000,,1400
+N110,N7,versal9b,C1,familiar,cup,adaptive,0,0,1,17.1,after hold before zone,1,1,0,3.6,3.95,14.5,14.5,4.25,,13150,,12850
+N113,N7,versal9b,B3,unseen,bottle,fixed,0,0,1,13.1,before hold passed,1,1,0,10.15,10.65,,,10.2,,2450,,2900
+N114,N7,versal9b,B3,unseen,bottle,adaptive,0,0,1,8.5,before hold passed,1,1,0,6.45,6.8,,,7.95,,1700,,550
+N115,N7,versal9b,B4,unseen,bottle,adaptive,0,0,1,8.75,before hold passed,1,1,0,6.45,6.8,,,7.25,,1950,,1500
+N116,N7,versal9b,B4,unseen,bottle,fixed,0,0,1,16.8,before hold passed,1,1,0,6.45,6.8,,,7.85,,10000,,8950
+X037,X2,versal16b,B2,familiar,bottle,fixed,0,0,1,7.65,before hold passed,1,1,0,4.3,4.65,,,6.25,,3000,,1400
+X038,X2,versal16b,B2,familiar,bottle,adaptive,0,0,1,11.9,after hold before zone,1,1,0,4.25,4.6,6.25,6.25,8.55,,7300,,3350
+X045,X2,versal16b,B3,unseen,bottle,fixed,0,0,1,8.4,before hold passed,1,1,0,6.3,6.65,,,7.3,,1750,,1100
+X046,X2,versal16b,B3,unseen,bottle,adaptive,0,0,1,7.9,before hold passed,1,1,0,6.4,6.75,,,7.0,,1150,,900
+X048,X2,versal16b,B4,unseen,bottle,fixed,0,0,1,14.05,before hold passed,1,1,0,6.55,7.3,,,6.7,,6750,,7350
+X049,X2,versal16b,B5,unseen,bottle,fixed,0,0,1,12.55,before hold passed,1,1,0,6.2,6.55,,,7.3,,6000,,5250
+X049,X2,versal16b,B5,unseen,bottle,fixed,0,0,2,16.85,before hold passed,1,1,0,15.0,15.95,,,15.2,,900,,1650
+X050,X2,versal16b,B5,unseen,bottle,adaptive,0,0,1,9.3,after hold before zone,1,1,0,6.2,6.55,8.2,8.2,8.55,,2750,,750
+X050,X2,versal16b,B5,unseen,bottle,adaptive,0,0,2,15.25,after hold before zone,1,1,0,11.95,12.3,13.95,13.95,14.6,,2950,,650
+X057,L,local,B2,familiar,bottle,fixed,1,0,1,6.1,before hold passed,1,1,0,2.85,3.85,,,3.15,,2250,,2950
+X057,L,local,B2,familiar,bottle,fixed,1,0,2,17.9,after hold before zone,1,1,0,8.3,8.65,10.3,10.3,12.65,,9250,,5250
+X058,L,local,B2,familiar,bottle,adaptive,0,0,1,5.45,before hold passed,1,1,0,2.85,3.2,,,3.3,,2250,,2150
+X058,L,local,B2,familiar,bottle,adaptive,0,0,3,18.75,after hold before zone,1,1,0,11.55,11.9,13.55,13.55,15.55,,6850,,3200
+X063,L,local,C5,unseen,cup,adaptive,0,0,1,12.05,after hold before zone,1,1,1,3.0,3.35,6.35,6.35,3.45,8.8,8700,3250,8600
+X065,X3,versal16b,B0,familiar,bottle,adaptive,0,0,1,18.9,after hold before zone,1,1,0,10.7,11.05,13.95,13.95,11.55,,7850,,7350
+X067,X3,versal16b,B1,familiar,bottle,fixed,0,0,1,9.0,before hold passed,1,1,0,6.95,7.3,,,8.6,,1700,,400
+X068,X3,versal16b,B1,familiar,bottle,adaptive,0,0,1,8.4,before hold passed,1,1,0,6.95,7.3,,,8.3,,1100,,100
+X069,X3,versal16b,B2,familiar,bottle,adaptive,0,0,1,6.95,before hold passed,1,1,0,4.35,4.7,,,6.1,,2250,,850
+X070,X3,versal16b,B2,familiar,bottle,fixed,0,0,1,8.1,after hold before zone,1,1,0,4.35,4.7,6.35,6.35,6.7,,3400,,1400
+X072,X3,versal16b,C0,familiar,cup,adaptive,0,0,1,12.5,after hold before zone,1,1,0,6.2,6.55,8.2,8.2,9.65,,5950,,2850
+X072,X3,versal16b,C0,familiar,cup,adaptive,0,0,2,18.2,before hold passed,1,1,1,14.8,15.15,,,16.15,16.05,3050,2150,2050
+X077,X3,versal16b,B3,unseen,bottle,adaptive,0,0,1,7.85,before hold passed,1,1,0,6.65,7.0,,,7.05,,850,,800
+X078,X3,versal16b,B3,unseen,bottle,fixed,0,0,1,8.7,before hold passed,1,1,0,6.6,6.95,,,8.05,,1750,,650
+X079,X3,versal16b,B4,unseen,bottle,fixed,0,0,1,8.1,before hold passed,1,1,0,6.5,6.85,,,6.9,,1250,,1200
+X080,X3,versal16b,B4,unseen,bottle,adaptive,0,0,1,6.8,before hold passed,0,1,0,6.55,,,,6.6,,,,200
+X081,X3,versal16b,B5,unseen,bottle,adaptive,0,0,1,9.2,after hold before zone,1,1,0,6.3,6.65,8.3,8.3,8.55,,2550,,650
+X081,X3,versal16b,B5,unseen,bottle,adaptive,0,0,2,15.3,after hold before zone,1,1,0,11.95,12.3,13.95,13.95,14.35,,3000,,950
+X082,X3,versal16b,B5,unseen,bottle,fixed,0,0,1,11.65,before hold passed,1,1,0,6.5,6.85,,,7.4,,4800,,4250
+X085,X3,versal16b,C4,unseen,cup,adaptive,0,0,1,15.1,after hold before zone,1,1,0,7.45,7.8,9.45,9.45,11.55,,7300,,3550
+X101,X7,versal16b,B0,familiar,bottle,adaptive,0,0,1,17.7,after hold before zone,1,1,0,10.6,10.95,13.3,13.3,11.15,,6750,,6550
+X102,X7,versal16b,B0,familiar,bottle,fixed,0,0,1,16.55,after hold before zone,1,1,0,9.9,10.25,12.15,12.15,11.85,,6300,,4700
+X103,X7,versal16b,B1,familiar,bottle,fixed,0,0,1,8.85,before hold passed,1,1,0,6.95,7.3,,,8.5,,1550,,350
+X104,X7,versal16b,B1,familiar,bottle,adaptive,0,0,1,8.35,before hold passed,1,1,0,6.95,7.3,,,8.15,,1050,,200
+X104,X7,versal16b,B1,familiar,bottle,adaptive,0,0,2,11.7,before hold passed,1,1,0,11.05,11.4,,,11.6,,300,,100
+X105,X7,versal16b,B2,familiar,bottle,adaptive,0,0,1,12.15,after hold before zone,1,1,0,4.25,4.6,6.25,6.25,8.5,,7550,,3650
+X106,X7,versal16b,B2,familiar,bottle,fixed,0,0,1,7.7,before hold passed,1,1,0,4.3,4.65,,,5.7,,3050,,2000
+X113,X7,versal16b,B3,unseen,bottle,adaptive,0,0,1,8.2,before hold passed,1,1,0,6.6,6.95,,,7.65,,1250,,550
+X114,X7,versal16b,B3,unseen,bottle,fixed,0,0,1,8.9,before hold passed,1,1,0,6.45,6.8,,,7.65,,2100,,1250
+X117,X7,versal16b,B5,unseen,bottle,adaptive,0,0,1,9.25,after hold before zone,1,1,0,6.2,6.55,8.2,8.2,8.55,,2700,,700
+X117,X7,versal16b,B5,unseen,bottle,adaptive,0,0,2,15.5,after hold before zone,1,1,0,11.95,12.3,13.95,13.95,14.75,,3200,,750
+X118,X7,versal16b,B5,unseen,bottle,fixed,0,0,1,12.35,before hold passed,1,1,0,6.2,6.55,,,7.45,,5800,,4900
+X121,X7,versal16b,C4,unseen,cup,adaptive,1,0,1,15.9,after hold before zone,1,1,0,7.45,7.8,9.45,9.45,12.6,,8100,,3300
+X124,X7,versal16b,C5,unseen,cup,adaptive,1,0,1,14.2,after hold before zone,1,1,1,7.05,7.4,9.05,9.05,11.7,11.7,6800,2500,2500

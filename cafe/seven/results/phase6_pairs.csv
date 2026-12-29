@@ -1,0 +1,301 @@
+run,setup,configuration,model,grip,scene,split,initial,p6_lift,p7_lift,p6_hold,p7_hold,p6_arrived,p7_arrived,p6_clean12,p7_clean12,p6_clean20,p7_clean20,p6_strict,p7_strict,p6_lost_grip,p7_lost_grip
+P001,P3,VLA + local + Astra,pi05,adaptive,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+P002,P3,VLA + local + Astra,pi05,fixed,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+P003,P3,VLA + local + Astra,pi05,fixed,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+P004,P3,VLA + local + Astra,pi05,adaptive,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+P005,P3,VLA + local + Astra,pi05,adaptive,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+P006,P3,VLA + local + Astra,pi05,fixed,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,1,1,0,0,0,0,1,0,0,1,1
+P007,P3,VLA + local + Astra,pi05,fixed,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+P008,P3,VLA + local + Astra,pi05,adaptive,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+P009,P3,VLA + local + Astra,pi05,adaptive,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,1,0,1,0,1,0,1,0,0,1
+P010,P3,VLA + local + Astra,pi05,fixed,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,1,1,1,1,1,1,1,1,0,0
+P011,P3,VLA + local + Astra,pi05,fixed,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,1,1,0,0,1,1,0,1,0,0
+P012,P3,VLA + local + Astra,pi05,adaptive,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+P013,P3,VLA + local + Astra,pi05,adaptive,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,1,1,1,0,0,0,0,0,0,0,0,0,1,1
+P014,P3,VLA + local + Astra,pi05,fixed,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+P015,P3,VLA + local + Astra,pi05,fixed,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,1,0,1,0,1,0,1,0,1,0,0,0
+P016,P3,VLA + local + Astra,pi05,adaptive,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,1,0,1,0,1,0,1,0,1,0,0,0
+P017,P3,VLA + local + Astra,pi05,adaptive,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,1,1,1,1,0,0,0,0,0,0,0,0,1,0
+P018,P3,VLA + local + Astra,pi05,fixed,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,1,1,1,1,1,1,0,0,0,0,0,0,1,0
+P019,P3,VLA + local + Astra,pi05,fixed,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+P020,P3,VLA + local + Astra,pi05,adaptive,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,1,1,1,0,0,0,1,0,1,0,0,1
+P021,P3,VLA + local + Astra,pi05,adaptive,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,1,0,1,1,1,0,0,0,0
+P022,P3,VLA + local + Astra,pi05,fixed,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,1,0,0,1,1,0,0,0,0
+P023,P3,VLA + local + Astra,pi05,fixed,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,1,1,1,1,0,0,1,1,0,0,0,0
+P024,P3,VLA + local + Astra,pi05,adaptive,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,1,1,1,0,0,0,1,1,1,0,0,1
+P025,P6,VLA + Astra minimal,pi05,control,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,0,0,0,0,0,0,0,0,0,,,0,0
+P026,P6,VLA + Astra minimal,pi05,control,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,0,0,0,0,0,0,0,0,0,,,0,0
+P027,P6,VLA + Astra minimal,pi05,control,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,0,0,0,0,0,0,0,0,,,0,0
+P028,P6,VLA + Astra minimal,pi05,control,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,0,0,0,0,0,0,0,0,0,,,0,0
+P029,P6,VLA + Astra minimal,pi05,control,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,0,0,0,0,0,0,0,0,,,0,0
+P030,P6,VLA + Astra minimal,pi05,control,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,0,0,0,0,0,0,0,0,0,,,0,0
+P031,P6,VLA + Astra minimal,pi05,control,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,0,0,0,0,0,0,0,0,0,0,,,0,0
+P032,P6,VLA + Astra minimal,pi05,control,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,0,0,0,0,0,0,0,0,,,0,0
+P033,P6,VLA + Astra minimal,pi05,control,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,0,0,0,0,0,0,0,0,0,0,,,0,0
+P034,P6,VLA + Astra minimal,pi05,control,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,0,1,0,0,0,0,0,0,0,0,,,0,0
+P035,P6,VLA + Astra minimal,pi05,control,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,0,0,0,0,0,0,0,0,,,0,0
+P036,P6,VLA + Astra minimal,pi05,control,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,0,0,0,0,0,0,0,0,0,,,0,0
+P037,A,Astra + local,direct,fixed,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+P038,A,Astra + local,direct,adaptive,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+P039,A,Astra + local,direct,adaptive,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,1,0,1,0,0,0,0,0,0,0,0,0,1
+P040,A,Astra + local,direct,fixed,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,1,1,0,0,0,1,0,1,0,0,0
+P041,A,Astra + local,direct,fixed,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+P042,A,Astra + local,direct,adaptive,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,1,1,0,0,0,0,0,0,0,0,0,0,1,1
+P043,A,Astra + local,direct,adaptive,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+P044,A,Astra + local,direct,fixed,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+P045,L,Local only,local,fixed,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+P046,L,Local only,local,adaptive,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,1,1,1,0,0,0,1,0,0,0,0,1
+P047,L,Local only,local,adaptive,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,1,0,0,1,0,1,0,0,0,1,1
+P048,L,Local only,local,fixed,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,1,1,0,1,0,1,0,1,0,0,1
+P049,L,Local only,local,fixed,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+P050,L,Local only,local,adaptive,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+P051,L,Local only,local,adaptive,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,1,1,1,0,0,0,1,1,1,0,0,1
+P052,L,Local only,local,fixed,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+P053,P0,VLA original,pi05,control,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,0,0,0,0,0,0,0,0,,,0,0
+P054,P0,VLA original,pi05,control,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,0,0,0,0,0,0,0,0,,,0,0
+P055,P0,VLA original,pi05,control,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,0,0,0,0,0,0,0,0,,,0,0
+P056,P0,VLA original,pi05,control,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,0,0,0,0,0,0,0,0,,,0,0
+P057,P0,VLA original,pi05,control,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,0,0,0,0,0,0,0,0,,,0,0
+P058,P0,VLA original,pi05,control,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,0,0,0,0,0,0,0,0,0,,,0,0
+P059,P0,VLA original,pi05,control,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,0,1,0,0,0,0,0,0,0,0,,,0,0
+P060,P0,VLA original,pi05,control,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,0,0,0,0,0,0,0,0,0,,,0,0
+P061,P0,VLA original,pi05,control,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,1,1,0,0,0,0,0,0,0,0,,,0,0
+P062,P0,VLA original,pi05,control,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,0,0,0,0,0,0,0,0,,,0,0
+P063,P0,VLA original,pi05,control,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,0,0,0,0,0,0,1,1,,,0,0
+P064,P0,VLA original,pi05,control,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,0,0,0,0,0,0,0,0,,,0,0
+P065,P1,VLA timing fix,pi05,control,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,0,0,0,0,0,0,0,0,0,,,0,0
+P066,P1,VLA timing fix,pi05,control,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,0,0,0,0,0,0,0,0,,,0,0
+P067,P1,VLA timing fix,pi05,control,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,0,0,0,0,0,0,0,0,,,0,0
+P068,P1,VLA timing fix,pi05,control,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,0,0,0,0,0,0,0,0,0,,,0,0
+P069,P1,VLA timing fix,pi05,control,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,0,0,0,0,0,0,0,0,,,0,0
+P070,P1,VLA timing fix,pi05,control,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,0,0,0,0,0,0,0,0,0,,,0,0
+P071,P1,VLA timing fix,pi05,control,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,0,0,0,0,0,0,0,0,0,0,,,0,0
+P072,P1,VLA timing fix,pi05,control,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,0,0,0,0,0,0,0,0,,,0,0
+P073,P1,VLA timing fix,pi05,control,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,0,0,0,0,0,0,0,0,0,0,,,0,0
+P074,P1,VLA timing fix,pi05,control,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,0,0,0,0,0,0,0,0,,,0,0
+P075,P1,VLA timing fix,pi05,control,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,0,0,0,0,0,0,0,0,,,0,0
+P076,P1,VLA timing fix,pi05,control,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,0,0,0,0,0,0,0,0,0,,,0,0
+P077,P2,VLA + local,pi05,fixed,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+P078,P2,VLA + local,pi05,adaptive,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+P079,P2,VLA + local,pi05,adaptive,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+P080,P2,VLA + local,pi05,fixed,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+P081,P2,VLA + local,pi05,fixed,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,1,1,0,0,0,0,1,0,0,1,1
+P082,P2,VLA + local,pi05,adaptive,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,1,0,0,0,0,0,1,0,0,1,1
+P083,P2,VLA + local,pi05,adaptive,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+P084,P2,VLA + local,pi05,fixed,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+P085,P2,VLA + local,pi05,fixed,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+P086,P2,VLA + local,pi05,adaptive,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,0,1,0,0,0,0,0,0,0,0,0
+P087,P2,VLA + local,pi05,adaptive,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,1,1,0,0,1,0,0,0,0,0
+P088,P2,VLA + local,pi05,fixed,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,1,1,0,0,1,1,0,0,1,0
+P089,P2,VLA + local,pi05,fixed,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+P090,P2,VLA + local,pi05,adaptive,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+P091,P2,VLA + local,pi05,adaptive,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,1,0,1,0,0,0,0,0,0,0,0,1
+P092,P2,VLA + local,pi05,fixed,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,1,0,1,0,0,0,0,0,0,0,0,0
+P093,P2,VLA + local,pi05,fixed,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,1,1,1,1,1,1,0,0,0,0,0,0,1,0
+P094,P2,VLA + local,pi05,adaptive,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,1,1,1,1,0,1,0,0,0,0,0,0,1,0
+P095,P2,VLA + local,pi05,adaptive,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,1,1,1,0,0,0,0,0,0,0,1,1
+P096,P2,VLA + local,pi05,fixed,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+P097,P2,VLA + local,pi05,fixed,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,1,0,0,1,0,0,0,1,0
+P098,P2,VLA + local,pi05,adaptive,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,1,0,0,1,1,0,0,1,1
+P099,P2,VLA + local,pi05,adaptive,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,1,1,1,0,0,0,0,1,0,0,0,1
+P100,P2,VLA + local,pi05,fixed,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,1,1,1,1,0,0,1,1,0,0,1,1
+N001,N0,VLA original,versal9b,control,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,0,0,0,0,0,0,0,0,,,0,0
+N002,N0,VLA original,versal9b,control,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,0,0,0,0,0,0,0,0,,,0,0
+N003,N0,VLA original,versal9b,control,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,0,0,0,0,0,0,0,0,0,,,0,0
+N004,N0,VLA original,versal9b,control,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,0,0,0,0,0,0,0,0,0,,,0,0
+N005,N0,VLA original,versal9b,control,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,0,0,0,0,0,0,0,0,0,0,,,0,0
+N006,N0,VLA original,versal9b,control,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,1,0,0,0,0,0,0,0,0,,,0,0
+N007,N0,VLA original,versal9b,control,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,0,0,0,0,0,0,0,0,0,0,,,0,0
+N008,N0,VLA original,versal9b,control,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,0,0,0,0,0,0,0,0,0,0,,,0,0
+N009,N0,VLA original,versal9b,control,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,0,0,0,0,0,0,0,0,0,0,,,0,0
+N010,N0,VLA original,versal9b,control,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,0,0,0,0,0,0,0,0,0,0,,,0,0
+N011,N0,VLA original,versal9b,control,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,0,0,0,0,0,0,0,0,0,0,,,0,0
+N012,N0,VLA original,versal9b,control,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,0,0,0,0,0,0,0,0,0,0,,,0,0
+N013,L,Local only,local,adaptive,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,1,1,0,0,0,0,0,1,0,0,1,1
+N014,L,Local only,local,fixed,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,0,1,0,1,0,0,0,1,0,1,1,0
+N015,L,Local only,local,fixed,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,1,1,1,0,1,1,1,0,0,0
+N016,L,Local only,local,adaptive,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,1,1,1,1,1,1,1,1,0,0
+N017,L,Local only,local,adaptive,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,1,1,1,0,0,0,1,0,0,0,0,1
+N018,L,Local only,local,fixed,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,1,1,1,1,1,0,1,1,1,1,0,0
+N019,L,Local only,local,fixed,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,1,1,0,1,1,1,0,0,0
+N020,L,Local only,local,adaptive,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,1,1,1,1,1,1,1,0,0
+N021,A,Astra + local,direct,adaptive,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,1,0,1,0,0,0,0,0,0,0,0,0,1
+N022,A,Astra + local,direct,fixed,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,1,1,0,0,0,0,0,0,0,0,1,0
+N023,A,Astra + local,direct,fixed,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+N024,A,Astra + local,direct,adaptive,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,0,1,0,1,0,0,0,0,0,0,0,0,0
+N025,A,Astra + local,direct,adaptive,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,0,1,0,1,0,0,0,1,0,1,0,0,0
+N026,A,Astra + local,direct,fixed,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+N027,A,Astra + local,direct,fixed,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+N028,A,Astra + local,direct,adaptive,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,1,0,0,0,1,0,1,0,0
+N029,N1,VLA timing fix,versal9b,control,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,0,0,0,0,0,0,0,0,,,0,0
+N030,N1,VLA timing fix,versal9b,control,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,0,0,0,0,0,0,0,0,,,0,0
+N031,N1,VLA timing fix,versal9b,control,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,0,0,0,0,0,0,0,0,0,,,0,0
+N032,N1,VLA timing fix,versal9b,control,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,0,0,0,0,0,0,0,0,0,,,0,0
+N033,N1,VLA timing fix,versal9b,control,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,0,1,0,0,0,0,0,0,0,0,,,0,0
+N034,N1,VLA timing fix,versal9b,control,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,0,0,0,0,0,0,0,0,0,,,0,0
+N035,N1,VLA timing fix,versal9b,control,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,0,0,0,0,0,0,0,0,0,0,,,0,0
+N036,N1,VLA timing fix,versal9b,control,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,0,0,0,0,0,0,0,0,0,0,,,0,0
+N037,N1,VLA timing fix,versal9b,control,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,0,0,0,0,0,0,0,0,0,0,,,0,0
+N038,N1,VLA timing fix,versal9b,control,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,0,0,0,0,0,0,0,0,0,0,,,0,0
+N039,N1,VLA timing fix,versal9b,control,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,0,0,0,0,0,0,0,0,0,,,0,0
+N040,N1,VLA timing fix,versal9b,control,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,0,0,0,0,0,0,0,0,0,0,,,0,0
+N041,N3,VLA + local + Astra,versal9b,fixed,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+N042,N3,VLA + local + Astra,versal9b,adaptive,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,1,1,1,0,0,0,0,0,0,0,1,1
+N043,N3,VLA + local + Astra,versal9b,adaptive,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+N044,N3,VLA + local + Astra,versal9b,fixed,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,1,1,1,1,0,0,0,1,0,1,1,0
+N045,N3,VLA + local + Astra,versal9b,fixed,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,1,0,0,0,0,0,1,0,0,1,1
+N046,N3,VLA + local + Astra,versal9b,adaptive,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+N047,N3,VLA + local + Astra,versal9b,adaptive,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,0,1,0,1,0,0,0,1,0,1,1,0
+N048,N3,VLA + local + Astra,versal9b,fixed,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+N049,N3,VLA + local + Astra,versal9b,fixed,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+N050,N3,VLA + local + Astra,versal9b,adaptive,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,1,0,0,0,1,0,1,0,0,1
+N051,N3,VLA + local + Astra,versal9b,adaptive,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,1,1,0,0,0,1,0,1,0,0
+N052,N3,VLA + local + Astra,versal9b,fixed,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+N053,N3,VLA + local + Astra,versal9b,fixed,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+N054,N3,VLA + local + Astra,versal9b,adaptive,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+N055,N3,VLA + local + Astra,versal9b,adaptive,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,1,0,1,0,0,0,0,0,0,0,0,1
+N056,N3,VLA + local + Astra,versal9b,fixed,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+N057,N3,VLA + local + Astra,versal9b,fixed,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,1,1,0,1,0,1,0,0,0,1,0,1,0,0
+N058,N3,VLA + local + Astra,versal9b,adaptive,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,1,1,0,1,0,0,0,0,0,0,0,0,1,0
+N059,N3,VLA + local + Astra,versal9b,adaptive,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+N060,N3,VLA + local + Astra,versal9b,fixed,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+N061,N3,VLA + local + Astra,versal9b,fixed,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,1,0,0,1,1,0,1,0,0
+N062,N3,VLA + local + Astra,versal9b,adaptive,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,0,0,0,1,1,1,0,0,1
+N063,N3,VLA + local + Astra,versal9b,adaptive,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,1,1,1,0,0,0,1,1,1,0,0,1
+N064,N3,VLA + local + Astra,versal9b,fixed,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+N065,N6,VLA + Astra minimal,versal9b,control,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,0,0,0,0,0,0,0,0,,,0,0
+N066,N6,VLA + Astra minimal,versal9b,control,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,0,0,0,0,0,0,0,0,,,0,0
+N067,N6,VLA + Astra minimal,versal9b,control,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,0,0,0,0,0,0,0,0,0,,,0,0
+N068,N6,VLA + Astra minimal,versal9b,control,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,0,0,0,0,0,0,0,0,0,,,0,0
+N069,N6,VLA + Astra minimal,versal9b,control,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,0,0,0,0,0,0,0,0,0,0,,,0,0
+N070,N6,VLA + Astra minimal,versal9b,control,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,0,0,0,0,0,0,0,0,0,,,0,0
+N071,N6,VLA + Astra minimal,versal9b,control,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,0,0,0,0,0,0,0,0,0,0,,,0,0
+N072,N6,VLA + Astra minimal,versal9b,control,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,0,0,0,0,0,0,0,0,0,0,,,0,0
+N073,N6,VLA + Astra minimal,versal9b,control,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,0,0,0,0,0,0,0,0,0,0,,,0,0
+N074,N6,VLA + Astra minimal,versal9b,control,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,0,0,0,0,0,0,0,0,0,0,,,0,0
+N075,N6,VLA + Astra minimal,versal9b,control,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,0,0,0,0,0,0,0,0,0,0,,,0,0
+N076,N6,VLA + Astra minimal,versal9b,control,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,0,1,0,0,0,0,0,0,0,0,,,0,0
+N077,N2,VLA + local,versal9b,adaptive,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+N078,N2,VLA + local,versal9b,fixed,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,1,0,0,0,0,0,0,0,0,0,1
+N079,N2,VLA + local,versal9b,fixed,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,1,0,1,0,1,0,0,0,1,0,1,0,0
+N080,N2,VLA + local,versal9b,adaptive,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,1,0,1,0,0,0,0,0,0,0,0,0,1
+N081,N2,VLA + local,versal9b,adaptive,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,1,0,1,0,0,0,0,0,0,0,0,0,1
+N082,N2,VLA + local,versal9b,fixed,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,1,0,1,0,0,0,0,0,1,0,0,0,1
+N083,N2,VLA + local,versal9b,fixed,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,1,0,1,0,1,0,0,0,1,0,1,0,0
+N084,N2,VLA + local,versal9b,adaptive,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+N085,N2,VLA + local,versal9b,adaptive,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,0,1,0,1,0,0,0,0,0,0,0,0,0,1
+N086,N2,VLA + local,versal9b,fixed,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,0,1,0,1,0,1,0,0,0,1,0,1,0,0
+N087,N2,VLA + local,versal9b,fixed,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N088,N2,VLA + local,versal9b,adaptive,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N089,N2,VLA + local,versal9b,adaptive,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N090,N2,VLA + local,versal9b,fixed,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N091,N2,VLA + local,versal9b,fixed,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N092,N2,VLA + local,versal9b,adaptive,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N093,N2,VLA + local,versal9b,adaptive,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N094,N2,VLA + local,versal9b,fixed,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N095,N2,VLA + local,versal9b,fixed,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,0,1,0,1,0,1,0,0,0,1,0,1,0,0
+N096,N2,VLA + local,versal9b,adaptive,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,0,1,0,1,0,1,0,0,0,1,0,1,0,0
+N097,N2,VLA + local,versal9b,adaptive,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+N098,N2,VLA + local,versal9b,fixed,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,1,0,0,0,1,0,1,0,0
+N099,N2,VLA + local,versal9b,fixed,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N100,N2,VLA + local,versal9b,adaptive,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X001,A,Astra + local,direct,fixed,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+X002,A,Astra + local,direct,adaptive,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X003,A,Astra + local,direct,adaptive,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X004,A,Astra + local,direct,fixed,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,1,0,1,0,1,0,0,0,0,0,0,0,0
+X005,A,Astra + local,direct,fixed,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X006,A,Astra + local,direct,adaptive,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+X007,A,Astra + local,direct,adaptive,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,0,1,0,1,0,1,0,0,0,0,0,0,0,0
+X008,A,Astra + local,direct,fixed,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+X009,X0,VLA original,versal16b,control,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,0,0,0,0,0,0,0,0,,,0,0
+X010,X0,VLA original,versal16b,control,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,0,0,0,0,0,0,0,0,,,0,0
+X011,X0,VLA original,versal16b,control,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,0,0,0,0,0,0,0,0,0,,,0,0
+X012,X0,VLA original,versal16b,control,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,0,0,0,0,0,0,0,0,0,,,0,0
+X013,X0,VLA original,versal16b,control,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,0,0,0,0,0,0,0,0,0,,,0,0
+X014,X0,VLA original,versal16b,control,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,0,0,0,0,0,0,0,0,0,,,0,0
+X015,X0,VLA original,versal16b,control,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,0,0,0,0,0,0,0,0,0,0,,,0,0
+X016,X0,VLA original,versal16b,control,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,0,0,0,0,0,0,0,0,0,0,,,0,0
+X017,X0,VLA original,versal16b,control,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,0,0,0,0,0,0,0,0,0,0,,,0,0
+X018,X0,VLA original,versal16b,control,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,0,0,0,0,0,0,0,0,0,,,0,0
+X019,X0,VLA original,versal16b,control,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,0,0,0,0,0,0,0,0,0,0,,,0,0
+X020,X0,VLA original,versal16b,control,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,0,0,0,0,0,0,0,0,0,,,0,0
+X021,X1,VLA timing fix,versal16b,control,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,0,0,0,0,0,0,0,0,,,0,0
+X022,X1,VLA timing fix,versal16b,control,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,0,0,0,0,0,0,0,0,,,0,0
+X023,X1,VLA timing fix,versal16b,control,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,0,0,0,0,0,0,0,0,0,,,0,0
+X024,X1,VLA timing fix,versal16b,control,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,0,0,0,0,0,0,0,0,0,,,0,0
+X025,X1,VLA timing fix,versal16b,control,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,0,0,0,0,0,0,0,0,0,0,,,0,0
+X026,X1,VLA timing fix,versal16b,control,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,0,0,0,0,0,0,0,0,0,0,,,0,0
+X027,X1,VLA timing fix,versal16b,control,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,0,0,0,0,0,0,0,0,0,0,,,0,0
+X028,X1,VLA timing fix,versal16b,control,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,0,0,0,0,0,0,0,0,0,0,,,0,0
+X029,X1,VLA timing fix,versal16b,control,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,0,0,0,0,0,0,0,0,0,0,,,0,0
+X030,X1,VLA timing fix,versal16b,control,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,0,0,0,0,0,0,0,0,0,0,,,0,0
+X031,X1,VLA timing fix,versal16b,control,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,0,0,0,0,0,0,0,0,0,,,0,0
+X032,X1,VLA timing fix,versal16b,control,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,0,0,0,0,0,0,0,0,0,,,0,0
+X033,X2,VLA + local,versal16b,fixed,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X034,X2,VLA + local,versal16b,adaptive,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+X035,X2,VLA + local,versal16b,adaptive,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+X036,X2,VLA + local,versal16b,fixed,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,1,0,0,0,0,0,0,0,0,0,1,0
+X037,X2,VLA + local,versal16b,fixed,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,0,1,0,1,0,0,0,0,0,0,1,1
+X038,X2,VLA + local,versal16b,adaptive,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+X039,X2,VLA + local,versal16b,adaptive,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+X040,X2,VLA + local,versal16b,fixed,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X041,X2,VLA + local,versal16b,fixed,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+X042,X2,VLA + local,versal16b,adaptive,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+X043,X2,VLA + local,versal16b,adaptive,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+X044,X2,VLA + local,versal16b,fixed,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+X045,X2,VLA + local,versal16b,fixed,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,1,1,0,0,0,0,0,0,0,0,0,0,1,1
+X046,X2,VLA + local,versal16b,adaptive,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,0,1,0,1,0,0,0,0,0,0,0,0,0,1
+X047,X2,VLA + local,versal16b,adaptive,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+X048,X2,VLA + local,versal16b,fixed,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,0,1,0,0,0,0,0,0,0,0,0,1
+X049,X2,VLA + local,versal16b,fixed,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,0,1,0,0,0,0,0,0,0,0,0,0,0,1
+X050,X2,VLA + local,versal16b,adaptive,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,0,1,0,1,0,0,0,0,0,0,0,0,0,1
+X051,X2,VLA + local,versal16b,adaptive,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,0,1,0,1,0,1,0,0,0,1,0,1,0,0
+X052,X2,VLA + local,versal16b,fixed,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,0,1,0,1,0,1,0,0,0,1,0,1,0,0
+X053,X2,VLA + local,versal16b,fixed,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+X054,X2,VLA + local,versal16b,adaptive,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,0,1,0,1,0,1,0,0,0,1,0,1,0,0
+X055,X2,VLA + local,versal16b,adaptive,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,1,1,0,1,0,0,0,1,0,1,0,0
+X056,X2,VLA + local,versal16b,fixed,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+X057,L,Local only,local,fixed,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,0,1,0,0,0,0,0,1,0,0,1,1
+X058,L,Local only,local,adaptive,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+X059,L,Local only,local,adaptive,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,1,1,0,1,1,1,0,1,0,0
+X060,L,Local only,local,fixed,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,1,1,0,1,1,1,0,1,0,0
+X061,L,Local only,local,fixed,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,1,1,1,1,1,1,0,0,1,1,0,0,0,0
+X062,L,Local only,local,adaptive,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,1,1,1,1,1,1,0,0,1,1,1,0,0,0
+X063,L,Local only,local,adaptive,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,1,1,1,0,0,0,1,0,1,0,0,1
+X064,L,Local only,local,fixed,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+X065,X3,VLA + local + Astra,versal16b,adaptive,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+X066,X3,VLA + local + Astra,versal16b,fixed,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,1,1,0,1,0,0,0,0,0,0,0,0,1,0
+X067,X3,VLA + local + Astra,versal16b,fixed,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,1,0,1,0,0,0,0,0,0,0,0,0,1
+X068,X3,VLA + local + Astra,versal16b,adaptive,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+X069,X3,VLA + local + Astra,versal16b,adaptive,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,0,0,0,0,0,0,0,0,0,1,1
+X070,X3,VLA + local + Astra,versal16b,fixed,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,1,1,1,1,0,1,0,0,0,0,0,0,1,1
+X071,X3,VLA + local + Astra,versal16b,fixed,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+X072,X3,VLA + local + Astra,versal16b,adaptive,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,1,1,1,1,0,0,0,1,0,1,0,0,1
+X073,X3,VLA + local + Astra,versal16b,adaptive,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,0,1,0,1,0,1,0,0,0,1,0,1,0,0
+X074,X3,VLA + local + Astra,versal16b,fixed,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+X075,X3,VLA + local + Astra,versal16b,fixed,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,1,1,0,0,1,1,0,1,0,0
+X076,X3,VLA + local + Astra,versal16b,adaptive,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,1,1,1,1,0,0,1,1,0,0,0,0
+X077,X3,VLA + local + Astra,versal16b,adaptive,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,1,1,1,1,0,1,0,0,0,0,0,0,1,1
+X078,X3,VLA + local + Astra,versal16b,fixed,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,1,1,0,1,0,0,0,0,0,0,0,0,0,1
+X079,X3,VLA + local + Astra,versal16b,fixed,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+X080,X3,VLA + local + Astra,versal16b,adaptive,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,1,1,1,0,1,0,0,0,0,0,0,0,0,1
+X081,X3,VLA + local + Astra,versal16b,adaptive,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+X082,X3,VLA + local + Astra,versal16b,fixed,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,1,1,1,0,0,0,0,0,0,0,0,0,1,1
+X083,X3,VLA + local + Astra,versal16b,fixed,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+X084,X3,VLA + local + Astra,versal16b,adaptive,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+X085,X3,VLA + local + Astra,versal16b,adaptive,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,0,0,0,1,0,1,0,0,1
+X086,X3,VLA + local + Astra,versal16b,fixed,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+X087,X3,VLA + local + Astra,versal16b,fixed,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+X088,X3,VLA + local + Astra,versal16b,adaptive,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,1,1,1,1,0,0,1,1,1,1,0,0
+X089,X6,VLA + Astra minimal,versal16b,control,B0,familiar,ce1639fe04e7ccf7717f6011adebf8b2c0464f7e55948d66fd9ded57f6611499,0,0,0,0,0,0,0,0,0,0,,,0,0
+X090,X6,VLA + Astra minimal,versal16b,control,B1,familiar,dde7581b0c4b146ba2712d910bd3d55baeb48d21a0954118c6a53e4f5ed05de1,0,0,0,0,0,0,0,0,0,0,,,0,0
+X091,X6,VLA + Astra minimal,versal16b,control,B2,familiar,52430571b068c0066041656a746d306fb7282954ab5c7013767db910ad0fe811,0,1,0,0,0,0,0,0,0,0,,,0,0
+X092,X6,VLA + Astra minimal,versal16b,control,C0,familiar,8e5a3892e54a4488c019b700e96f98b53e164fd5e88b7704f122b93d692de93a,1,0,0,0,0,0,0,0,0,0,,,0,0
+X093,X6,VLA + Astra minimal,versal16b,control,C1,familiar,3b552ae191153397bb29b3ffb5b062fb0653cf5f3a8c971edcee8cf82e6d37ac,1,0,0,0,0,0,0,0,0,0,,,0,0
+X094,X6,VLA + Astra minimal,versal16b,control,C2,familiar,dd1594868990c8e52489b699029e7c43a39fac108aa49751956bc7a9291c3f08,1,1,0,0,0,0,0,0,0,0,,,0,0
+X095,X6,VLA + Astra minimal,versal16b,control,B3,unseen,f69c8d6af2057154cada727fc845d63beee5dd94461ed3c28eb2d5a955564ce0,0,0,0,0,0,0,0,0,0,0,,,0,0
+X096,X6,VLA + Astra minimal,versal16b,control,B4,unseen,0248f7f95d8fbac0d198e68a309773835e79ecdb7bc8f09d40e8d165414da4a1,0,0,0,0,0,0,0,0,0,0,,,0,0
+X097,X6,VLA + Astra minimal,versal16b,control,B5,unseen,f16dc222aa2d0e1981198ed785e3ddd3b500249649cf3465dac90c739bc76a95,1,0,0,0,0,0,0,0,0,0,,,0,0
+X098,X6,VLA + Astra minimal,versal16b,control,C3,unseen,22aebcabda42e97bbd9314192dbe60b3eeb90be06c9517e6c97d0b22da8f4eb8,0,0,0,0,0,0,0,0,0,0,,,0,0
+X099,X6,VLA + Astra minimal,versal16b,control,C4,unseen,f9a80c271ae75322f3b79475f31a77e396edc8013508565703f26d21c4c61aa3,0,1,0,0,0,0,0,0,0,0,,,0,0
+X100,X6,VLA + Astra minimal,versal16b,control,C5,unseen,be7ec8c69472ce8f04b8ec00f81a2a5b12b9fcc2228c9d9512cd12e520d9bf49,1,1,0,0,0,0,0,0,0,0,,,0,0

@@ -4,6 +4,31 @@ Run and compare robot controllers on virtual tabletop tasks. This repository con
 
 [Moving tabletop experiment](cafe/moving/README.md) · [Public data and videos](https://huggingface.co/kakusanjain/robot-manipulation-bench) · [Learning guide](https://github.com/kaku-san/robot-manipulation-bench-guide)
 
+## Phase 7 · Live Astra and a fixed instruction
+
+**Across the same 300 conditions, Phase 6 finished 63 clean transfers and Phase 7 finished 72. The stricter count changed from 44 to 48 out of 192 eligible trials. At the 12-second deadline clean scores fell from 11 to 6.** On the 120 attempts shared with Phase 5, the clean counts were **29 → 18 → 25**.
+
+[Download the interactive replays](https://github.com/kaku-san/robot-manipulation-bench-guide/raw/main/seven.html) · [Full comparison](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/seven/README.md) · [372 trials](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/seven/results/trials.csv) · [72 instruction pairs](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/seven/results/instructions.csv) · [300 Phase 6 matches](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/seven/results/phase6_pairs.csv) · [120 Phase 5 matches](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/seven/results/pairs.csv)
+
+| Controller | 5 original | 6 original | 7 original | 6 held out | 7 retest | 7 strict, both sets |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| VLA original | 0/18 | 0/18 | 0/18 | 1/18 | 1/18 | — |
+| VLA timing fix | 0/18 | 0/18 | 0/18 | 0/18 | 0/18 | — |
+| VLA + local | 11/36 | 4/36 | 9/36 | 4/36 | 11/36 | 13/72 |
+| VLA + local + Astra | 13/36 | 12/36 | 15/36 | 18/36 | 15/36 | 21/72 |
+| Astra + local | 5/12 | 2/12 | 1/12 | 3/12 | 3/12 | 4/24 |
+| Local only | — | 7/12 | 7/12 | 12/12 | 10/12 | 10/24 |
+| VLA + Astra minimal | — | 0/18 | 0/18 | 0/18 | 0/18 | — |
+| VLA + local + script | — | — | 17/36 | — | 17/36 | 20/72 |
+
+The five scene columns count clean transfers by 20 seconds. Strict requires a verified release without a later touch. Only local controllers record those checks. The retest uses the same six scenes first held out in Phase 6. Each exact setup contributes one complete recording. A dash means unavailable.
+
+**Does Astra add anything here?** With the same local controller, live Astra finished 30/72 clean transfers. A preset instruction finished 34/72. The live setup passed 0 pairs that the script missed. The reverse happened 4 times. Both instructions took effect at the same tick in 72 pairs. In 12 pairs, even the wording, finger directive and speed matched exactly. The first Astra command took effect before the first closure command reached the fingers in 43 of 72 trials with both events. The frame used for the decision contained a load estimate in 0 cases. All 72 live plans selected the preset pickup-and-place option. The live agent varied speed. Its console supplied the wording for that option. Motion predictions could also arrive at different times. Each live plan here was issued once. The local controller handled the load estimate. The fixed instruction inherits the time of the live response. This tests the instruction under matched delay. A separate experiment would be needed to measure a script that always starts immediately.
+
+**What improved?** With local control and no Astra, the VLAs rose from 8/72 to 20/72 clean transfers and from 3/72 to 13/72 strict passes. With Astra, clean transfers moved from 30/72 to 30/72, and strict passes from 23/72 to 21/72. The largest gain came from the controller without live supervision. These are system comparisons. The models’ weights stayed frozen.
+
+**Connection interruption.** Two interruptions left 189 complete recordings. We retained all of them and filled the 183 missing slots. [Compare the first logs and replacements](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/seven/results/recovery.csv). Estimated GPU cost across all nine jobs was $9.66.
+
 ## Phase 6 · Can the hand adapt to hidden weight?
 
 **Phase 5 remains the stronger baseline.** On 120 matched attempts, **2 → 2** finished cleanly by 12 seconds and **29 → 18** by 20. Verified releases with no later finger contact changed from **14 to 13 of 84** eligible attempts.

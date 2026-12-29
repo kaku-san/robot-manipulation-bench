@@ -1,0 +1,31 @@
+{
+ "pi05": {
+  "selected": "JAX"
+ },
+ "versal9b": {
+  "baseline_ms": 2041.64,
+  "selected": "decoder_graph",
+  "decoder_graph": {
+   "ms": 325.07,
+   "max_mm": 3.9709,
+   "rot": 0.0076,
+   "grip": 0.0031,
+   "captures": 1
+  }
+ },
+ "versal16b": {
+  "baseline_ms": 1964.86,
+  "selected": "baseline",
+  "decoder_graph": {
+   "error": "RuntimeError",
+   "message": "Cannot copy between CPU and CUDA tensors during CUDA graph capture unless the CPU tensor is pinned. Please use tensor.pin_memory() or allocate the tensor with pin_memory=True."
+  },
+  "safe": {
+   "ms": 1776.74,
+   "max_mm": 34.9989,
+   "rot": 0.018,
+   "grip": 0.0138,
+   "captures": 0
+  }
+ }
+}

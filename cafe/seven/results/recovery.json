@@ -1,0 +1,11 @@
+{
+ "kept": 189,
+ "final_recovery": 183,
+ "logged_attempts": 338,
+ "logs_only": 149,
+ "prior_scores": 86,
+ "initial_clean": 24,
+ "new_clean": 28,
+ "gained": 5,
+ "lost": 1
+}

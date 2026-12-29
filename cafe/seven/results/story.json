@@ -1,0 +1,39 @@
+{
+ "lead": "Across the same 300 conditions, Phase 6 finished 63 clean transfers and Phase 7 finished 72. The stricter count changed from 44 to 48 out of 192 eligible trials. At the 12-second deadline clean scores fell from 11 to 6.",
+ "script": "With the same local controller, live Astra finished 30/72 clean transfers. A preset instruction finished 34/72. The live setup passed 0 pairs that the script missed. The reverse happened 4 times.",
+ "planner": "Both instructions took effect at the same tick in 72 pairs. In 12 pairs, even the wording, finger directive and speed matched exactly. The first Astra command took effect before the first closure command reached the fingers in 43 of 72 trials with both events. The frame used for the decision contained a load estimate in 0 cases. All 72 live plans selected the preset pickup-and-place option. The live agent varied speed. Its console supplied the wording for that option. Motion predictions could also arrive at different times. Each live plan here was issued once. The local controller handled the load estimate.",
+ "mass": "Of 109 recorded bottle grip losses, 107 followed a weight reading on that grasp and 59 came before the two-second hold passed. The new forecast fired on 0 of the grasps that failed. Retries count separately. Across both objects, fixed grip made 44/132 strict releases and adaptive grip made 24/132. This comparison includes the extra scripted trials.",
+ "network": "The controller applied agent decisions in 132 of 132 assigned attempts. The simulator ran at 20 Hz without waiting for them. 28 of 135,694 steps started more than 50 ms late. Estimated GPU cost was $9.66. Two connection interruptions left 189 complete recordings. We retained them all. Three final workers ran the other 183 slots with a private backup. Of all 372 slots, 86 had a score logged before their first complete recording. Those first scores included 24 clean transfers. The corresponding recorded trials had 28, with 5 changes to pass and 1 to fail. We used one complete recording per slot. The recovery workers received the first applied tick of earlier assisted decisions, with no instruction, speed or outcome. Costs include all nine jobs. As a sensitivity check, counting the first logged result wherever available gives 70/300 clean transfers in the repeated setups, 29/72 for live supervision and 32/72 for the script. We cannot verify deliberate releases from those summary logs.",
+ "local": "We ran 150 local checks on the six original scenes. One short request lifted 0/12 objects before memory and 8/12 in the selected controller. With continuous commands it finished 6/12 cleanly, compared with 7/12 at baseline. The stricter count was 5/12 for each. In 14 of the 24 Versal-16B runs with local control and no Astra, the first aligned close happened while the immediate request was open. The controller had kept a recent close request alive. Those trials produced 13 lifts and 3 strict transfers. This describes the command log. A replay with memory disabled would be needed to isolate its effect.",
+ "next": "Count a transfer as controlled only if the hand deliberately opens and stays clear. In the 72 paired tests per side, Astra recorded 21/72 strict passes and the preset recorded 20/72. Repeat the same command on the same start before attributing small differences to planning. On the six retested scenes, strict transfers declined from 28 to 26 of 96.",
+ "examples": {
+  "bottle": {
+   "scene": "B5",
+   "policy": "N",
+   "grip": "fixed",
+   "tick": 39,
+   "view": "duel"
+  },
+  "cup": {
+   "scene": "C0",
+   "policy": "X",
+   "grip": "adaptive",
+   "tick": 39,
+   "view": "duel"
+  },
+  "load": {
+   "scene": "B3",
+   "policy": "P",
+   "grip": "fixed",
+   "tick": 30,
+   "view": "seven"
+  },
+  "start": {
+   "scene": "C0",
+   "policy": "X",
+   "grip": "adaptive",
+   "tick": 39,
+   "view": "seven"
+  }
+ }
+}

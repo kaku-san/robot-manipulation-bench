@@ -1,0 +1,17 @@
+{
+ "trials": 372,
+ "pairs": 120,
+ "inferences": 15806,
+ "assigned": 132,
+ "received": 132,
+ "commands": 222,
+ "early": 67,
+ "ticks": 135694,
+ "late": 28,
+ "clean12": 6,
+ "clean20": 106,
+ "strict": 68,
+ "phase6_pairs": 300,
+ "script_pairs": 72,
+ "both_applied": 72
+}
