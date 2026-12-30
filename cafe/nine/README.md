@@ -2,7 +2,7 @@
 
 **Keep the frozen controller for this task.** The Phase 8 local controller completed **57 of 100** new moving-object transfers with a verified release. Learning from 301 public demonstrations gave **47 of 100**. The strongest learned variant, **Public + π0.5 examples**, completed **50 of 100**.
 
-[Watch three matched attempts](results/replay.mp4) · [Methods](METHODS.md) · [Reproduce](REPRODUCE.md) · [All trials](results/trials.csv) · [Paired results](results/paired.csv)
+[Compare all nine phases](../charts/README.md) · [Watch three matched attempts](results/replay.mp4) · [Methods](METHODS.md) · [Reproduce](REPRODUCE.md) · [All trials](results/trials.csv) · [Paired results](results/paired.csv)
 
 [![Two real MuJoCo camera views of the same simulated bottle landing](results/preview.jpg)](results/replay.mp4)
 

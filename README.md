@@ -4,7 +4,11 @@ We started with a bowl that a robot could not pick up. We ended with a stricter 
 
 [Watch the 55-second replay](cafe/nine/results/replay.mp4) · [Read Phase 9](cafe/nine/README.md) · [Trial data](cafe/nine/results/trials.csv) · [Earlier studies](HISTORY.md)
 
-[![Matched simulation views showing a controlled release and an unverified landing](cafe/nine/results/preview.jpg)](cafe/nine/results/replay.mp4)
+## Results by phase and model
+
+[![Clean landings on the same six starts in Phases 1–8 and verified releases on 100 new Phase 9 scenes](cafe/charts/phase-by-model.png)](cafe/charts/README.md)
+
+[All configurations and the Phase 8 test](cafe/charts/README.md) · [Full-size graph](cafe/charts/phase-by-model.png) · [Download the numbers](cafe/charts/results.csv)
 
 ## Phase 9 · Final results
 
@@ -23,6 +27,8 @@ Every Phase 9 row is a small local program with camera feedback. Model names ide
 A **clean landing** means the item settled upright on the destination table without a drop, tip or lost contents. A **verified release** also requires the hand to open deliberately, clear the item and stay clear through the recording. The cup contains 28 movable beads to approximate spills.
 
 The same 100 scenes were attempted once per controller. A separate 18-scene repeat brings the total to 590 scored simulations. All Phase 9 fits and trials ran on a 16 GB Mac with **$0 in cloud compute**. The results describe simulation only.
+
+[![Matched simulation views showing a controlled release and an unverified landing](cafe/nine/results/preview.jpg)](cafe/nine/results/replay.mp4)
 
 ## Verify the results
 

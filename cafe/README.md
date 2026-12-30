@@ -1,6 +1,6 @@
 # Café experiment map
 
-Follow the project in order or jump to [the conclusion](nine/README.md). Earlier directory names are kept stable so published trials and simulation imports remain reproducible.
+Follow the project in order, [compare the graphs for all nine phases](charts/README.md) or jump to [the conclusion](nine/README.md). Earlier directory names are kept stable so published trials and simulation imports remain reproducible.
 
 | Study | Source | Question |
 |---|---|---|
