@@ -154,3 +154,4 @@ class Tracker:
             self.phase='closing';self.squeeze=0
             return a,'close'
         return a,'align_z'
+

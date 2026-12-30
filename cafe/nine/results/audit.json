@@ -1,0 +1,15 @@
+{
+  "trials": 590,
+  "new_trials": 500,
+  "anchor_trials": 90,
+  "unique_new_scenes": 100,
+  "identical_initial_states": 118,
+  "identical_initial_rgbd": 118,
+  "phase8_strict_same": 15,
+  "public_used": 301,
+  "archived_used": 23,
+  "cloud_jobs": 0,
+  "paid_api_calls": 0,
+  "wall_clock_deadline": false,
+  "simulated_horizon_seconds": 20
+}
