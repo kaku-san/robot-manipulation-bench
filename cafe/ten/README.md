@@ -18,6 +18,12 @@
 
 Both phases used LitchiCore for this comparison. Each row covers 100 starts. A clean landing counts once the item settles upright with no tip, drop or bead loss. A verified transfer also requires a deliberate release, withdrawal and no further finger contact. Gained and lost count the starts that changed verdict. The five controllers share the same hand and sensing code. Model names identify archived training examples. **No live Astra or large VLA ran in Phase 9 or 10.**
 
+## What did Public Skills learn?
+
+We programmed the robot to track the object, choose a grip point, lift, carry, set down and withdraw. **Public Skills** adds 24 numbers fitted from 301 public demonstrations. They help the hand decide when to wait before closing, how fast to carry and when to start lowering. The robot still works out where to reach from the camera.
+
+The programmed controller verified **72/100** transfers. With those learned settings it verified **75/100** on the same starts. A separate test changed only the programmed cup grip and went from **5/20 to 18/20**. [See what we trained, what we hardcoded and why 95 clean landings counted as 75 verified transfers](PUBLIC_SKILLS.md).
+
 ## What changed in the robot
 
 On a cup estimated at 95 mm tall, the original hand aimed 57 mm above the table. The new hand aims 72 mm up, 23 mm below the rim. This leaves more room for the palm. The fingers still have to be aligned within 4 mm before closing. The camera estimates the height on each approach. No coordinates from the scoring program are given to the hand.

@@ -20,6 +20,12 @@ We started with a bowl that the robot could not pick up. We finished by testing 
 
 Both phases used LitchiCore for this comparison. Each row covers 100 starts. A clean landing counts once the item settles upright with no tip, drop or bead loss. A verified transfer also requires a deliberate release, withdrawal and no further finger contact. Gained and lost count the starts that changed verdict. The five controllers share the same hand and sensing code. Model names identify archived training examples. **No live Astra or large VLA ran in Phase 9 or 10.**
 
+## What did Public Skills learn?
+
+We programmed the robot to track the object, choose a grip point, lift, carry, set down and withdraw. **Public Skills** adds 24 numbers fitted from 301 public demonstrations. They help the hand decide when to wait before closing, how fast to carry and when to start lowering. The robot still works out where to reach from the camera.
+
+The programmed controller verified **72/100** transfers. With those learned settings it verified **75/100** on the same starts. A separate test changed only the programmed cup grip and went from **5/20 to 18/20**. [See what we trained, what we hardcoded and why 95 clean landings counted as 75 verified transfers](cafe/ten/PUBLIC_SKILLS.md).
+
 **What to keep.** Use the measured rim height for these cups. Check release separately from pickup. The 23 mm offset depends on this gripper. The water test followed recorded paths and cannot establish real spill safety. [Read the phase-by-phase lessons](https://github.com/kaku-san/robot-manipulation-bench/blob/main/cafe/ten/README.md#what-we-learned-through-phase-10) · [Download all phase scores](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/ten/results/phases.csv) · [Liquid controls](https://github.com/kaku-san/robot-manipulation-bench/blob/main/cafe/ten/water/README.md)
 
 ## Earlier results by phase and model
