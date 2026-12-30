@@ -1,6 +1,6 @@
 # Café experiment map
 
-Follow the project in order, [compare the graphs for all nine phases](charts/README.md) or jump to [the conclusion](nine/README.md). Earlier directory names are kept stable so published trials and simulation imports remain reproducible.
+Follow the project in order, [compare all ten phases](ten/results/phase-by-model.png) or jump to [the conclusion](ten/README.md). Earlier directory names are kept stable so published trials and simulation imports remain reproducible.
 
 | Study | Source | Question |
 |---|---|---|
@@ -12,5 +12,7 @@ Follow the project in order, [compare the graphs for all nine phases](charts/REA
 | 7 | [seven](seven/) | Does a live supervisor beat a preset instruction? |
 | 8 | [eight](eight/) | Do adapted VLA movement heads improve verified transfers? |
 | 9 | [nine](nine/) | Can compact learned skills beat the frozen local controller? |
+| 9 on GPU | [LitchiCore](litchi/results/README.md) | What changes under different contact physics? |
+| 10 | [Rim-relative grip](ten/README.md) | Does the grip change work on fresh positions? |
 
-The newest study uses the shared simulator and scoring logic from earlier phases. It does not need any of the historical cloud launchers. Begin with `make -C nine check` from this directory.
+Open [all videos](ten/VIDEOS.md), [the matched results](ten/results/paired.csv) or [the reproduction guide](ten/METHODS.md).

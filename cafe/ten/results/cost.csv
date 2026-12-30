@@ -1,0 +1,10 @@
+worker,stage,flavor,seconds,per_hour,estimated_usd
+batch0,COMPLETED,t4-small,6606,0.4,0.734
+batch1,COMPLETED,t4-small,6286,0.4,0.69844
+batch2,COMPLETED,t4-small,7242,0.4,0.80467
+batch3,COMPLETED,t4-small,6092,0.4,0.67689
+extra,COMPLETED,t4-small,3052,0.4,0.33911
+fluid,ERROR,t4-small,1395,0.4,0.155
+remaining,COMPLETED,t4-small,1082,0.4,0.12022
+rest,ERROR,t4-small,342,0.4,0.038
+water,ERROR,t4-small,35,0.4,0.00389

@@ -1,16 +1,34 @@
 # Robot manipulation benchmark
 
-We started with a bowl that a robot could not pick up. We ended with a stricter question. Can the hand catch a moving bottle or cup, carry it to another table, release it and pull away without disturbing it?
+We started with a bowl that the robot could not pick up. We finished by testing whether a moving bottle or cup could land upright and stay undisturbed when the hand withdrew.
 
-[Watch the 55-second replay](cafe/nine/results/replay.mp4) · [Read Phase 9](cafe/nine/README.md) · [Trial data](cafe/nine/results/trials.csv) · [Earlier studies](HISTORY.md)
+## Phase 10 · Closing results
 
-## Results by phase and model
+[Watch the 48-second film](https://huggingface.co/kakusanjain/robot-manipulation-bench/blob/main/ten/comparison.mp4) · [Every recording](https://github.com/kaku-san/robot-manipulation-bench/blob/main/cafe/ten/VIDEOS.md) · [Full findings](https://github.com/kaku-san/robot-manipulation-bench/blob/main/cafe/ten/README.md) · [Data](https://huggingface.co/kakusanjain/robot-manipulation-bench/tree/main/ten/results) · [Credits](https://github.com/kaku-san/robot-manipulation-bench/blob/main/cafe/ten/CREDITS.md)
+
+**Across the same 100 LitchiCore scenes, the local controller went from 53 to 72 verified transfers.** Its cup score went from 13 to 33 out of 50. Its bottle score went from 40 to 39 out of 50 with the bottle rule unchanged. On **20 fresh cup positions** the local controller improved from **5 to 18 verified transfers**.
+
+[![Results from Phase 1 through 10](cafe/ten/results/phase-by-model.png)](cafe/ten/results/phase-by-model.png)
+
+| Local policy | P9 verified | P10 verified | Bottles / 50 | Cups / 50 | P10 clean | Gained | Lost |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Local | 53 | **72** | 39 | 33 | 93 | 24 | 5 |
+| Public skills | 48 | **75** | 39 | 36 | 95 | 31 | 4 |
+| Public + π0.5 examples | 48 | **70** | 37 | 33 | 94 | 28 | 6 |
+| Public + Versal-9B examples | 49 | **70** | 31 | 39 | 95 | 27 | 6 |
+| Public + Versal-16B examples | 49 | **74** | 36 | 38 | 96 | 30 | 5 |
+
+Both phases used LitchiCore for this comparison. Each row covers 100 starts. A clean landing counts once the item settles upright with no tip, drop or bead loss. A verified transfer also requires a deliberate release, withdrawal and no further finger contact. Gained and lost count the starts that changed verdict. The five controllers share the same hand and sensing code. Model names identify archived training examples. **No live Astra or large VLA ran in Phase 9 or 10.**
+
+**What to keep.** Use the measured rim height for these cups. Check release separately from pickup. The 23 mm offset depends on this gripper. The water test followed recorded paths and cannot establish real spill safety. [Read the phase-by-phase lessons](https://github.com/kaku-san/robot-manipulation-bench/blob/main/cafe/ten/README.md#what-we-learned-through-phase-10) · [Download all phase scores](https://huggingface.co/kakusanjain/robot-manipulation-bench/resolve/main/ten/results/phases.csv) · [Liquid controls](https://github.com/kaku-san/robot-manipulation-bench/blob/main/cafe/ten/water/README.md)
+
+## Earlier results by phase and model
 
 [![Clean landings on the same six starts in Phases 1–8 and verified releases on 100 new Phase 9 scenes](cafe/charts/phase-by-model.png)](cafe/charts/README.md)
 
 [All configurations and the Phase 8 test](cafe/charts/README.md) · [Full-size graph](cafe/charts/phase-by-model.png) · [Download the numbers](cafe/charts/results.csv)
 
-## Phase 9 · Final results
+## Phase 9 · Original Mac results
 
 **Keep the frozen controller for this task.** The Phase 8 local controller completed **57 of 100** new moving-object transfers with a verified release. Learning from 301 public demonstrations gave **47 of 100**. The strongest learned variant, **Public + π0.5 examples**, completed **50 of 100**.
 

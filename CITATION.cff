@@ -6,4 +6,4 @@ authors:
   - name: "kaku-san"
 repository-code: "https://github.com/kaku-san/robot-manipulation-bench"
 url: "https://huggingface.co/kakusanjain/robot-manipulation-bench"
-version: "phase-9"
+version: "phase-10"
